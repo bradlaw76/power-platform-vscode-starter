@@ -37,6 +37,24 @@ bytes/membership/mtimes/HEAD/index/dirty and untracked work. No developer-worksp
 script supplies the cloned runtime's execution. These are terminal observations,
 not an installed consumer or native Copilot conversation.
 
+An actual VS Code-hosted Copilot SDK peer conversation subsequently evaluated
+that independent consumer/runtime at source
+`4657a6e9edf4ad96b5e4eb04ee18a10fb3b5dfeb`. It explicitly found the app's custom
+guardrail, read the selected external guidance, ran offline Status/capability
+checks and authored only a new external current-state spec/remaining-work
+plan/tasks. Independent parent verification retained all eight app-file hashes/
+mtimes, branch, dirty/untracked state and exact Git index bytes. Its recorded
+old framework baseline remained unknown; missing deployed form metadata stayed
+unverified. This was an actual SDK peer chat, not automatic instruction-loading
+or independent first-party client acceptance.
+
+The separately opened native VS Code consumer window showed **Restricted Mode**,
+models unavailable, Send disabled and Copilot disabled. No workspace/parent
+trust or security setting was changed; no UI message was submitted. That native
+operator interaction remains unaccepted. The quickstart now explains this
+ordinary local permission boundary separately from deferred official publisher
+trust, and never treats the SDK/terminal observations as bypassing it.
+
 Automation's test-only Windows correction is published as
 `a9173decac60d8f3f1bafbcb5fbfdf885c622079` on existing
 [Automation PR31](https://github.com/bradlaw76/Power-Platform-vs-code-starter-automation-pipeline/pull/31).

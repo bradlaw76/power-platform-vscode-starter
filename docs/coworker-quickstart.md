@@ -20,6 +20,12 @@ separate full source checkout for the newer planning tools.
    the framework folder. Keep its custom instructions and working changes.
    The natural-language prompt below explicitly points Copilot at the separate
    runtime; an external skill is not automatically installed as a slash command.
+   A newly opened folder may be in **Restricted Mode**, which disables Copilot.
+   Respect that boundary: the operator must review native workspace trust for
+   the intended folder and any external-file permissions. Do not automatically
+   trust a parent directory or disable trust/security settings. If Copilot
+   remains disabled, native chat acceptance is blocked; terminal source planning
+   is separate, not evidence that the chat restriction was resolved.
 3. **Record the baseline:** inspect local instructions, Git branch/HEAD/status,
    any actual prior source receipt or saved startup source SHA, and existing
    profile/contract versions. Your application's Git HEAD and a profile version
@@ -107,6 +113,15 @@ instructions/settings/dirty and untracked work, external backup recovery and a
 missing-dependency failure followed by source recovery. Actual Copilot acceptance
 is recorded separately in the existing release handoff; do not infer it from
 these terminal checks.
+
+A real VS Code-hosted Copilot SDK peer chat also inspected the existing app,
+explicitly discovered its custom instruction, ran the selected runtime's
+offline checks and produced a current-state specification and remaining-work
+plan/tasks in the separate runtime. Application bytes/mtimes and Git index/
+branch/dirty state remained unchanged. This does **not** prove automatic
+instruction loading or a fresh independent first-party Copilot Chat installation:
+the separately opened native consumer window was in Restricted Mode with
+Copilot disabled. Trust controls were not changed or bypassed.
 
 ## Release status and version selection
 

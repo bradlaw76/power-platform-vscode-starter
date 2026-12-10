@@ -16,6 +16,13 @@ Use this to document what was planned, built, validated, and promoted.
   retrofit planning, existing solution/publisher/view intent, external backup
   and recovery rehearsal, runtime dependency denial/recovery and full selected
   application-byte/Git-state preservation. Source fixtures are not native UI.
+- Actual VS Code-hosted SDK peer chat at `4657a6e9edf4ad96b5e4eb04ee18a10fb3b5dfeb`
+  completed explicit custom-instruction discovery, external offline preflight
+  and three actionable retrofit planning documents; independent application
+  hash/mtime/index/branch/dirty-state verification passed. Automatic loading and
+  an independent first-party client remain unproven. A separate native consumer
+  window had Restricted Mode/Copilot disabled; no trust/setting bypass or UI
+  message submission was performed. Quickstart records that operator boundary.
 - Distribution unit regressions: eight passed. Changing the allowlist to include
   the focused validation script intentionally invalidates the old policy-bound
   inventory until regenerated against the committed source/policy. Do not waive
