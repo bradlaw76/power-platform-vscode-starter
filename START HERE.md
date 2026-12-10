@@ -2,6 +2,12 @@
 
 Welcome! This is the fastest path to get going with `power-platform-vscode-starter`.
 
+For installation into an independent application repository, existing-app repair,
+or an upgrade, use the [consumer quick start](docs/coworker-quickstart.md) first.
+It is the canonical consumer entry point and explains the current release and
+installer limitations. The cloning paths below are full source workspaces,
+not an official versioned framework installation.
+
 > **Never used VS Code, Git, or GitHub before?** That's fine — every step
 > below explains what to click or type, and nothing here requires prior
 > experience. If a term is unfamiliar (like "terminal" or "clone"), it's

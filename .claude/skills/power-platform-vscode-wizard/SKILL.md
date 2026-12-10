@@ -157,6 +157,9 @@ Reverse-engineer the discovery answers:
 6. Run `06-demo-script-wizard.ps1` once the spec is ready to generate the demo story.
 
 This keeps Spec Kit relevant for brownfield projects, not just greenfield builds.
+Terminal `05-start-wizard.ps1 -Retrofit` selects Advanced Builder when `-Mode`
+is omitted. Explicit Demo Builder retrofit is rejected before planning writes;
+preserve the existing solution and publisher rather than generating new identity.
 
 ## Wizard Modes (Select First)
 

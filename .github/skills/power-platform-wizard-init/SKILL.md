@@ -197,6 +197,9 @@ Use the proportional [scenario change impact gate](../../../docs/scenario-change
 - Advanced Builder terminal path: `pwsh ./scripts/bootstrap/05-start-wizard.ps1 -Mode advanced-builder`
 - Framework Acceptance terminal path: `pwsh ./scripts/bootstrap/05-start-wizard.ps1 -Mode framework-acceptance`
 - Retrofit terminal path: `pwsh ./scripts/bootstrap/05-start-wizard.ps1 -Mode advanced-builder -Retrofit`
+- `-Retrofit` without `-Mode` selects Advanced Builder current-state intake.
+  Explicit `-Mode demo-builder -Retrofit` is rejected before planning writes;
+  never infer a new solution/publisher for an existing application.
 
 4. Run the selected mode's intake (do not mix modes)
 - Demo Builder asks six core business questions, two delivery-context questions (goal and timeframe), then one consolidated technical recommendation confirmation. Infer application profile, table/form strategy, entry point, landing view, review app, navigation, relationships/reports, and solution identity. Do not ask about disposable environments, destructive cleanup, retention, acceptance source tags, or rerun-proof engineering.

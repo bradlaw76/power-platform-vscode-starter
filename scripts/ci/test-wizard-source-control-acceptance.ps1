@@ -2,9 +2,9 @@
 =============================================================================
 COMPONENT:    Wizard Source-Control Acceptance Test
 FILE:         scripts/ci/test-wizard-source-control-acceptance.ps1
-VERSION:      0.1.0
+VERSION:      0.1.1
 AUTHOR:       Power Platform VS Code Starter
-LAST UPDATED: 2026-08-09
+LAST UPDATED: 2026-12-10
 ENVIRONMENT:  PowerShell 7 | Git
 
 -----------------------------------------------------------------------------
@@ -18,6 +18,7 @@ TEST CASES
 -----------------------------------------------------------------------------
 ✔ Source-control decisions appear in answers.md, plan.md, and tasks.md.
 ✔ Intake does not switch branches, commit, stage files, or push remote changes.
+✔ Default/explicit retrofit retain existing identity; Demo retrofit cannot rewrite planning.
 =============================================================================
 #>
 
@@ -362,7 +363,7 @@ try {
         'review request | App owner | coordinator can open and triage an existing request'
     ) | ConvertTo-Json | Set-Content -LiteralPath $answersFile -Encoding UTF8
 
-    $retrofitOutput = @(& pwsh -NoProfile -File $wizardPath -Mode advanced-builder -Retrofit -Force -AnswersFile $answersFile -WorkspaceRoot $workspaceRoot 2>&1)
+    $retrofitOutput = @(& pwsh -NoProfile -File $wizardPath -Retrofit -Force -AnswersFile $answersFile -WorkspaceRoot $workspaceRoot 2>&1)
     if ($LASTEXITCODE -ne 0) {
         throw "Retrofit wizard acceptance run failed:`n$($retrofitOutput -join "`n")"
     }
@@ -371,11 +372,27 @@ try {
         '- Entry Point Table: ret_request',
         '- Entry Point Validation: approved',
         '- Landing View Plan: explicit-decision-required',
+        '- solution-identity: solution=existing -- ExistingRequestSolution; prefix=existing -- ret',
         '- retrofit: enabled'
     )
     $retrofitViews = Get-Content -LiteralPath (Join-Path $retrofitFolder 'views.json') -Raw -Encoding UTF8 | ConvertFrom-Json
     if ($retrofitViews.Views[0].Disposition -ne 'explicit-decision-required') {
         throw 'A retrofit or preexisting table must never receive automatic generated-view adoption.'
+    }
+    if (($retrofitOutput -join "`n") -notmatch 'Mode: advanced-builder') {
+        throw 'The default retrofit entry must select current-state intake, not greenfield Demo Builder.'
+    }
+    $explicitRetrofit = @(& pwsh -NoProfile -File $wizardPath -Mode advanced-builder -Retrofit -Force -AnswersFile $answersFile -WorkspaceRoot $workspaceRoot 2>&1)
+    if ($LASTEXITCODE -ne 0) {
+        throw "Explicit Advanced Builder retrofit regressed:`n$($explicitRetrofit -join "`n")"
+    }
+    $beforeRejectedRetrofit = (Get-FileHash -LiteralPath (Join-Path $retrofitFolder 'answers.md') -Algorithm SHA256).Hash
+    $rejectedRetrofit = @(& pwsh -NoProfile -File $wizardPath -Mode demo-builder -Retrofit -Force -AnswersFile $answersFile -WorkspaceRoot $workspaceRoot 2>&1)
+    if ($LASTEXITCODE -eq 0 -or ($rejectedRetrofit -join "`n") -notmatch 'Retrofit requires advanced-builder or framework-acceptance') {
+        throw 'Explicit Demo Builder retrofit must fail clearly instead of inventing new solution identity.'
+    }
+    if ((Get-FileHash -LiteralPath (Join-Path $retrofitFolder 'answers.md') -Algorithm SHA256).Hash -ne $beforeRejectedRetrofit) {
+        throw 'Rejected retrofit mode changed existing planning.'
     }
 
     $afterBranch = Invoke-Git -Arguments @('-C', $workspaceRoot, 'branch', '--show-current') -AllowOutput

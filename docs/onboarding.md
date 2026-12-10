@@ -283,6 +283,11 @@ If you already started `/power-platform-wizard-init`, continue in that conversat
 - Terminal wizard: run `pwsh ./scripts/bootstrap/05-start-wizard.ps1`.
 - Terminal retrofit wizard: run `pwsh ./scripts/bootstrap/05-start-wizard.ps1 -Retrofit`.
 
+The retrofit switch selects Advanced Builder when no mode is supplied.
+Explicit Demo Builder retrofit is rejected before planning writes: existing
+solution/publisher identity and current-state inventory require detailed intake.
+Normal new-app startup still defaults to Demo Builder.
+
 What each option does:
 
 - Chat prompt: asks discovery questions and helps draft planning files interactively.

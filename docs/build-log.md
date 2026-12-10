@@ -4,6 +4,32 @@ Record each build run here. One row per execution.
 
 Use this to document what was planned, built, validated, and promoted.
 
+## Canonical consumer-readiness consolidation - H008/Q13 continuation
+
+- Baseline: Starter `f75f0d726103873e4d08839ce394492d96bf3728`; paired
+  Automation main `c677bfd9e5cbbb88baab582e4edd068b0b6979c7`.
+- Continue existing Starter PR23 / Automation PR31, not duplicate integrations
+  of already ancestral PR18/19/20/21 or Automation PR28/29.
+- Corrected a reproduced existing-app defect: bare `-Retrofit` previously ran
+  greenfield Demo Builder. Default retrofit now uses current-state Advanced
+  Builder; explicit Demo Builder retrofit is rejected before planning writes.
+  Existing solution/publisher and unresolved view decisions remain preserved.
+- Local source checks: 30 standalone scripts, 139 Pester, 30 installed rc2
+  handoff and four capability tests pass; 83 PowerShell parses, configured
+  analyzer and Markdown lint pass. The regression was observed failing first.
+- Independently installed instructions into empty and existing-app consumers:
+  10 assets each, no changed app bytes, unchanged rerun. Actual reviewed
+  instruction upgrade preserves custom security/configuration and Git HEAD.
+  Complete bare-consumer runtime installation and executable update remain
+  blocked, not successful installation.
+- Native app/sitemap/inventory/sync/publish/export: not performed; no live
+  environment changes authorized. Synthetic source checks are not native
+  membership or app acceptance.
+- See the existing [release handoff](release-consolidation.md#canonical-consumer-readiness-consolidation)
+  for classifications, remaining gates and source-evaluation-only onboarding.
+  Final hashes, D/E results and exact-head CI are recorded in the existing PR
+  and external report. No merge, official release or automatic Apply.
+
 ## Q13-R9B bounded Choice readback and rc2 compatibility
 
 - Regression-first offline reproduction: newly created approved Choice with

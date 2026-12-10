@@ -125,7 +125,9 @@ Optional extension blocks (profile-driven):
 - table-strategy: standard/custom strategy + mapping
 - solution-identity: new/existing solution and publisher prefix
 - reporting: optional web resources scope
-- retrofit: current-state and remaining-work capture
+- retrofit: current-state and remaining-work capture. Terminal `-Retrofit`
+  defaults to Advanced Builder; explicit Demo Builder retrofit is rejected
+  before planning writes so existing solution identity is not replaced.
 - source-control: read-only repository preflight, scenario branch, related work, checkpoint strategy, discovered validation/CI, pull request handoff, and merge strategy
 - user-tasks: persona, task, frequency, entry table/view, expected outcome, owner, and done definition
 - demo-data: when Q10 is yes, table scope, per-table counts, scenarios/states, hero records, related-record distribution, bounded Task activity generation, method, and privacy constraints; acceptance rerun/source-tag/retention/cleanup controls are Framework Acceptance only

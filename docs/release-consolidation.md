@@ -1,5 +1,98 @@
 # Release consolidation and verified operating modes
 
+## Canonical consumer-readiness consolidation
+
+Current continuation: **H008/Q13**, coordinated through
+[issue #12](https://github.com/bradlaw76/power-platform-vscode-starter/issues/12)
+and the existing [integration PR #23](https://github.com/bradlaw76/power-platform-vscode-starter/pull/23).
+The designated allocator retains new H assignments; this continuation neither
+reserves another number nor renumbers existing work. This section supersedes
+historical "not integrated in main" statements below only where ancestry or
+current-file evidence establishes integration. Historical acceptance is not
+silently promoted to current evidence.
+
+### Baseline and bounded integration
+
+- Starter main: `f75f0d726103873e4d08839ce394492d96bf3728`.
+- Existing reviewed Starter candidate: `8b49579da4ecead9a874ca3e891553edc6e89669`.
+- Automation main: `c677bfd9e5cbbb88baab582e4edd068b0b6979c7`.
+- Paired Automation candidate: `a51c380cbac215282d30ee4df4e9e2fa71d9d6ce`,
+  package `0.2.2rc2`, existing
+  [Automation PR31](https://github.com/bradlaw76/Power-Platform-vs-code-starter-automation-pipeline/pull/31).
+
+Final source/inventory hashes and exact-head CI belong to the existing PR and
+the external consolidation report. Preserve original worktrees, unpublished
+changes, active sessions, existing PR ownership and the frozen prior inventories.
+The consolidation workspace is independent and does not change `main`.
+
+| Capability/source | Classification | Disposition |
+| --- | --- | --- |
+| Starter PR18/19/20/21 | Already integrated | Their exact heads are ancestors of the recorded main; no duplicate merge. Reporting consent, instruction migration, expired-owner holds, coverage and reliability stay intact. |
+| Starter PR23 / Automation PR31 | Required and missing | Continue the coordinated candidate pair: strict Choice creation/final-readback lifecycle and explicit rc2 API/origin compatibility; current-source reconciliation remains enforced. |
+| Bare terminal `-Retrofit` | Required and missing; corrected here | Reproduced greenfield Demo Builder routing despite the retrofit banner. Omitted mode now selects existing-state Advanced Builder; explicit Demo Builder retrofit fails before writes. Existing solution/publisher, unresolved view intent and Git state are regression-tested. |
+| Authorization, H governance and queued execution / Starter PR17 | Already integrated or superseded | Current canonical policy is byte-identical to PR17's policy. Main additionally has the instruction loader; do not replace newer entry points with the older branch. Reuse scoped authority, not expired/uncertain writer claims. |
+| Legacy cached update advisor | Superseded | Current H009 status/check and instruction transactions are the supported lineage. Do not copy the other branch's advisor or older runner. |
+| Existing runtime installation and safe executable update | Partially integrated; release blocker | Identity, source closure, instruction migration/recovery and fixture update tests exist. No trusted official consumer runtime installation/update is available. Preserve the fail-closed gate. |
+| Greenfield and existing-app adoption | Partially integrated | Complete reviewed layouts and installed Automation support synthetic planning/adoption. A blank/app-only repository receives instructions, not a complete runtime; native discovery/repair requires selected authenticated target and scope. |
+| Automation PR28/29 | Already integrated | Exact heads are ancestors of Automation main/candidate; do not import again. |
+| Lessons and Automation PR34 / PR23 | Partially integrated / superseded | Main already supports task-selected pinned lessons and sustained authorized work. PR34 adds documentation, not durable-auth runtime or changed pins; old PR23 is divergent. Keep their owner lanes; do not replace policy or reinterpret pinned history. |
+| Managed external skills | Partially integrated by design | Retain pinned `mattpocock/skills` metadata review and existing disposition process. No blanket skill-body download, install, execution or new approval is implied. |
+| Historical FAST branch and mobile proposals | Experimental; intentionally excluded | Only previously selected semantic/report gates are retained. No FAST-dependent Apply, mobile controller or broader feature rollout. |
+| Legacy Starter PR3/4/5/6 | Conflicting / partially adapted / intentionally excluded | Existing generic subsets remain; do not import application payloads, old runners, coupled installers or unresolved archive/staged/outgoing-ref protection defects. No hook/CODEOWNERS activation. |
+| Starter PR15 | Historical design reference | Current H009 implementation is already in main; its design does not enable official Apply. |
+| Arbitrary local-command task intake | Required by some consumers but missing; outside this consolidation | Track through existing [Automation issue33](https://github.com/bradlaw76/Power-Platform-vs-code-starter-automation-pipeline/issues/33). Do not fabricate `tasks.json` or fork the coordinator to imply support. |
+
+### Independent consumer observations
+
+All current observations are local synthetic/source evidence. No live Power
+Platform environment was modified or authenticated for this campaign.
+
+| Scenario | Evidence | Current boundary |
+| --- | --- | --- |
+| A - Greenfield | Empty independent Git consumer receives 10 instruction assets; identical rerun preserves bytes. Installed handoff exercises generated requirements, architecture, canonical tasks and 25 synthetic operations. | Bare consumer intake correctly blocks on missing compatible planning/runtime layout. This is not a successful full framework installation. |
+| B - Existing app | Independent consumer retains existing synthetic solution, dependencies and README byte-for-byte. Installed adoption/rehearsal preserves existing form content and row bindings; corrected terminal retrofit retains existing identity. | Bare consumer has the same installation blocker. Inventory fixtures are not live architecture discovery or intended-user repair acceptance. |
+| C - Upgrade | Actual instruction Review/Update/replay retains custom security prefix/suffix, application configuration and Git HEAD; replay is read-only. Existing updater tests cover incompatible ownership, changed inputs, locks and recovery. | Executable runtime upgrade and official release trust remain blocked; never count a fixture transaction as an official upgrade. |
+| D - Environments | 36/36 installed target, credential, identity and authorization regressions passed separately, zero skips; valid reruns and mismatched tenant/organization/production/expired scope denials covered. | No live auth-context/environment discovery or actual cross-environment mutation was attempted. Exact target, operation, components, effects and continuing scope remain mandatory. |
+| E - Agents/coordination | 64/64 installed instruction, lesson, task/owner, conflict-hold, source/verifier and crash-recovery checks passed separately, zero skips; imports were verified from installed site-packages. | Source assets do not prove an actual agent selected/loaded them. No live agent conversation or unattended reboot-persistence acceptance is claimed. |
+
+The local candidate passed 30 standalone Starter CI scripts, 139 Pester tests,
+30 installed rc2 handoff tests, four capability regressions, 83 PowerShell
+parses, configured static analysis and Markdown lint. The new retrofit regression
+failed before the fix and passed afterward; affected modes/contracts/parity
+were rechecked. Final committed-head checks and inventories must still match.
+The paired Automation Windows suite recorded 397 passes, 60 skips and four
+symlink-privilege errors; its targeted functional suite passed 26/26, including
+Windows owned-worker recovery. Do not report the full local Automation suite as
+green or change machine permissions to hide the limitation. See the exact
+source's hosted checks for its independent supported-host evidence.
+
+### Release and adoption determination
+
+Recommended **evaluation label only**: Starter `0.1.0-rc.2`, paired with
+Automation `0.2.2rc2`. No tag, release, signing key, publisher policy or official
+installation is registered by this label. Keep `releaseVersion: null`,
+development channel, `publisherVerified: false` and `automaticApply: false`.
+
+**Not ready for a stable consumer release.** Required gates remain:
+
+1. Supported provenance/ownership-bound runtime installation into new and
+   existing consumer repositories and repeatable configuration-preserving
+   executable upgrades, not instruction copies alone.
+2. Independently approved publisher policy, trusted immutable distribution and
+   dependency-complete package, applicable licensing and release acceptance.
+3. Supported-host completion for outstanding skipped/privilege-dependent checks
+   and any required native intended-user/environment/agent acceptance.
+4. Exact-head PR checks and established review; no merge is performed here.
+
+Use the single [consumer quick start](coworker-quickstart.md) for precise
+source-evaluation, retrofit, preservation and update instructions. It does not
+require historical branch or internal workstream knowledge. Do not recommend
+the historical review branch as "the latest" or a stable coworker installation.
+The protected canonical audit is not reconstructed:
+**HANDOFF NOT WRITTEN - BLOCKED** remains its status. This existing additive
+record, issue/PR and external evidence transfer all current outcomes without
+bypassing that boundary.
+
 This is H008 candidate integration, not a new controller or H-number. Source
 proposal, tested candidate, merged main, installed package, deployment and UI
 acceptance are separate outcomes. Exact commits/CI belong in the existing

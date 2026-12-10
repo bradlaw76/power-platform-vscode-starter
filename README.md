@@ -41,6 +41,12 @@ separate implementation.
 
 ## Start here
 
+**Installing for another developer or repairing an existing application?** Use
+the single [consumer quick start](docs/coworker-quickstart.md). It distinguishes
+reviewed source evaluation from the still-unavailable official release/install
+channel, preserves application configuration, and covers retrofit and upgrades
+without requiring historical branch names.
+
 **Evaluating the intelligent wizard candidate?** Use the concise
 [installation and getting-started reference](docs/intelligent-wizard-getting-started.md)
 for exact-source installation, existing-install discovery, update/rollback limits,
@@ -92,6 +98,7 @@ reproduce its procedures here.
 | H010 reporting consent | [Discovery contract](docs/wizard-contract-v1.md#reporting-consent-h010); native/HTML/both/none in the existing consolidated confirmation, explicit provenance, unconfirmed/not-applicable states, current-consent checks before resume, independent native/HTML stage selection and separate mapping approval; no legacy artifact migration |
 | Q13-R7 native source integration | Existing stages 30/65/90 reuse semantic and requirements-backed HTML gates from exact prior source `378ebd0a90c609207b767a9bac81ab72f4c98f35`; preflight checks actual source hooks and explicit runtime asset closure. Offline real-path regressions are not native acceptance. FAST-dependent Apply stays blocked; no release/publisher identity or automatic installation is granted. |
 | Q13-R9B Choice creation/readback | Stage 30 accepts approved base labels before optional presentation, using the existing semantic validator; final Metadata still requires decorated labels, numeric identities, types and vocabulary. The offline lifecycle fixture injects approved stage-35 output because stage 35 is not shipped in this candidate. Exact Automation 0.2.2rc2 compatibility joins 0.2.1/0.2.2rc1 without loosening API/origin/version checks. |
+| Retrofit entry correction | Existing `-Retrofit` selects Advanced Builder when mode is omitted; explicitly combining Demo Builder and retrofit fails before writes. Existing solution/publisher and current-state intake are preserved; normal greenfield defaults and explicit acceptance selection are unchanged. See the [consumer quick start](docs/coworker-quickstart.md). |
 
 For changes to these enhancements, keep the profile, prompt, both shipped skill families, authoritative guides, generated planning surfaces and applicable CI tests aligned. Preserve required approvals and verification; do not add an intake question, runtime stage or absent integration feature by implication.
 
@@ -149,9 +156,12 @@ remain separate versions. Try
 `pwsh .\scripts\bootstrap\05-start-wizard.ps1 -VersionOnly` or the agent-shared
 `pwsh .\scripts\bootstrap\04-check-wizard-update.ps1 -Action Status`.
 
-At the Q18 handoff, H009 remains an **unmerged source candidate in
+Historically, at the Q18 handoff, H009 was an **unmerged source candidate in
 [implementation PR #16](https://github.com/bradlaw76/power-platform-vscode-starter/pull/16)**,
-not an official release or a feature already delivered to main installations.
+not an official release. That source is now integrated in the recorded main
+baseline; official release trust and automatic runtime installation remain
+unavailable. Current status supersedes historical integration language in the
+[canonical consolidation handoff](docs/release-consolidation.md#canonical-consumer-readiness-consolidation).
 [Design PR #15](https://github.com/bradlaw76/power-platform-vscode-starter/pull/15)
 remains separate pending owner disposition. See the
 [verified host matrix](docs/wizard-updates.md#supported-host-and-verification-matrix),
