@@ -4,12 +4,12 @@
   "inventoryVersion": "1.0.0",
   "repository": "bradlaw76/power-platform-vscode-starter",
   "repositoryUrl": "https://github.com/bradlaw76/power-platform-vscode-starter",
-  "sourceCommit": "67218c0bad07151e0f8dc6ad62ec007f610643ec",
+  "sourceCommit": "81cc5957c16f977ad0c1a6da2d13ad69e78ce3e9",
   "policySha256": "115f536076f77446219013f4bd6ddb5adb6fbcc9200beb4a59979ed0a883e149",
   "publisherVerified": false,
   "automaticApply": false,
   "fileCount": 153,
-  "totalBytes": 2309273,
+  "totalBytes": 2319964,
   "files": [
     {
       "path": ".claude/skills/dataverse-report-wizard/SKILL.md",
@@ -24,8 +24,8 @@
       "category": "claude-asset",
       "consumerAction": "explicit-review",
       "gitMode": "100644",
-      "size": 29049,
-      "sha256": "66e81f5b856bc4e545cccf38363862131659a00ef457282d037b6fd6ff2908bb"
+      "size": 29289,
+      "sha256": "d93edb7d1ac919437477e45ede0e695a2821ac8d602a22ba4e33d89ce3c9a0f2"
     },
     {
       "path": ".github/copilot-instructions.md",
@@ -40,8 +40,8 @@
       "category": "copilot-asset",
       "consumerAction": "explicit-review",
       "gitMode": "100644",
-      "size": 19790,
-      "sha256": "1e13b6bbda537f0d152998a21d24534f56def84f5316b89943efbd42863420b5"
+      "size": 19959,
+      "sha256": "6e6a1b408cc91ffd396e56163b55b341d12e016d2dc8f66283bc0f02bdb54cee"
     },
     {
       "path": ".github/skills/dataverse-report-wizard/SKILL.md",
@@ -56,8 +56,8 @@
       "category": "copilot-asset",
       "consumerAction": "explicit-review",
       "gitMode": "100644",
-      "size": 23591,
-      "sha256": "d1d9871286ed3492d3b1b4ade1c9692f0d3377ac1e409075fc054ab47569e934"
+      "size": 23814,
+      "sha256": "e5ecbeef316ddb664d20c237167b9b5ad3169d7d259de10a92c8a984eceb9681"
     },
     {
       "path": ".github/skills/power-platform-wizard-init/references/progress-monitoring.md",
@@ -112,8 +112,8 @@
       "category": "shared-doc",
       "consumerAction": "explicit-review",
       "gitMode": "100644",
-      "size": 61463,
-      "sha256": "94293eebf56db431ff3057a1527fee7746b1af7fc56ac927a2bc783d42e9e3f8"
+      "size": 62468,
+      "sha256": "203538cd6ea676774551c3c330cdaf8a54ba554040e7961951a9266074ab7ddd"
     },
     {
       "path": "SECURITY.md",
@@ -128,8 +128,8 @@
       "category": "shared-doc",
       "consumerAction": "explicit-review",
       "gitMode": "100644",
-      "size": 14280,
-      "sha256": "bbda597aee76bad84033c41bd48b8e4742a0fb7ffa94830369f50fbeca8ef738"
+      "size": 14648,
+      "sha256": "bfe128f1ad5ca8a27638698cbe6d1aedebb2cc76b220e4daf7a52d842a1a752f"
     },
     {
       "path": "distribution/ownership-policy.json",
@@ -160,8 +160,8 @@
       "category": "shared-doc",
       "consumerAction": "explicit-review",
       "gitMode": "100644",
-      "size": 2956,
-      "sha256": "7f0f88eb1c8cf347f5f06d4492977dab859d7953d8dd66e8ff30c68d40b365ce"
+      "size": 9247,
+      "sha256": "40db69614dce61e39b31d1738fedafdf16454249d7a66d1eb6da4ae23b732559"
     },
     {
       "path": "docs/dataverse-report-wizard.md",
@@ -200,8 +200,8 @@
       "category": "shared-doc",
       "consumerAction": "explicit-review",
       "gitMode": "100644",
-      "size": 42439,
-      "sha256": "e361e465af2efe0000c7fe3b946515ebac572f53d2126a1d3f54e9bf66670741"
+      "size": 42723,
+      "sha256": "7947c908520bbb6461aab0e4b6d80902a6b0e1fefc34602a5aa0d2e4edcd562c"
     },
     {
       "path": "docs/policies/authorization-and-execution.md",
@@ -272,8 +272,8 @@
       "category": "shared-doc",
       "consumerAction": "explicit-review",
       "gitMode": "100644",
-      "size": 30554,
-      "sha256": "27947c69957f29cbca0b0005bc965b36eaea1cc1624ef347dcef0683020cc145"
+      "size": 30778,
+      "sha256": "25dc4a9e5e5cc32c81745751d7afa05034bc2dabc861f6990aa3cc4663d0d43f"
     },
     {
       "path": "docs/wizard-hardening-runbook.md",
@@ -488,8 +488,8 @@
       "category": "core-runtime",
       "consumerAction": "explicit-review",
       "gitMode": "100644",
-      "size": 125723,
-      "sha256": "1d5e87585cc6c87b1072148ff6d32f08b6f03f869a3d4f4d8b2ec388038cdc0d"
+      "size": 126217,
+      "sha256": "0fff79db4ebf723c6561b0ac44058e5bc4c0be83e01da03cd4da171812033175"
     },
     {
       "path": "scripts/bootstrap/06-demo-script-wizard.ps1",
@@ -1176,8 +1176,8 @@
       "category": "validation",
       "consumerAction": "explicit-review",
       "gitMode": "100644",
-      "size": 20350,
-      "sha256": "534280d8174552856877d427210d10c050da3c4ad6cd3d40959d820761c6d293"
+      "size": 21743,
+      "sha256": "abb416c35bfb557556c5e9340a8900f24abe9c82d99b457c4214b1e78f1ca6e4"
     },
     {
       "path": "scripts/ci/test-wizard-update.ps1",
