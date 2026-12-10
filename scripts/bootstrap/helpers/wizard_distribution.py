@@ -1,21 +1,23 @@
-"""Component: H009 candidate distribution inventory, version 0.1.0.
+"""Component: H009 candidate distribution inventory and archive, version 0.2.0.
 
 File: scripts/bootstrap/helpers/wizard_distribution.py
 Environment: Python 3.10+ standard library and Git; offline, read-only source.
 Inventories exact Git blob bytes, never the working tree or a moving ref.
-Candidate metadata is not publisher trust, an install bundle or Apply permission.
+Candidate artifacts are not publisher trust, an installer or Apply permission.
 """
 from __future__ import annotations
 
 import argparse
 import hashlib
+import io
 import json
 from pathlib import Path
 import re
 import sys
+import zipfile
 
 from wizard_update import (OFFICIAL, RESERVED, UpdateError, canonical, check_chain,
-                           fail, git, parse_json, read_json, write_exclusive)
+                           fail, git, parse_json, read_bytes, read_json, write_exclusive)
 
 
 REPOSITORY = "bradlaw76/power-platform-vscode-starter"
@@ -153,6 +155,25 @@ def inventory(root: Path, commit: str, policy_path: Path) -> dict:
             "fileCount": len(files), "totalBytes": total, "files": files}
 
 
+def archive_bytes(root: Path, commit: str, manifest: dict) -> bytes:
+    if manifest["sourceCommit"] != commit:
+        fail("Archive source identity mismatch")
+    output = io.BytesIO()
+    with zipfile.ZipFile(output, "w", compression=zipfile.ZIP_STORED) as archive:
+        for entry in manifest["files"]:
+            name = safe_name(entry["path"])
+            data = git(root, "cat-file", "blob", commit + ":" + name)
+            if (len(data) != entry["size"]
+                    or hashlib.sha256(data).hexdigest() != entry["sha256"]
+                    or entry["gitMode"] not in {"100644", "100755"}):
+                fail("Archive content differs from source inventory")
+            item = zipfile.ZipInfo(name, date_time=(1980, 1, 1, 0, 0, 0))
+            item.create_system = 3
+            item.external_attr = int(entry["gitMode"], 8) << 16
+            archive.writestr(item, data)
+    return output.getvalue()
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root", required=True, type=Path)
@@ -161,19 +182,41 @@ def main(argv: list[str] | None = None) -> int:
     output = parser.add_mutually_exclusive_group(required=True)
     output.add_argument("--output", type=Path)
     output.add_argument("--verify", type=Path)
+    archive = parser.add_mutually_exclusive_group()
+    archive.add_argument("--archive", type=Path, help="Create an exact-source candidate ZIP; no installation.")
+    archive.add_argument("--verify-archive", type=Path, help="Require byte-identical canonical candidate ZIP.")
     args = parser.parse_args(argv)
     try:
+        if (args.archive and not args.output) or (args.verify_archive and not args.verify):
+            fail("Archive creation requires --output; archive verification requires --verify")
         result = inventory(args.root, args.commit, args.policy)
+        archive_result = {}
+        package = None
+        if args.archive or args.verify_archive:
+            package = archive_bytes(args.root, args.commit, result)
+            archive_result = {"archiveSha256": hashlib.sha256(package).hexdigest(),
+                              "archiveBytes": len(package)}
         if args.verify:
             if canonical(read_json(args.verify)) != canonical(result):
                 fail("Candidate inventory differs from exact source or policy")
+            if args.verify_archive and read_bytes(args.verify_archive, 40 * 1024 * 1024) != package:
+                fail("Candidate archive differs from exact owned source bytes")
             status = "verified-candidate"
         else:
-            write_exclusive(check_chain(args.output), (json.dumps(result, indent=2) + "\n").encode())
+            destinations = [check_chain(args.output)]
+            if args.archive:
+                destinations.append(check_chain(args.archive))
+            if len({str(path).casefold() for path in destinations}) != len(destinations):
+                fail("Candidate output paths must be distinct")
+            if any(path.exists() or not path.parent.is_dir() for path in destinations):
+                fail("Candidate output exists or parent directory is unavailable; nothing overwritten")
+            if args.archive:
+                write_exclusive(destinations[1], package)
+            write_exclusive(destinations[0], (json.dumps(result, indent=2) + "\n").encode())
             status = "generated-candidate"
         print(json.dumps({"status": status, "sourceCommit": args.commit,
                           "fileCount": result["fileCount"], "totalBytes": result["totalBytes"],
-                          "publisherVerified": False, "automaticApply": False}))
+                          "publisherVerified": False, "automaticApply": False, **archive_result}))
         return 0
     except (UpdateError, OSError, ValueError, KeyError, TypeError) as exc:
         print(json.dumps({"status": "blocked", "error": str(exc)}))

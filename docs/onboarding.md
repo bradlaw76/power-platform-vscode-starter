@@ -26,6 +26,13 @@ Direct stage 30 requires `-ScenarioSlug` or an unambiguous
 
 Use this document when setting up this repo for the first time in VS Code.
 
+Existing applications can resume local discovery/planning through the
+[separate-source evaluation procedure](coworker-quickstart.md#resume-an-existing-demo-now-source-evaluation).
+It uses the full runtime's existing intake and a new scenario there, leaves the
+application unchanged and needs neither official updater activation nor optional
+Automation. It is not a consumer installation, a new bootstrap stage or a change
+to the build sequence below; live work retains all existing gates.
+
 The terminal shows the [H009 installed-version banner](wizard-updates.md) before
 discovery, offline and without another question or build stage. Chat agents use
 the confirmed runtime's `04-check-wizard-update.ps1 -Action Status`. Review

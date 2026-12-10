@@ -5,6 +5,109 @@ repairs, and returning installations. Follow [onboarding](onboarding.md) for
 the authoritative bootstrap order. Dataverse is the application's data platform;
 PAC CLI is the Power Platform command-line tool. A solution groups components.
 
+## Resume an existing demo now: source evaluation
+
+**Supported for local discovery and planning; not an installation or upgrade.**
+You do not need the unfinished official updater or optional Automation package
+for this path. Keep your demo and its older framework files unchanged. Use a
+separate full source checkout for the newer planning tools.
+
+1. **Access and select:** use the repository URL and an owner-selected full
+   evaluation commit from the current handoff below. Follow the clone/pin
+   commands in [obtain the source](#obtain-the-selected-source-without-changing-an-old-installation).
+   Source selection is not publisher verification or a release.
+2. **Open your demo:** open your existing application folder in VS Code, not
+   the framework folder. Keep its custom instructions and working changes.
+   The natural-language prompt below explicitly points Copilot at the separate
+   runtime; an external skill is not automatically installed as a slash command.
+3. **Record the baseline:** inspect local instructions, Git branch/HEAD/status,
+   any actual prior source receipt or saved startup source SHA, and existing
+   profile/contract versions. Your application's Git HEAD and a profile version
+   do not establish its framework source SHA. If that baseline cannot be proven,
+   report **unknown**; read-only evaluation can continue, but an in-place upgrade
+   cannot be inferred. Compare known old/new framework commits and owned files
+   when available; retain customized/unknown files as conflicts, never overwrite.
+4. **Preserve and inspect:** make a verified local backup outside the app:
+   committed Git history plus selected current instructions, configuration,
+   planning, solution source and untracked work. Record hashes and exclusions;
+   verify recovery into a new directory, never restore over the working app.
+   Do not copy credentials or upload this backup. A Git bundle alone omits dirty,
+   untracked and ignored files; report incomplete backup coverage explicitly.
+   Inspect local solution exports, forms/views/flows, accepted specs and open
+   tasks. Local files are not proof of current deployed Dataverse state.
+5. **Use the separate source:** run these from any terminal, substituting your
+   confirmed runtime path. PowerShell 7 and Python 3.10+ must be available.
+
+   ```powershell
+   $runtime = 'C:\Wizard\starter-candidate'
+   pwsh "$runtime\scripts\bootstrap\04-check-wizard-update.ps1" -Action Status -AsJson
+   pwsh "$runtime\scripts\bootstrap\12-check-wizard-capabilities.ps1" `
+       -RepoRoot $runtime -PlanningWorkspaceRoot $runtime -RequireNativeBuild
+   # Optional guided terminal intake, after current-state discovery:
+   pwsh "$runtime\scripts\bootstrap\05-start-wizard.ps1" -Retrofit -WorkspaceRoot $runtime
+   ```
+
+   Both roots in that preflight intentionally select the full source checkout,
+   **not the application**. Do not initialize instructions or install runtime
+   files in your demo. A missing runtime dependency blocks the affected command,
+   not independent read-only examination. No WSL or Automation is required.
+6. **Plan only the remaining work:** use a new scenario slug in the runtime.
+   Preserve existing solution/publisher/native IDs and accepted application
+   requirements. Outputs go to the runtime's `specs/<new-slug>/` and planning
+   defaults to its `.env.ps1`, not your application. Use a fresh evaluation
+   checkout if it already has credentials/defaults. For local-only intake enter
+   `not selected - local planning only` when an environment is requested.
+   Its source-control preflight describes the runtime checkout; separately record
+   your application's source-control facts and do not confuse the two.
+7. **Resume safely:** review the current-state specification, remaining-work
+   plan and tasks against your demo. Prioritize a small repair with dependencies
+   and acceptance criteria. Propose exact future app changes and their backup/
+   recovery scope; do not copy all generated files or start a replacement app.
+   This evaluation does not authorize implementation, authentication or live
+   Dataverse writes. Keep official Update/Apply disabled.
+
+### Copy-ready Copilot prompt
+
+Replace the runtime path and use this in your existing demo's VS Code chat:
+
+```text
+Resume this existing Power Platform demo using the separate source-evaluation
+runtime at C:\Wizard\starter-candidate. This application folder is not the runtime.
+Read this app's existing instructions first and preserve every custom rule.
+Then read that runtime's AGENTS.md, canonical execution policy,
+.github/skills/power-platform-wizard-init/SKILL.md and docs/coworker-quickstart.md.
+Use its "Resume an existing demo now: source evaluation" path.
+
+Local discovery and planning only. Do not install/copy/upgrade framework files
+or instructions in my demo, change my app, authenticate, run build/Apply,
+commit, push, or write to Dataverse. Do not require official publisher approval
+or optional Automation for independent read-only source evaluation.
+
+Identify my actual prior framework baseline if provable; otherwise say unknown.
+Record app and runtime identities separately. Review existing local solution
+source, tables, forms, views, flows, specs and tasks; distinguish observed source
+from unknown deployed state. Identify compatible improvements, conflicts,
+missing dependencies and unfinished work. Preserve solution/publisher/native IDs.
+Make and verify a local external backup of the selected current app files and
+Git history, including selected dirty/untracked work; report omissions and do
+not copy credentials. Never test recovery over the working application.
+
+Check capabilities in the full runtime, not this incomplete consumer layout.
+Ask only material unresolved questions. Use a new evaluation scenario in the
+runtime for current-state spec.md, remaining-work plan.md and tasks.md; do not
+replace existing app plans. If terminal intake is useful, invoke the runtime's
+05-start-wizard.ps1 -Retrofit -WorkspaceRoot <runtime>, never -WorkspaceRoot <app>.
+Explain what is immediately usable, what needs approval or migration, and the
+smallest safe next development step. Do not claim deployed or live verification.
+```
+
+Acceptance covers an independent full source checkout, greenfield and retrofit
+terminal planning, an incompatible legacy consumer profile, preserved custom
+instructions/settings/dirty and untracked work, external backup recovery and a
+missing-dependency failure followed by source recovery. Actual Copilot acceptance
+is recorded separately in the existing release handoff; do not infer it from
+these terminal checks.
+
 ## Release status and version selection
 
 **No official installable framework release is currently available.** The
@@ -21,7 +124,7 @@ need a stable installation into an application repository now, stop: the
 official installer/update and publisher gates are not implemented/approved.
 The following is explicit source evaluation, not a bypass of those gates.
 
-### Obtain the reviewed source without changing an old installation
+### Obtain the selected source without changing an old installation
 
 Choose a new, unused folder. Substitute the approved full 40-character commit
 from the review handoff, not a moving branch name:
@@ -54,6 +157,14 @@ pwsh ./scripts/bootstrap/00-prereq-check.ps1
 ```
 
 The check requires Git, VS Code, PowerShell 7 or later, Azure CLI, and Power Platform CLI (PAC CLI). It may write ignored telemetry under `.wizard-metrics/`; it does not authenticate or mutate Dataverse.
+Planning capability validation also requires **Python 3.10 or later**, callable
+as `python`. The prerequisite script does not currently check it. Verify
+`python --version` before continuing; use the interpreter approved for your
+workstation rather than silently installing or substituting one. The separately
+versioned Automation package is optional for basic guided planning, not bundled
+with Starter. Automation `0.2.2rc2` requires Python 3.11 or later; its optional
+browser path additionally requires the separately approved Playwright dependency
+and browser installation. Do not infer either from a copied Starter archive.
 
 Check source identity and required runtime assets from that source root:
 
@@ -115,7 +226,13 @@ preflight without compatible profile/guides/payload layout and runtime closure.
 Do not copy the full framework into an existing app, fabricate installation
 receipts, or relax preflight to make this appear successful. An existing complete
 reviewed planning/runtime layout can continue; otherwise retain the diagnostics
-and wait for the supported installation path.
+for an eventual installation. For read-only discovery/planning now, use the
+separate-source evaluation path above; do not block it on official distribution.
+
+Candidate maintainers can construct a deterministic archive through the existing
+[distribution generator](wizard-release-readiness.md#reproducible-candidate-archives).
+Its hashes establish exact source bytes, not an approved publisher. Do not
+extract it over an application repository or treat it as the missing installer.
 
 ## Preview and select the target
 
@@ -176,6 +293,7 @@ See [update and rollback limits](wizard-updates.md).
 | --- | --- | --- |
 | VS Code | Current supported release | `code --version` |
 | PowerShell | 7 or later | `pwsh --version` |
+| Python | 3.10 or later, available as `python` | `python --version` plus capability preflight |
 | PAC CLI | Current Microsoft-supported release | `pac --version` |
 | Azure CLI | Current supported release | `az --version` |
 | Git | Current supported release | `git --version` |

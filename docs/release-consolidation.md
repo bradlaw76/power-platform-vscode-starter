@@ -11,6 +11,113 @@ historical "not integrated in main" statements below only where ancestry or
 current-file evidence establishes integration. Historical acceptance is not
 silently promoted to current evidence.
 
+### Owner-authorized existing-consumer adoption continuation
+
+This update supersedes the earlier owner-unavailable/uncommitted disposition
+below. The owner authorized tested changes on the existing PR23/PR31 branches,
+exact-head review requests and isolated native Copilot/source-planning
+acceptance. No merge, official release, publisher activation or Dataverse
+mutation is authorized. Immediate adoption is deliberately independent of the
+unfinished official distribution infrastructure.
+
+The [coworker procedure and copy-ready prompt](coworker-quickstart.md#resume-an-existing-demo-now-source-evaluation)
+now select a separate complete source checkout, keep the application open in
+VS Code, preserve app instructions/configuration and unknown/customized ownership,
+and write a new evaluation scenario only in the runtime. Unknown old framework
+provenance is explicit, never replaced with the app HEAD or profile version.
+Runtime source-control intake is distinct from app source-control facts. The
+same existing intake is used; there is no new installer, executor or build stage.
+
+`test-source-evaluation.ps1` verifies 34 assertions using an independently cloned
+complete runtime: blocked incompatible/incomplete consumer layout, actual
+greenfield/retrofit planning in the runtime, retained existing solution/publisher
+and unresolved view intent, selected-file/Git backup and recovery into a new
+folder, missing-runtime-dependency denial/recovery, and unchanged application
+bytes/membership/mtimes/HEAD/index/dirty and untracked work. No developer-workspace
+script supplies the cloned runtime's execution. These are terminal observations,
+not an installed consumer or native Copilot conversation.
+
+Automation's test-only Windows correction is published as
+`a9173decac60d8f3f1bafbcb5fbfdf885c622079` on existing
+[Automation PR31](https://github.com/bradlaw76/Power-Platform-vs-code-starter-automation-pipeline/pull/31).
+Its exact-head browser, verify and generic-content hosted checks pass.
+The [established Codex review receipt](https://github.com/bradlaw76/Power-Platform-vs-code-starter-automation-pipeline/pull/31#issuecomment-7604001733)
+reports no major issues on that commit. It is not owner merge/release approval.
+Focused native Windows results remain 33 passed/four honest real-symlink
+capability skips; native symlink privilege and wider intermittent WSL Git-init
+limitations are not declared solved.
+
+Starter publication follows the existing two-commit source/policy then pinned
+inventory procedure. Exact published heads, final inventory/archive digests,
+exact-head local/hosted results and actual consumer Copilot session evidence are
+recorded in [PR23](https://github.com/bradlaw76/power-platform-vscode-starter/pull/23)
+and the existing external consolidated report; do not promote earlier results.
+The [licensing inventory and consolidated recommendations](wizard-release-readiness.md#current-licensing-inventory-and-deferred-decisions)
+reuse D01-D10. Source evaluation neither selects a repository license nor
+redistribution authority. Optional Automation remains separate/private.
+
+**Adoption boundary:** immediate local discovery/planning from reviewed source
+is testable without the official updater. A newly installed complete consumer
+runtime, executable install/upgrade/rollback, authenticated immutable
+distribution, production anti-rollback and required native filesystem/host
+acceptance remain official-release blockers. Formal exact-head review and CI
+must be read from their current records. No trust/fixture guard is weakened.
+The protected audit remains **HANDOFF NOT WRITTEN - BLOCKED**.
+
+### Final-runtime continuation - 2026-12-10
+
+The refreshed remote heads remain Starter
+`7a4fc7cae819fe842efc737dad37c121be55337d` (PR23) and Automation
+`a51c380cbac215282d30ee4df4e9e2fa71d9d6ce`
+([Automation PR31](https://github.com/bradlaw76/Power-Platform-vs-code-starter-automation-pipeline/pull/31)).
+Both retain their previously successful exact-head hosted checks. No new
+consolidation or H allocation is needed.
+
+The bounded local continuation extends H009's existing Git-blob inventory
+generator with deterministic candidate ZIP creation and exact canonical-byte
+verification. Eight distribution regressions pass, including source-byte
+preservation, no-overwrite and hostile/extra archive entries. The committed
+153-file inventory still verifies against its original source. These edits
+are not a new committed/reviewed candidate; do not relabel old CI or inventory.
+
+Actual construction/verification of the unchanged PR23 source yields 153 files,
+2,343,672 archive bytes, SHA-256
+`ff007b32a3a06ac35b566dcd7c74de2abaffd83946ce238999acac4526a90bef`.
+Extracted into an isolated artifact-validation directory, source/native
+preflight passes, but planning preflight correctly blocks on absent `payloads/`.
+No Git source revision is invented for that no-Git copy. This is package
+construction/closure evidence, not consumer installation.
+
+Fresh empty/existing synthetic Git consumers confirm ten new instruction
+files in the empty case, unchanged repeat bytes/mtimes and preserved Git
+HEAD/index. Existing application files, custom instructions, editor settings,
+accepted specification and payload remain intact; no assets are added over
+that customized installation. Both consumers still fail full planning preflight.
+Current greenfield/retrofit terminal mode regressions and actual workstation
+prerequisite/VersionOnly/Status/source checks pass; none establishes a newly
+installed Copilot conversation.
+
+The paired isolated Automation continuation reproduces the four Windows
+`WinError 1314` test-setup errors. Local test changes separate independent
+checks and capability-gate only real symlink creation: focused Windows results
+are 33 passed, four explicit capability skips. Runtime containment and host
+security settings are unchanged. WSL executes 19 outcome tests and a separate
+three-test Git-boundary selection successfully, including real symlink denial.
+Wider WSL selections still encounter intermittent Git initialization errors;
+native Windows symlink denial remains unverified. These are local changes,
+not new PR31 or full supported-host acceptance results.
+
+One consolidated owner request covered H009 trust decisions, licensing, native
+acceptance and commit/push authority; the owner was unavailable. No publisher
+policy, license, live target, message-submission consent or branch publication
+authority is inferred. Official/consumer Apply stays disabled. Real runtime
+installation, executable upgrade/rollback, production trust verification,
+installed Copilot acceptance and formal exact-final-head review remain open,
+not merely documentation tasks. No stable coworker procedure can be certified.
+Use the updated [quick start](coworker-quickstart.md) for verified source
+evaluation, including its explicit Python prerequisite and installation stop.
+The protected audit remains **HANDOFF NOT WRITTEN - BLOCKED**.
+
 ### Baseline and bounded integration
 
 - Starter main: `f75f0d726103873e4d08839ce394492d96bf3728`.

@@ -118,6 +118,11 @@ Copied Copilot and installed Claude skills are classified separately; consumer/
 skill Apply remains read-only until exact bundle ownership is approved.
 The existing installer is not H009 transactional Apply and must not be used to
 bypass local-edit conflicts or trust gates.
+The existing H009 inventory generator can now construct and verify a
+[deterministic candidate ZIP](wizard-release-readiness.md#reproducible-candidate-archives).
+This is offline artifact preparation from exact owned Git blobs, not consumer
+installation. It supplies neither publisher trust nor external dependencies,
+project planning layout or permission to replace application files.
 The [candidate ownership inventory](../distribution/ownership-policy.json) lists
 source assets only. Its [topology and trust policy](wizard-release-readiness.md)
 requires explicit review of local instructions and verified installed-bundle

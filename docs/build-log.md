@@ -4,6 +4,69 @@ Record each build run here. One row per execution.
 
 Use this to document what was planned, built, validated, and promoted.
 
+## Owner-authorized existing-consumer adoption - H008/Q13
+
+- Supersedes the previous owner-unavailable publication hold, not publisher,
+  licensing, merge/release or live-environment restrictions.
+- Existing source intake is documented for separate complete-runtime evaluation.
+  Application instructions/configuration and accepted plans stay unchanged;
+  app/framework baseline, Git state and unknown provenance remain distinct.
+  Quickstart includes one existing-demo procedure and copy-ready Copilot prompt.
+- Independent-clone source acceptance: 34 assertions; actual greenfield and
+  retrofit planning, existing solution/publisher/view intent, external backup
+  and recovery rehearsal, runtime dependency denial/recovery and full selected
+  application-byte/Git-state preservation. Source fixtures are not native UI.
+- Distribution unit regressions: eight passed. Changing the allowlist to include
+  the focused validation script intentionally invalidates the old policy-bound
+  inventory until regenerated against the committed source/policy. Do not waive
+  that failure or label a dirty-tree inventory as provenance.
+- Automation candidate `a9173decac60d8f3f1bafbcb5fbfdf885c622079` is published
+  to existing PR31; exact-head hosted verify/browser/generic-content pass.
+  Established Codex exact-head receipt reports no major issues. Windows focused
+  33 passed/four capability skips; containment controls unchanged.
+- Licensing inventory/recommended existing D01-D10 policy recorded without
+  selecting licenses or activating trust. Starter helpers need Python 3.10+;
+  optional Automation needs 3.11+; neither is implicitly installed.
+- Exact final Starter source/inventory heads, hosted checks, formal review and
+  actual consumer Copilot evidence belong in the existing PR23 and external
+  consolidated report linked by the [release handoff](release-consolidation.md).
+- App/sitemap/inventory/sync/publish/export: not performed. Official executable
+  consumer installation/update remains disabled, not a prerequisite for
+  independent local source planning. No merge, release or live mutation.
+
+## Final consumer-runtime continuation - H008/Q13, 2026-12-10
+
+- Refreshed unchanged PR23/Automation PR31 heads; retained H009 updater,
+  ownership policy and fail-closed publisher/consumer Apply. Worked in isolated
+  short-path checkouts; original dirty workspace and owner lanes preserved.
+- Existing H009 inventory generator now creates/verifies deterministic candidate
+  archives, without extraction, hooks, installation or consumer replacement.
+  Eight focused distribution tests pass; original committed inventory verifies.
+- Built/verified actual unchanged PR23 archive: 153 owned files, 2,343,672
+  archive bytes; exact digest and current boundaries are in the existing
+  [release handoff](release-consolidation.md#final-runtime-continuation---2026-12-10).
+  Isolated extracted source passes native/source preflight, while missing
+  consumer planning layout correctly blocks intake.
+- Empty/existing consumer instruction initialization and repeat preserve app
+  bytes, custom instructions/settings, accepted specs/payloads, Git HEAD/index
+  and repeat mtimes. Both full installations remain blocked; this is not a
+  runtime-installation pass.
+- Actual workstation prerequisites, Python identity, VersionOnly, Status,
+  source preflight, terminal mode regressions and documentation consistency
+  pass. Pylance transport was unavailable; Python AST and executed tests
+  provide syntax/runtime evidence instead, not editor diagnostics.
+- Owner unavailable for the consolidated trust/licensing/native/publication
+  decisions. Local edits are not a reviewed final commit; no new candidate
+  inventory is fabricated from them. Consumer Apply, native acceptance,
+  formal final review, merge and release remain blocked.
+- Paired local Automation tests replace four symlink-privilege setup errors
+  with explicit capability skips while retaining independent checks: Windows
+  focused 33 passed/four skips; WSL outcome 19 passed and separate Git-boundary
+  three passed. Native Windows symlink acceptance and intermittent wider WSL
+  Git initialization remain unresolved, not green full-host acceptance.
+- App/sitemap/inventory/sync/publish/export: not performed; no live Dataverse,
+  security setting, publisher registration or official release changed.
+
 ## Canonical consumer-readiness consolidation - H008/Q13 continuation
 
 - Baseline: Starter `f75f0d726103873e4d08839ce394492d96bf3728`; paired

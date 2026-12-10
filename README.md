@@ -94,6 +94,8 @@ reproduce its procedures here.
 | Optional workload and source notes | [Wizard contract](docs/wizard-contract-v1.md); explicit new-Dynamics intent and schema-validated review notes, without extra mandatory discovery prompts or source fetching |
 | Explicit scenario slug guard | [Hardening runbook](docs/wizard-hardening-runbook.md); explicit context slugs require lowercase letters/numbers and single hyphens; legacy default selection is unchanged |
 | H009 version/update manager | [Version and safe updates](docs/wizard-updates.md); offline startup identity with PowerShell-relative runtime paths, Windows checkout-aware Git status, shared explicit choices, stable-only discovery, exact ownership-aware preview and guarded fixture recovery; [candidate distribution and release trust](docs/wizard-release-readiness.md); official Apply remains blocked without publisher policy |
+| H008/Q13 candidate archive integrity | The existing [H009 inventory generator](docs/wizard-release-readiness.md#reproducible-candidate-archives) builds deterministic exact-owned Git-blob ZIPs and verifies canonical archive bytes without extraction. Rejects altered/extra/link entries and output collisions; candidate artifacts are not authenticated releases, complete consumer installations or updater authority. |
+| Existing-demo source evaluation | [Coworker quickstart](docs/coworker-quickstart.md#resume-an-existing-demo-now-source-evaluation): use a separate full source checkout for local discovery/retrofit planning while preserving the application, unknown/customized framework files and instructions. Existing intake writes a new scenario in the runtime; no consumer installation, optional Automation, official updater activation or live authority. Independent checkout, external backup/recovery, greenfield/retrofit and dependency-failure acceptance lives in `test-source-evaluation.ps1`. |
 | Development-first instruction inheritance/migration | [Shared local instruction lifecycle](docs/wizard-updates.md#local-instruction-inheritance-and-migration); new terminal/chat projects inherit actual policy and assets; existing H009 transactions preview, preserve customizations, back up and recover instruction-only changes without upgrading runtime or bypassing official release gates |
 | H010 reporting consent | [Discovery contract](docs/wizard-contract-v1.md#reporting-consent-h010); native/HTML/both/none in the existing consolidated confirmation, explicit provenance, unconfirmed/not-applicable states, current-consent checks before resume, independent native/HTML stage selection and separate mapping approval; no legacy artifact migration |
 | Q13-R7 native source integration | Existing stages 30/65/90 reuse semantic and requirements-backed HTML gates from exact prior source `378ebd0a90c609207b767a9bac81ab72f4c98f35`; preflight checks actual source hooks and explicit runtime asset closure. Offline real-path regressions are not native acceptance. FAST-dependent Apply stays blocked; no release/publisher identity or automatic installation is granted. |
@@ -106,6 +108,16 @@ For coverage/preflight changes, also align the one coverage schema, task/criteri
 links, installed runtime API/version/origin probe, packaging ownership policy and
 existing handoff/build log. Refresh candidate inventory only against the eventual
 exact committed source; do not publish a dirty-tree inventory as a release.
+For candidate archive changes, keep the existing distribution generator/tests,
+ownership exclusions, release-readiness contract and consumer distribution/
+quickstart boundaries aligned. Preserve exact-source generation, canonical
+verification, output no-overwrite and disabled consumer Apply. Do not equate
+archive construction with executable installation, native or agent acceptance.
+For source-evaluation changes, keep the quickstart, both skills, shared prompt,
+onboarding and separate-checkout acceptance aligned. Preserve application bytes,
+Git state and unknown ownership; distinguish runtime and app source-control facts.
+Keep official installation/trust gates independent and closed; native Copilot
+acceptance requires an actual consumer session, not terminal fixtures alone.
 For worker handoff corrections, preserve fresh source/verifier reconciliation,
 explicit task-ID forwarding and canonical holds in both entrypoints and tests.
 For Choice readback changes, keep creation and existing-column validation aligned;

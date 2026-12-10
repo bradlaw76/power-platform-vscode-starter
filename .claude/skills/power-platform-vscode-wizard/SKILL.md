@@ -40,6 +40,18 @@ material app/schema changes require affected `spec.md`, `plan.md`, `tasks.md`
 planning. Routine authorized corrections reuse accepted behavior and reconcile
 affected notes after implementation and targeted validation.
 
+For an existing demo with an older/incomplete framework, use the separate full
+source-evaluation checkout described in its `docs/coworker-quickstart.md`.
+Preserve application instructions/configuration; record prior provenance or
+unknown, inspect local source, and verify an external selected-file/Git backup.
+Run source/planning preflight in the runtime and terminal retrofit with
+`05-start-wizard.ps1 -Retrofit -WorkspaceRoot <runtime>`, never the app.
+Use a new scenario in that runtime, keeping app/runtime Git identities distinct.
+Read-only discovery need not wait for official publisher approval or installed
+Automation. No app initialization, install/update, copied skills, relaxed build
+preflight or Dataverse authority is implied; missing runtime dependencies still
+block affected commands.
+
 Optional Q29 read-only Playwright diagnostics uses the existing handoff's
 `browser` action and explicit `BrowserConfigPath`; follow project-root
 `docs/framework-handoff.md`. No silent installation or synthetic-to-live claim.
