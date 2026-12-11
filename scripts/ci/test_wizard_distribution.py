@@ -8,6 +8,7 @@ from __future__ import annotations
 
 from copy import deepcopy
 import hashlib
+import io
 import json
 import os
 from pathlib import Path
@@ -16,6 +17,7 @@ import subprocess
 import sys
 import tempfile
 import unittest
+import zipfile
 
 sys.dont_write_bytecode = True
 ROOT = Path(__file__).resolve().parents[2]
@@ -148,6 +150,65 @@ class DistributionTests(unittest.TestCase):
         result = subprocess.run([*command, "--verify", str(output)], capture_output=True, timeout=30)
         self.assertEqual(result.returncode, 2, result.stdout + result.stderr)
         self.assertIn("differs", json.loads(result.stdout)["error"])
+
+    def test_candidate_archive_is_reproducible_exact_owned_blobs_with_git_modes(self):
+        manifest = distribution.inventory(self.root, self.commit, self.policy_path)
+        first = distribution.archive_bytes(self.root, self.commit, manifest)
+        self.root.joinpath(*self.name.split("/")).write_bytes(b"uncommitted customization")
+        self.assertEqual(first, distribution.archive_bytes(self.root, self.commit, manifest))
+        with zipfile.ZipFile(io.BytesIO(first)) as archive:
+            self.assertEqual(archive.namelist(), [self.name])
+            self.assertEqual(archive.read(self.name), b"VALUE = 'original'\n")
+            self.assertEqual(archive.getinfo(self.name).external_attr >> 16, 0o100644)
+        modified = deepcopy(manifest)
+        modified["files"][0]["sha256"] = "0" * 64
+        with self.assertRaises(distribution.UpdateError):
+            distribution.archive_bytes(self.root, self.commit, modified)
+
+    def test_archive_cli_verifies_bytes_and_rejects_extra_alias_and_link_entries(self):
+        output = self.root / "candidate.json"
+        archive = self.root / "candidate.zip"
+        command = [sys.executable, "-B", str(ROOT / "scripts/bootstrap/helpers/wizard_distribution.py"),
+                   "--root", str(self.root), "--commit", self.commit, "--policy", str(self.policy_path)]
+        result = subprocess.run([*command, "--output", str(output), "--archive", str(archive)],
+                                capture_output=True, timeout=30)
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+        original = archive.read_bytes()
+        receipt = json.loads(result.stdout)
+        self.assertEqual(receipt["archiveSha256"], hashlib.sha256(original).hexdigest())
+        verify = [*command, "--verify", str(output), "--verify-archive", str(archive)]
+        self.assertEqual(subprocess.run(verify, capture_output=True, timeout=30).returncode, 0)
+        for name, mode in (("../outside.py", 0o100644), (self.name.upper(), 0o100644),
+                           ("unexpected.py", 0o100644), ("link.py", 0o120777)):
+            archive.write_bytes(original)
+            with zipfile.ZipFile(archive, "a") as changed:
+                entry = zipfile.ZipInfo(name)
+                entry.external_attr = mode << 16
+                changed.writestr(entry, b"unapproved")
+            with self.subTest(path=name):
+                result = subprocess.run(verify, capture_output=True, timeout=30)
+                self.assertEqual(result.returncode, 2, result.stdout + result.stderr)
+        archive.write_bytes(original + b"unapproved trailing bytes")
+        self.assertEqual(subprocess.run(verify, capture_output=True, timeout=30).returncode, 2)
+
+    def test_archive_output_conflicts_do_not_create_or_replace_other_artifacts(self):
+        output = self.root / "candidate.json"
+        archive = self.root / "candidate.zip"
+        archive.write_bytes(b"retain existing artifact")
+        command = [sys.executable, "-B", str(ROOT / "scripts/bootstrap/helpers/wizard_distribution.py"),
+                   "--root", str(self.root), "--commit", self.commit, "--policy", str(self.policy_path),
+                   "--output", str(output), "--archive", str(archive)]
+        result = subprocess.run(command, capture_output=True, timeout=30)
+        self.assertEqual(result.returncode, 2, result.stdout + result.stderr)
+        self.assertIn("output exists", json.loads(result.stdout)["error"])
+        self.assertFalse(output.exists())
+        self.assertEqual(archive.read_bytes(), b"retain existing artifact")
+        archive.unlink()
+        command[-1] = str(output)
+        result = subprocess.run(command, capture_output=True, timeout=30)
+        self.assertEqual(result.returncode, 2, result.stdout + result.stderr)
+        self.assertIn("distinct", json.loads(result.stdout)["error"])
+        self.assertFalse(output.exists())
 
 
 if __name__ == "__main__":

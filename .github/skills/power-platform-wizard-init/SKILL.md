@@ -93,6 +93,21 @@ policy resume identity.
 
 ## Runtime Compatibility Preflight
 
+For an existing demo using an older/incomplete framework, distinguish the
+application root from an explicitly selected full source-evaluation checkout.
+Follow that checkout's `docs/coworker-quickstart.md` source-evaluation path:
+preserve app instructions/configuration and unknown/customized ownership;
+record old provenance if provable, otherwise unknown; back up selected current
+files and Git history externally and verify recovery without touching the app.
+Read-only local discovery need not wait for official publisher approval.
+Run source/planning preflight in the full runtime, not the consumer. Guided
+terminal evaluation uses `05-start-wizard.ps1 -Retrofit -WorkspaceRoot <runtime>`
+and a new scenario there; never aim it at the app or run app initialization.
+Keep application and runtime Git facts distinct. No installed Automation, copied
+skills, official Update/Apply, app mutation or Dataverse authority is implied.
+Missing runtime dependencies still block the affected executable path. This
+alternative does not relax normal consumer installation/build preflight.
+
 For a confirmed new external project, use the runtime's
 `05-start-wizard.ps1 -WorkspaceRoot <project> -InitializeInstructionsOnly`
 before chat intake. It supplies actual local policy/assets, not a runtime.
@@ -197,6 +212,9 @@ Use the proportional [scenario change impact gate](../../../docs/scenario-change
 - Advanced Builder terminal path: `pwsh ./scripts/bootstrap/05-start-wizard.ps1 -Mode advanced-builder`
 - Framework Acceptance terminal path: `pwsh ./scripts/bootstrap/05-start-wizard.ps1 -Mode framework-acceptance`
 - Retrofit terminal path: `pwsh ./scripts/bootstrap/05-start-wizard.ps1 -Mode advanced-builder -Retrofit`
+- `-Retrofit` without `-Mode` selects Advanced Builder current-state intake.
+  Explicit `-Mode demo-builder -Retrofit` is rejected before planning writes;
+  never infer a new solution/publisher for an existing application.
 
 4. Run the selected mode's intake (do not mix modes)
 - Demo Builder asks six core business questions, two delivery-context questions (goal and timeframe), then one consolidated technical recommendation confirmation. Infer application profile, table/form strategy, entry point, landing view, review app, navigation, relationships/reports, and solution identity. Do not ask about disposable environments, destructive cleanup, retention, acceptance source tags, or rerun-proof engineering.

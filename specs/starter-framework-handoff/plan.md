@@ -1,5 +1,27 @@
 # Implementation plan
 
+## Current canonical consolidation continuation
+
+Start from main `f75f0d726103873e4d08839ce394492d96bf3728` in an isolated
+workspace. Main already contains the source heads of PR19/20/21; do not merge
+them again. Incorporate the bounded PR23 Choice readback/Automation rc2 fixes,
+preserving all newer main behavior. Coordinate the paired Automation PR31
+instead of importing another scheduler, task store or external skill repository.
+
+Run current quality checks and installed-runtime functional regressions, plus
+independent A-E consumer observations. Preserve updater trust/ownership gates.
+If official install/update or native acceptance is unavailable, report a
+source-tested candidate and block the stable-release recommendation. Use the
+existing consumer quick start and release handoff, not competing installers or
+redundant documentation. Refresh source-bound distribution inventories after
+committing shipped changes; verify an external inventory at final HEAD.
+
+Correct the reproduced bare `-Retrofit` routing defect in the existing intake,
+not through a new installer or mode. Extend the existing source-control
+acceptance fixture to exercise omitted mode, existing identity, and rejected
+explicit Demo Builder with byte-preserved planning. Keep shared entry guidance
+aligned and rerun affected mode, parity, contract and installed-handoff checks.
+
 Reuse framework 0.2.1 from its installed Python environment and invoke its CLI.
 Do not copy its task coordinator, Spec Kit journal, deployment executor or lessons.
 

@@ -1,5 +1,17 @@
 # Integration tasks
 
+## Canonical consolidation continuation - 2026-12-10
+
+- [x] Inventory unpublished changes, remote baselines and existing workstream lanes.
+- [x] Isolate integration from all original workspaces and retain H008/Q13 identity.
+- [x] Verify PR19/20/21 ancestry and incorporate only bounded PR23 source fixes.
+- [x] Consolidate consumer entry guidance without claiming an official installer.
+- [x] Execute and record independent A-E consumer observations and applicable checks.
+- [x] Verify paired installed Automation compatibility and source-bound distribution hashes.
+- [x] Prepare the existing integration PR update with exact candidate evidence and blockers.
+- [ ] Satisfy official publisher/installation and required native acceptance gates
+  before recommending a stable consumer release; no merge is authorized here.
+
 - [x] A: Implement explicit handoff/assessment/adoption/preview/sync/disable/resume.
 - [x] B: Preserve standard tables and approved relationship intent in intake.
 - [x] C: Derive durable status from canonical records and preserve task identity.

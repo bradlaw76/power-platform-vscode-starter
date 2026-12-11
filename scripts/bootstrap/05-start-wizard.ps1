@@ -2,9 +2,9 @@
 =============================================================================
 COMPONENT:    Start Wizard
 FILE:         scripts/bootstrap/05-start-wizard.ps1
-VERSION:      0.10.0
+VERSION:      0.10.1
 AUTHOR:       Power Platform VS Code Starter
-LAST UPDATED: 2026-11-24
+LAST UPDATED: 2026-12-10
 ENVIRONMENT:  PowerShell 7 | VS Code | Power Platform Planning Workflow
 
 -----------------------------------------------------------------------------
@@ -49,6 +49,7 @@ v0.8.0  2026-11-22  Preserve accepted native tables and opt-in framework handoff
 v0.8.1  2026-11-22  Gate accepted table coverage and relationship semantics.
 v0.9.0  2026-11-23  Show nonblocking offline H009 version status before intake.
 v0.10.0 2026-11-24  Capture reporting consent in the consolidated recommendation.
+v0.10.1 2026-12-10  Route bare retrofit to current-state intake; reject Demo retrofit.
 
 -----------------------------------------------------------------------------
 NON-NEGOTIABLES
@@ -86,7 +87,8 @@ NON-NEGOTIABLES
 .PARAMETER Retrofit
     Use mid-project retrofit mode. Asks for current state instead of greenfield
     discovery, and generates spec.md reflecting what exists plus plan.md for
-    remaining work.
+    remaining work. Selects advanced-builder when Mode is omitted; explicit
+    demo-builder is rejected because it cannot capture existing solution identity.
 
 .PARAMETER Mode
     Selects discovery depth. Demo Builder uses eight questions and one confirmation. Advanced
@@ -147,6 +149,12 @@ param(
 
 Set-StrictMode -Version Latest
 $ErrorActionPreference = "Stop"
+if ($Retrofit -and $Mode -eq 'demo-builder') {
+    if ($PSBoundParameters.ContainsKey('Mode')) {
+        throw 'Retrofit requires advanced-builder or framework-acceptance; Demo Builder cannot capture existing solution identity.'
+    }
+    $Mode = 'advanced-builder'
+}
 $runtimeRoot = Split-Path (Split-Path $PSScriptRoot -Parent) -Parent
 try {
     . (Join-Path $PSScriptRoot 'helpers/wizard-version.ps1')

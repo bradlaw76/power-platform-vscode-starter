@@ -1,5 +1,223 @@
 # Release consolidation and verified operating modes
 
+## Canonical consumer-readiness consolidation
+
+Current continuation: **H008/Q13**, coordinated through
+[issue #12](https://github.com/bradlaw76/power-platform-vscode-starter/issues/12)
+and the existing [integration PR #23](https://github.com/bradlaw76/power-platform-vscode-starter/pull/23).
+The designated allocator retains new H assignments; this continuation neither
+reserves another number nor renumbers existing work. This section supersedes
+historical "not integrated in main" statements below only where ancestry or
+current-file evidence establishes integration. Historical acceptance is not
+silently promoted to current evidence.
+
+### Owner-authorized existing-consumer adoption continuation
+
+This update supersedes the earlier owner-unavailable/uncommitted disposition
+below. The owner authorized tested changes on the existing PR23/PR31 branches,
+exact-head review requests and isolated native Copilot/source-planning
+acceptance. No merge, official release, publisher activation or Dataverse
+mutation is authorized. Immediate adoption is deliberately independent of the
+unfinished official distribution infrastructure.
+
+The [coworker procedure and copy-ready prompt](coworker-quickstart.md#resume-an-existing-demo-now-source-evaluation)
+now select a separate complete source checkout, keep the application open in
+VS Code, preserve app instructions/configuration and unknown/customized ownership,
+and write a new evaluation scenario only in the runtime. Unknown old framework
+provenance is explicit, never replaced with the app HEAD or profile version.
+Runtime source-control intake is distinct from app source-control facts. The
+same existing intake is used; there is no new installer, executor or build stage.
+
+`test-source-evaluation.ps1` verifies 34 assertions using an independently cloned
+complete runtime: blocked incompatible/incomplete consumer layout, actual
+greenfield/retrofit planning in the runtime, retained existing solution/publisher
+and unresolved view intent, selected-file/Git backup and recovery into a new
+folder, missing-runtime-dependency denial/recovery, and unchanged application
+bytes/membership/mtimes/HEAD/index/dirty and untracked work. No developer-workspace
+script supplies the cloned runtime's execution. These are terminal observations,
+not an installed consumer or native Copilot conversation.
+
+An actual VS Code-hosted Copilot SDK peer conversation subsequently evaluated
+that independent consumer/runtime at source
+`4657a6e9edf4ad96b5e4eb04ee18a10fb3b5dfeb`. It explicitly found the app's custom
+guardrail, read the selected external guidance, ran offline Status/capability
+checks and authored only a new external current-state spec/remaining-work
+plan/tasks. Independent parent verification retained all eight app-file hashes/
+mtimes, branch, dirty/untracked state and exact Git index bytes. Its recorded
+old framework baseline remained unknown; missing deployed form metadata stayed
+unverified. This was an actual SDK peer chat, not automatic instruction-loading
+or independent first-party client acceptance.
+
+The separately opened native VS Code consumer window showed **Restricted Mode**,
+models unavailable, Send disabled and Copilot disabled. No workspace/parent
+trust or security setting was changed; no UI message was submitted. That native
+operator interaction remains unaccepted. The quickstart now explains this
+ordinary local permission boundary separately from deferred official publisher
+trust, and never treats the SDK/terminal observations as bypassing it.
+
+Automation's test-only Windows correction is published as
+`a9173decac60d8f3f1bafbcb5fbfdf885c622079` on existing
+[Automation PR31](https://github.com/bradlaw76/Power-Platform-vs-code-starter-automation-pipeline/pull/31).
+Its exact-head browser, verify and generic-content hosted checks pass.
+The [established Codex review receipt](https://github.com/bradlaw76/Power-Platform-vs-code-starter-automation-pipeline/pull/31#issuecomment-7604001733)
+reports no major issues on that commit. It is not owner merge/release approval.
+Focused native Windows results remain 33 passed/four honest real-symlink
+capability skips; native symlink privilege and wider intermittent WSL Git-init
+limitations are not declared solved.
+
+Starter publication follows the existing two-commit source/policy then pinned
+inventory procedure. Exact published heads, final inventory/archive digests,
+exact-head local/hosted results and actual consumer Copilot session evidence are
+recorded in [PR23](https://github.com/bradlaw76/power-platform-vscode-starter/pull/23)
+and the existing external consolidated report; do not promote earlier results.
+The [licensing inventory and consolidated recommendations](wizard-release-readiness.md#current-licensing-inventory-and-deferred-decisions)
+reuse D01-D10. Source evaluation neither selects a repository license nor
+redistribution authority. Optional Automation remains separate/private.
+
+**Adoption boundary:** immediate local discovery/planning from reviewed source
+is testable without the official updater. A newly installed complete consumer
+runtime, executable install/upgrade/rollback, authenticated immutable
+distribution, production anti-rollback and required native filesystem/host
+acceptance remain official-release blockers. Formal exact-head review and CI
+must be read from their current records. No trust/fixture guard is weakened.
+The protected audit remains **HANDOFF NOT WRITTEN - BLOCKED**.
+
+### Final-runtime continuation - 2026-12-10
+
+The refreshed remote heads remain Starter
+`7a4fc7cae819fe842efc737dad37c121be55337d` (PR23) and Automation
+`a51c380cbac215282d30ee4df4e9e2fa71d9d6ce`
+([Automation PR31](https://github.com/bradlaw76/Power-Platform-vs-code-starter-automation-pipeline/pull/31)).
+Both retain their previously successful exact-head hosted checks. No new
+consolidation or H allocation is needed.
+
+The bounded local continuation extends H009's existing Git-blob inventory
+generator with deterministic candidate ZIP creation and exact canonical-byte
+verification. Eight distribution regressions pass, including source-byte
+preservation, no-overwrite and hostile/extra archive entries. The committed
+153-file inventory still verifies against its original source. These edits
+are not a new committed/reviewed candidate; do not relabel old CI or inventory.
+
+Actual construction/verification of the unchanged PR23 source yields 153 files,
+2,343,672 archive bytes, SHA-256
+`ff007b32a3a06ac35b566dcd7c74de2abaffd83946ce238999acac4526a90bef`.
+Extracted into an isolated artifact-validation directory, source/native
+preflight passes, but planning preflight correctly blocks on absent `payloads/`.
+No Git source revision is invented for that no-Git copy. This is package
+construction/closure evidence, not consumer installation.
+
+Fresh empty/existing synthetic Git consumers confirm ten new instruction
+files in the empty case, unchanged repeat bytes/mtimes and preserved Git
+HEAD/index. Existing application files, custom instructions, editor settings,
+accepted specification and payload remain intact; no assets are added over
+that customized installation. Both consumers still fail full planning preflight.
+Current greenfield/retrofit terminal mode regressions and actual workstation
+prerequisite/VersionOnly/Status/source checks pass; none establishes a newly
+installed Copilot conversation.
+
+The paired isolated Automation continuation reproduces the four Windows
+`WinError 1314` test-setup errors. Local test changes separate independent
+checks and capability-gate only real symlink creation: focused Windows results
+are 33 passed, four explicit capability skips. Runtime containment and host
+security settings are unchanged. WSL executes 19 outcome tests and a separate
+three-test Git-boundary selection successfully, including real symlink denial.
+Wider WSL selections still encounter intermittent Git initialization errors;
+native Windows symlink denial remains unverified. These are local changes,
+not new PR31 or full supported-host acceptance results.
+
+One consolidated owner request covered H009 trust decisions, licensing, native
+acceptance and commit/push authority; the owner was unavailable. No publisher
+policy, license, live target, message-submission consent or branch publication
+authority is inferred. Official/consumer Apply stays disabled. Real runtime
+installation, executable upgrade/rollback, production trust verification,
+installed Copilot acceptance and formal exact-final-head review remain open,
+not merely documentation tasks. No stable coworker procedure can be certified.
+Use the updated [quick start](coworker-quickstart.md) for verified source
+evaluation, including its explicit Python prerequisite and installation stop.
+The protected audit remains **HANDOFF NOT WRITTEN - BLOCKED**.
+
+### Baseline and bounded integration
+
+- Starter main: `f75f0d726103873e4d08839ce394492d96bf3728`.
+- Existing reviewed Starter candidate: `8b49579da4ecead9a874ca3e891553edc6e89669`.
+- Automation main: `c677bfd9e5cbbb88baab582e4edd068b0b6979c7`.
+- Paired Automation candidate: `a51c380cbac215282d30ee4df4e9e2fa71d9d6ce`,
+  package `0.2.2rc2`, existing
+  [Automation PR31](https://github.com/bradlaw76/Power-Platform-vs-code-starter-automation-pipeline/pull/31).
+
+Final source/inventory hashes and exact-head CI belong to the existing PR and
+the external consolidation report. Preserve original worktrees, unpublished
+changes, active sessions, existing PR ownership and the frozen prior inventories.
+The consolidation workspace is independent and does not change `main`.
+
+| Capability/source | Classification | Disposition |
+| --- | --- | --- |
+| Starter PR18/19/20/21 | Already integrated | Their exact heads are ancestors of the recorded main; no duplicate merge. Reporting consent, instruction migration, expired-owner holds, coverage and reliability stay intact. |
+| Starter PR23 / Automation PR31 | Required and missing | Continue the coordinated candidate pair: strict Choice creation/final-readback lifecycle and explicit rc2 API/origin compatibility; current-source reconciliation remains enforced. |
+| Bare terminal `-Retrofit` | Required and missing; corrected here | Reproduced greenfield Demo Builder routing despite the retrofit banner. Omitted mode now selects existing-state Advanced Builder; explicit Demo Builder retrofit fails before writes. Existing solution/publisher, unresolved view intent and Git state are regression-tested. |
+| Authorization, H governance and queued execution / Starter PR17 | Already integrated or superseded | Current canonical policy is byte-identical to PR17's policy. Main additionally has the instruction loader; do not replace newer entry points with the older branch. Reuse scoped authority, not expired/uncertain writer claims. |
+| Legacy cached update advisor | Superseded | Current H009 status/check and instruction transactions are the supported lineage. Do not copy the other branch's advisor or older runner. |
+| Existing runtime installation and safe executable update | Partially integrated; release blocker | Identity, source closure, instruction migration/recovery and fixture update tests exist. No trusted official consumer runtime installation/update is available. Preserve the fail-closed gate. |
+| Greenfield and existing-app adoption | Partially integrated | Complete reviewed layouts and installed Automation support synthetic planning/adoption. A blank/app-only repository receives instructions, not a complete runtime; native discovery/repair requires selected authenticated target and scope. |
+| Automation PR28/29 | Already integrated | Exact heads are ancestors of Automation main/candidate; do not import again. |
+| Lessons and Automation PR34 / PR23 | Partially integrated / superseded | Main already supports task-selected pinned lessons and sustained authorized work. PR34 adds documentation, not durable-auth runtime or changed pins; old PR23 is divergent. Keep their owner lanes; do not replace policy or reinterpret pinned history. |
+| Managed external skills | Partially integrated by design | Retain pinned `mattpocock/skills` metadata review and existing disposition process. No blanket skill-body download, install, execution or new approval is implied. |
+| Historical FAST branch and mobile proposals | Experimental; intentionally excluded | Only previously selected semantic/report gates are retained. No FAST-dependent Apply, mobile controller or broader feature rollout. |
+| Legacy Starter PR3/4/5/6 | Conflicting / partially adapted / intentionally excluded | Existing generic subsets remain; do not import application payloads, old runners, coupled installers or unresolved archive/staged/outgoing-ref protection defects. No hook/CODEOWNERS activation. |
+| Starter PR15 | Historical design reference | Current H009 implementation is already in main; its design does not enable official Apply. |
+| Arbitrary local-command task intake | Required by some consumers but missing; outside this consolidation | Track through existing [Automation issue33](https://github.com/bradlaw76/Power-Platform-vs-code-starter-automation-pipeline/issues/33). Do not fabricate `tasks.json` or fork the coordinator to imply support. |
+
+### Independent consumer observations
+
+All current observations are local synthetic/source evidence. No live Power
+Platform environment was modified or authenticated for this campaign.
+
+| Scenario | Evidence | Current boundary |
+| --- | --- | --- |
+| A - Greenfield | Empty independent Git consumer receives 10 instruction assets; identical rerun preserves bytes. Installed handoff exercises generated requirements, architecture, canonical tasks and 25 synthetic operations. | Bare consumer intake correctly blocks on missing compatible planning/runtime layout. This is not a successful full framework installation. |
+| B - Existing app | Independent consumer retains existing synthetic solution, dependencies and README byte-for-byte. Installed adoption/rehearsal preserves existing form content and row bindings; corrected terminal retrofit retains existing identity. | Bare consumer has the same installation blocker. Inventory fixtures are not live architecture discovery or intended-user repair acceptance. |
+| C - Upgrade | Actual instruction Review/Update/replay retains custom security prefix/suffix, application configuration and Git HEAD; replay is read-only. Existing updater tests cover incompatible ownership, changed inputs, locks and recovery. | Executable runtime upgrade and official release trust remain blocked; never count a fixture transaction as an official upgrade. |
+| D - Environments | 36/36 installed target, credential, identity and authorization regressions passed separately, zero skips; valid reruns and mismatched tenant/organization/production/expired scope denials covered. | No live auth-context/environment discovery or actual cross-environment mutation was attempted. Exact target, operation, components, effects and continuing scope remain mandatory. |
+| E - Agents/coordination | 64/64 installed instruction, lesson, task/owner, conflict-hold, source/verifier and crash-recovery checks passed separately, zero skips; imports were verified from installed site-packages. | Source assets do not prove an actual agent selected/loaded them. No live agent conversation or unattended reboot-persistence acceptance is claimed. |
+
+The local candidate passed 30 standalone Starter CI scripts, 139 Pester tests,
+30 installed rc2 handoff tests, four capability regressions, 83 PowerShell
+parses, configured static analysis and Markdown lint. The new retrofit regression
+failed before the fix and passed afterward; affected modes/contracts/parity
+were rechecked. Final committed-head checks and inventories must still match.
+The paired Automation Windows suite recorded 397 passes, 60 skips and four
+symlink-privilege errors; its targeted functional suite passed 26/26, including
+Windows owned-worker recovery. Do not report the full local Automation suite as
+green or change machine permissions to hide the limitation. See the exact
+source's hosted checks for its independent supported-host evidence.
+
+### Release and adoption determination
+
+Recommended **evaluation label only**: Starter `0.1.0-rc.2`, paired with
+Automation `0.2.2rc2`. No tag, release, signing key, publisher policy or official
+installation is registered by this label. Keep `releaseVersion: null`,
+development channel, `publisherVerified: false` and `automaticApply: false`.
+
+**Not ready for a stable consumer release.** Required gates remain:
+
+1. Supported provenance/ownership-bound runtime installation into new and
+   existing consumer repositories and repeatable configuration-preserving
+   executable upgrades, not instruction copies alone.
+2. Independently approved publisher policy, trusted immutable distribution and
+   dependency-complete package, applicable licensing and release acceptance.
+3. Supported-host completion for outstanding skipped/privilege-dependent checks
+   and any required native intended-user/environment/agent acceptance.
+4. Exact-head PR checks and established review; no merge is performed here.
+
+Use the single [consumer quick start](coworker-quickstart.md) for precise
+source-evaluation, retrofit, preservation and update instructions. It does not
+require historical branch or internal workstream knowledge. Do not recommend
+the historical review branch as "the latest" or a stable coworker installation.
+The protected canonical audit is not reconstructed:
+**HANDOFF NOT WRITTEN - BLOCKED** remains its status. This existing additive
+record, issue/PR and external evidence transfer all current outcomes without
+bypassing that boundary.
+
 This is H008 candidate integration, not a new controller or H-number. Source
 proposal, tested candidate, merged main, installed package, deployment and UI
 acceptance are separate outcomes. Exact commits/CI belong in the existing
@@ -26,7 +244,7 @@ intended-user acceptance remain required before packaging/release claims.
    [distribution review](skill-distribution.md); do not activate unmerged
    installers, protection hooks or security settings implicitly.
 4. H008 uses an explicitly selected installed framework 0.2.1 or tested
-   0.2.2rc1 environment with compatible required APIs,
+   0.2.2rc1/0.2.2rc2 environment with compatible required APIs,
    accepted contract, separate external project/runtime roots and existing
    Spec Kit documents. Follow [the handoff guide](framework-handoff.md).
 5. Opt in to synchronization separately. Preserve native aliases, manual text,
@@ -238,7 +456,7 @@ No automatic source upgrade, package install or protection-hook activation.
 | Relationship migration | Compatible intent changes revisit dependencies; pinned endpoint/kind changes remain protected. No automatic identity migration, deletion/recreation or managed-component rewrite. |
 
 Requirements: PowerShell 7 for native guided commands; explicitly selected
-`power-platform-demo-builder` 0.2.1 or explicitly tested 0.2.2rc1 with Python
+`power-platform-demo-builder` 0.2.1 or explicitly tested 0.2.2rc1/0.2.2rc2 with Python
 3.11+ and required coverage/Windows APIs for H008; full profile,
 helpers, schemas and guides. The framework declares no third-party runtime
 dependencies; `setuptools>=68` is a build-time dependency, not an auto-install
@@ -288,7 +506,7 @@ Do not present the proposal's illustrative 1.11.0 as installed or available.
 Historical pre-H008 main: profile 1.4, contract 1.10.0, intake component 0.7.0.
 Merged H008 baseline: profile 1.6, contract 1.10.0, intake component 0.8.2;
 H009 intake component 0.9.0. Separate automation package accepts 0.2.1 and the
-explicitly tested 0.2.2rc1 candidate only when required APIs pass.
+explicitly tested 0.2.2rc1/0.2.2rc2 candidates only when required APIs pass.
 These versions do not establish wizard release identity.
 The observed release listing was empty; historical snapshot/rollback tags and
 a moving branch are not official update authority. Offline or unavailable

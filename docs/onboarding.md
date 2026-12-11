@@ -11,6 +11,10 @@ Use [semantic field decisions](semantic-field-type-standard.md) and real
 native runner integration or install an executor. In the integrated source,
 stage 90 runs Payload before any stage, stage 30 checks existing types before
 creation, and Metadata gates follow relationships and precede export.
+Stage 30 accepts approved base Choice labels during creation/readback, before
+optional presentation. Final Metadata still requires the approved decorated
+labels and exact numeric values/types/vocabulary; skipping presentation does not
+waive that requirement. Stage 35 is not shipped in this source candidate.
 Preview plans Metadata without calling Dataverse; resume rechecks these gates.
 Stage 65 and stage 90 require approved, current `html-reports.json` when HTML
 is selected. `12-check-wizard-capabilities.ps1 -RequireNativeBuild` checks source
@@ -21,6 +25,13 @@ Direct stage 30 requires `-ScenarioSlug` or an unambiguous
 > **This is the authoritative bootstrap sequence for this repository.** All agents, chat prompts, and documentation defer to the step order defined here. If another document shows a different order, this file takes precedence.
 
 Use this document when setting up this repo for the first time in VS Code.
+
+Existing applications can resume local discovery/planning through the
+[separate-source evaluation procedure](coworker-quickstart.md#resume-an-existing-demo-now-source-evaluation).
+It uses the full runtime's existing intake and a new scenario there, leaves the
+application unchanged and needs neither official updater activation nor optional
+Automation. It is not a consumer installation, a new bootstrap stage or a change
+to the build sequence below; live work retains all existing gates.
 
 The terminal shows the [H009 installed-version banner](wizard-updates.md) before
 discovery, offline and without another question or build stage. Chat agents use
@@ -278,6 +289,11 @@ If you already started `/power-platform-wizard-init`, continue in that conversat
 - VS Code chat prompt (direct wizard path): run `/power-platform-demo-wizard` in Copilot Chat.
 - Terminal wizard: run `pwsh ./scripts/bootstrap/05-start-wizard.ps1`.
 - Terminal retrofit wizard: run `pwsh ./scripts/bootstrap/05-start-wizard.ps1 -Retrofit`.
+
+The retrofit switch selects Advanced Builder when no mode is supplied.
+Explicit Demo Builder retrofit is rejected before planning writes: existing
+solution/publisher identity and current-state inventory require detailed intake.
+Normal new-app startup still defaults to Demo Builder.
 
 What each option does:
 

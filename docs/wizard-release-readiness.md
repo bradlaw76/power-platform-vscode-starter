@@ -147,6 +147,44 @@ Revocation distribution, policy pinning and the production verifier are
 
 ## Candidate distribution ownership
 
+### Current licensing inventory and deferred decisions
+
+Owner-authorized local source evaluation is independent of official
+redistribution; it does not select a license, activate a publisher or grant
+further redistribution rights. At Starter `7a4fc7c` and Automation
+`a9173decac60d8f3f1bafbcb5fbfdf885c622079`, neither repository has a selected
+repository LICENSE/NOTICE or SPDX grant; GitHub reports license `null`.
+Starter's [contributor notice](../CONTRIBUTING.md) explicitly defers licensing.
+Automation is private and has no license declaration in `pyproject.toml`.
+Do not silently bundle it into a public Starter distribution.
+
+| Item | Scope and obligations |
+| --- | --- |
+| Starter / Automation own source | Owner must select each license and approved redistribution scope (D08); do not introduce an arbitrary license. Any eventual Automation package needs matching package metadata. |
+| External skills | Automation packages 39 blob-path/SHA metadata entries, not upstream skill bodies, for [`mattpocock/skills` at `6f7f7831a625f040a8e06a0e7954826b87ce775a`](https://github.com/mattpocock/skills/blob/6f7f7831a625f040a8e06a0e7954826b87ce775a/LICENSE), MIT, Copyright (c) 2026 Matt Pocock. Preserve attribution; copying bodies later requires retaining the MIT notice and a separate reviewed scope. No automatic download/install is approved. |
+| Python | Unbundled workstation prerequisite: Starter helpers 3.10+, optional Automation 3.11+. These different floors are intentional. [Python's license](https://github.com/python/cpython/blob/3.14/LICENSE) includes PSF and historical notices; do not infer that it licenses this repository. |
+| Automation dependencies | `dependencies = []`; no mandatory third-party Python runtime dependency. [setuptools](https://github.com/pypa/setuptools/blob/main/LICENSE) is MIT, build-time only (`>=68`). Resolved build versions must be recorded for a future release. |
+| Optional browser | Playwright extra `>=1.56,<2`, [Apache-2.0 upstream](https://github.com/microsoft/playwright-python/blob/main/LICENSE); separately downloaded Chromium has its own [BSD-style and third-party notices](https://chromium.googlesource.com/chromium/src/+/main/LICENSE). Record exact package/browser versions and notices before redistributing either; neither is bundled by this candidate. |
+| Workstation tools | Unbundled [PowerShell](https://github.com/PowerShell/PowerShell/blob/master/LICENSE.txt) MIT, [Git](https://github.com/git/git/blob/master/COPYING) GPLv2, [Azure CLI](https://github.com/Azure/azure-cli/blob/dev/LICENSE) MIT. PAC CLI and the VS Code product build have separate product terms still requiring release-time verification; VS Code source MIT is not the binary's license. No new installer downloads are introduced. |
+| CI/development only | Pester 5.7.1 Apache-2.0, PSScriptAnalyzer 1.24.0 [MIT](https://github.com/PowerShell/PSScriptAnalyzer/blob/main/LICENSE), SHA-pinned checkout/setup-python/upload-artifact actions MIT. They are not shipped in the runtime archive. Do not equate development tooling approval with redistribution approval. |
+
+Consolidated recommendation remains the existing D01-D10 policy below: numeric
+GitHub source identity, a separately approved fixed workflow/digest, hosted
+keyless GitHub OIDC/Sigstore verification, immutable releases plus separately
+built attested archive/inventory, stable SemVer, authenticated revocation with
+proposed maximum 24-hour validity, independently verified ownership/installed
+identity, anti-rollback and independent review/audit. This records no trust.
+
+One remaining owner decision set covers: publisher/policy approver and workflow,
+first stable version/package and freshness/channels (D01-D07); licenses,
+redistribution scope, topology receipts and compatibility/migrations (D08); and
+independent reviewer/audit destination (D10). Separately authorize immutable
+release/attestation configuration, eventual activation and release. Publisher
+approval remains deferred. Production verification/anti-rollback/native
+filesystem engineering and exact resolved dependency/product-term evidence are
+implementation/evidence tasks, not extra approval questions. No decision is
+needed to reconcile the intentionally separate Python minimums.
+
 [ownership-policy.json](../distribution/ownership-policy.json) is an explicit,
 versioned file allowlist. It is not a directory wildcard. Every entry requires
 `explicit-review`; `automaticApply` and `publisherVerified` stay false.
@@ -183,6 +221,42 @@ Before real packaging, resolve dependency closure using generic templates or
 explicitly documented optional source-checkout-only tests. Do not silently add
 consumer samples or operational evidence to make a package complete.
 
+### Reproducible candidate archives
+
+H008/Q13 extends the existing inventory generator, not the updater or its
+ownership allowlist. With `--output <inventory.json> --archive <candidate.zip>`,
+it produces an offline, deterministic ZIP containing exactly the inventoried
+regular Git blobs. Ordering, timestamps, uncompressed storage and Git modes are
+fixed. Working-tree changes, scenario data and credentials are not copied.
+The JSON command receipt includes the archive SHA-256 and length.
+
+Use `--verify <inventory.json> --verify-archive <candidate.zip>` against the
+same full source commit and policy. Verification recomputes the canonical ZIP
+and requires exact bytes, without extracting or executing archive content.
+Extra entries, path/case aliases, links, altered metadata/content and trailing
+bytes fail. This intentionally rejects noncanonical repackaging, even if a
+third-party ZIP tool claims equivalent extracted files.
+
+Outputs must be distinct, absent files in existing directories; nothing is
+overwritten. The inventory and archive are two separate durable writes, not an
+atomic transaction: an I/O failure can leave a partial output set. Retain the
+failure, use new output names and verify both artifacts before use. The tool
+does not install, upgrade, recover or delete consumer files.
+
+This closes candidate artifact construction/integrity engineering only.
+Publisher verification and automatic Apply remain false. The archive is not
+an authenticated release or complete consumer installation: it does not create
+application planning directories, resolve project instruction conflicts, install
+external executables/Automation or establish installed ownership. Those remain
+the existing trust/installation gates, not permission to extract into an app.
+PowerShell 7, Git and Python 3.10+ are required for these candidate commands.
+The standard prerequisite script does not currently check Python; run
+`python --version` and the existing capability preflight as well.
+The paired Automation `0.2.2rc2` declares Python 3.11+ and no mandatory
+third-party runtime dependencies. Its optional browser extra declares
+`playwright>=1.56,<2`; browser binaries remain separate. Those declarations are
+dependency information, not package-license approval or installed capability.
+
 The inventory and acceptance evidence cannot include themselves in their own
 source-bound hash cycle. The committed inventory references a prior exact code/
 policy commit; final acceptance also generates and verifies an external inventory
@@ -217,6 +291,13 @@ python -B .\scripts\bootstrap\helpers\wizard_distribution.py `
 python -B .\scripts\bootstrap\helpers\wizard_distribution.py `
   --root . --commit $source --policy .\distribution\ownership-policy.json `
   --verify <new-candidate-inventory.json>
+# Optional candidate archive, with separate NEW output names:
+python -B .\scripts\bootstrap\helpers\wizard_distribution.py `
+  --root . --commit $source --policy .\distribution\ownership-policy.json `
+  --output <archive-inventory.json> --archive <candidate.zip>
+python -B .\scripts\bootstrap\helpers\wizard_distribution.py `
+  --root . --commit $source --policy .\distribution\ownership-policy.json `
+  --verify <archive-inventory.json> --verify-archive <candidate.zip>
 pwsh .\scripts\ci\test-wizard-distribution.ps1
 ```
 

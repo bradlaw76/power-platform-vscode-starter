@@ -194,6 +194,7 @@
         "scripts/ci/test-wizard-hardening.ps1",
         "scripts/ci/test-wizard-modes.ps1",
         "scripts/ci/test-wizard-source-control-acceptance.ps1",
+        "scripts/ci/test-source-evaluation.ps1",
         "scripts/ci/test-wizard-update.ps1",
         "scripts/ci/test_framework_handoff.py",
         "scripts/ci/test_wizard_distribution.py",

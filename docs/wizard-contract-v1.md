@@ -218,7 +218,10 @@ Architecture intake questions (12–18):
 - `table-strategy`: standard vs custom table strategy and explicit mapping
 - `solution-identity`: new/existing solution and publisher prefix
 - `reporting`: independent native dashboard and HTML report decisions, critical/high-frequency table scope, report type and placement, required fields, supported business decision, owner, and validation checklist
-- `retrofit`: current-state and remaining-work intake for in-progress projects
+- `retrofit`: current-state and remaining-work intake for in-progress projects.
+  Terminal `-Retrofit` with omitted `-Mode` selects Advanced Builder.
+  Explicit `-Mode demo-builder -Retrofit` fails before planning writes rather
+  than inferring a replacement solution/publisher from greenfield answers.
 - `source-control`: target-repository preflight, scenario branch, work-item traceability, commit checkpoints, discovered validation/CI, pull request handoff, and merge strategy
 - `user-tasks`: persona, task, frequency, entry table/view, expected outcome, owner, and done definition
 - `demo-data`: conditional table scope, per-table counts, scenarios/states, hero records, relationship distribution, bounded Task activity generation, method, and privacy constraints; Framework Acceptance adds rerun evidence, source tags, retention, and cleanup approval

@@ -32,6 +32,15 @@ reproduce its procedures here.
 The primary repository entry is `/power-platform-wizard-init`. Also recognize the natural-language request `Start the Power Platform wizard in this repository.` and apply the same startup behavior. If the current conversation already contains repository confirmation and a successful prerequisite summary from the init skill, reuse that state, do not ask for confirmation again, and continue directly with greenfield-or-retrofit selection.
 
 Use this behavior:
+- For existing older/incomplete consumers, use the separate full source-evaluation
+  checkout in `docs/coworker-quickstart.md`: preserve local app instructions and
+  configuration, record prior provenance or unknown, inspect local state and
+  verify external selected-file/Git backup recovery. Run capabilities and
+  `05-start-wizard.ps1 -Retrofit -WorkspaceRoot <runtime>` in that runtime with
+  a new scenario, never the app. Keep app/runtime Git facts distinct. Read-only
+  planning does not require official publisher approval or optional Automation;
+  no app initialization, installed skills, Update/Apply or Dataverse authority
+  is implied. Missing runtime dependencies and normal build gates still apply.
 - For a confirmed new external project, invoke the runtime's
   `05-start-wizard.ps1 -WorkspaceRoot <project> -InitializeInstructionsOnly`
   before chat intake to inherit actual local policy/assets. Existing/custom
@@ -125,7 +134,9 @@ Optional extension blocks (profile-driven):
 - table-strategy: standard/custom strategy + mapping
 - solution-identity: new/existing solution and publisher prefix
 - reporting: optional web resources scope
-- retrofit: current-state and remaining-work capture
+- retrofit: current-state and remaining-work capture. Terminal `-Retrofit`
+  defaults to Advanced Builder; explicit Demo Builder retrofit is rejected
+  before planning writes so existing solution identity is not replaced.
 - source-control: read-only repository preflight, scenario branch, related work, checkpoint strategy, discovered validation/CI, pull request handoff, and merge strategy
 - user-tasks: persona, task, frequency, entry table/view, expected outcome, owner, and done definition
 - demo-data: when Q10 is yes, table scope, per-table counts, scenarios/states, hero records, related-record distribution, bounded Task activity generation, method, and privacy constraints; acceptance rerun/source-tag/retention/cleanup controls are Framework Acceptance only
