@@ -1,5 +1,5 @@
-<!-- markdownlint-configure-file {"MD033": {"allowed_elements": ["img", "details", "summary"]}} -->
-<!-- GitHub-safe HTML is limited to wrapping, width-controlled cards and the collapsed reference. -->
+<!-- markdownlint-configure-file {"MD033": {"allowed_elements": ["img"]}} -->
+<!-- GitHub-safe HTML is limited to width-controlled navigation card images. -->
 
 # Power Platform VS Code Wizard
 
@@ -101,6 +101,12 @@ decisions and applicable report definitions separately. Follow
 [delivery pacing](docs/delivery-pacing-and-tooling.md) for tooling choices, and
 the [change impact gate](docs/scenario-change-impact-gate.md) for existing scenarios.
 
+For **minor maintenance**, retain accepted planning and use focused checks
+without regenerating the full matrix. Scenario deltas reconcile affected
+contracts and dependent surfaces; preserve native field/security proof before
+live binding. The [Scenario Change Impact Gate](docs/scenario-change-impact-gate.md)
+is planning guidance, not an automatic impact compiler or a new build stage.
+
 ### Developer and Copilot responsibilities
 
 ![Developer owns direction, requirements, decisions, execution authority and acceptance. Copilot assists discovery, supported setup, verified backups, recommendations, planning, authorized implementation and testing. Assistance never grants authority.](docs/assets/wizard-responsibilities.svg)
@@ -182,8 +188,7 @@ include exact source/version, host and redacted reproduction details, never cred
 
 ---
 
-<details>
-<summary>Detailed operating reference, history and enhancement registry</summary>
+## Detailed operating reference, history and enhancement registry
 
 The visual guide above is the primary entry point. The detailed guidance and
 governance records below remain available; use the current consumer status and
@@ -1152,5 +1157,3 @@ power-platform-vscode-starter/
 | [requirements/how-to-build-dynamics-model-driven-apps-in-vscode-with-copilot.md](requirements/how-to-build-dynamics-model-driven-apps-in-vscode-with-copilot.md) | Full implementation playbook |
 | [requirements/how-to-build-dynamics-model-driven-apps-wizard.md](requirements/how-to-build-dynamics-model-driven-apps-wizard.md) | Guided discovery wizard, Spec Kit steps, and architecture decision framework |
 | [MIGRATION.md](MIGRATION.md) | Migration guidance for existing consumers moving to the contract/profile model |
-
-</details>
