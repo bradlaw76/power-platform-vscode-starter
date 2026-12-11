@@ -4,12 +4,12 @@
   "inventoryVersion": "1.0.0",
   "repository": "bradlaw76/power-platform-vscode-starter",
   "repositoryUrl": "https://github.com/bradlaw76/power-platform-vscode-starter",
-  "sourceCommit": "21c4dc3d3fc8399d9b563c4e0c544b3f0860c4a1",
+  "sourceCommit": "ff342dc12af68d4d1b4e17c37748dc213220a457",
   "policySha256": "9e223311121e074ace316b3355a4345fc3960a0c428152884215900fe4637852",
   "publisherVerified": false,
   "automaticApply": false,
   "fileCount": 154,
-  "totalBytes": 2374187,
+  "totalBytes": 2374495,
   "files": [
     {
       "path": ".claude/skills/dataverse-report-wizard/SKILL.md",
@@ -112,8 +112,8 @@
       "category": "shared-doc",
       "consumerAction": "explicit-review",
       "gitMode": "100644",
-      "size": 72036,
-      "sha256": "f62b64f5bdac3361b6dc5695e38aa6055e04795ce2675805b80f78848d1cbcd7"
+      "size": 72344,
+      "sha256": "3a1d869c7c411ff45f87e64b0f693963e1629841ce58727013cff3557bf01c7f"
     },
     {
       "path": "SECURITY.md",
