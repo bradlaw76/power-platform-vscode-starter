@@ -1,0 +1,26 @@
+<!--
+Component: Wizard visual documentation / V01
+Purpose: Original editable repository banner; no product affiliation implied.
+Scope: Documentation only; source evaluation is not installation authority.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+  <title id="title">Power Platform VS Code Wizard</title>
+  <desc id="desc">AI-assisted Power Platform development. Discover deliberately, preserve existing work, and build only with authorization. Community project, not an official Microsoft product.</desc>
+  <rect width="1200" height="340" rx="20" fill="#10243d"/>
+  <path d="M880 0h320v340H990L850 170Z" fill="#17375b"/>
+  <path d="M1050 0h150v340h-40L1005 170Z" fill="#214c7b"/>
+  <rect x="44" y="40" width="302" height="32" rx="16" fill="#dbeafe"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="60" y="62" fill="#123d70" font-size="16" font-weight="700" letter-spacing="1">GUIDED · SOURCE-CONTROLLED</text>
+    <text x="44" y="128" fill="#ffffff" font-size="43" font-weight="700">Power Platform VS Code Wizard</text>
+    <text x="44" y="174" fill="#dbeafe" font-size="28">AI-assisted Power Platform development</text>
+    <text x="44" y="224" fill="#ffffff" font-size="20">Discover deliberately. Preserve existing work.</text>
+    <text x="44" y="254" fill="#ffffff" font-size="20">Plan together. Build within explicit authority.</text>
+    <text x="44" y="309" fill="#d4dfed" font-size="15">Community project · Not an official Microsoft product · No stable release</text>
+  </g>
+  <g fill="none" stroke="#dbeafe" stroke-width="3">
+    <rect x="1018" y="145" width="120" height="90" rx="12"/>
+    <path d="m1054 174-15 16 15 16m48-32 15 16-15 16m-17-40-14 48"/>
+    <path d="M1041 254h76" stroke-linecap="round"/>
+  </g>
+</svg>

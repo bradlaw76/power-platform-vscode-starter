@@ -80,6 +80,13 @@ instruction entrypoints, preserving customized text and leaving requirements
 untouched. Full source-bundle installation requires separate explicit review;
 neither candidate membership nor the skill installer supplies an updater grant.
 
+GitHub presentation graphics under `docs/assets/` are repository documentation,
+not executable runtime or updater-owned assets. Use the complete source clone
+for their relative README images. The candidate ownership policy intentionally
+does not include these presentation files; a candidate archive is not the full
+repository or an offline visual-documentation package. Adding artwork does not
+expand runtime ownership or authorize consumer writes.
+
 Use an independently reviewed immutable source commit, or a separately approved
 authenticated release when one exists. Record `git rev-parse HEAD` as source
 identity, not proof of publisher authority. A tag, GitHub repository URL or

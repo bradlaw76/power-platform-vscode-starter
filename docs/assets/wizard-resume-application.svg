@@ -1,0 +1,13 @@
+<!-- Component: Wizard visual documentation / V02. Purpose: Editable existing-app navigation card. Scope: Preserve app; source planning only. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="228" viewBox="0 0 380 228" role="img" aria-labelledby="title desc">
+  <title id="title">Resume application</title><desc id="desc">Keep existing work. Verify backups, inspect local sources, and plan remaining changes from a separate checkout.</desc>
+  <rect x="1" y="1" width="378" height="226" rx="16" fill="#f3f7fc" stroke="#adbfD5" stroke-width="2"/>
+  <rect x="22" y="22" width="48" height="48" rx="12" fill="#174f91"/>
+  <path d="M34 49a13 13 0 1 0 3-13M34 33v10h10" stroke="white" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <g font-family="Segoe UI, Arial, sans-serif" fill="#10243d">
+    <text x="22" y="109" font-size="26" font-weight="700">Resume application</text>
+    <text x="22" y="145" font-size="19">Preserve the app. Find the gaps.</text>
+    <text x="22" y="173" font-size="19">Separate source; local planning.</text>
+    <text x="22" y="207" font-size="17" font-weight="700" fill="#174f91">Open the existing-app path →</text>
+  </g>
+</svg>

@@ -1,0 +1,25 @@
+<!-- Component: Wizard visual documentation / V10. Purpose: Editable selective framework evolution. Scope: Human-reviewed adoption; never automatic updates. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="286" viewBox="0 0 1080 286" role="img" aria-labelledby="title desc">
+  <title id="title">Application lessons become reviewed candidates, not automatic updates</title>
+  <desc id="desc">Application lessons feed candidates, review and tests, canonical integration, and future adoption. Every transition is selective and reviewed. Integration is not release acceptance; no automatic app rewrite or runtime upgrade.</desc>
+  <rect width="1080" height="286" rx="16" fill="#10243d"/>
+  <g font-family="Segoe UI, Arial, sans-serif" fill="white">
+    <text x="28" y="44" font-size="27" font-weight="700">Improve the framework without rewriting every app.</text>
+    <text x="28" y="80" font-size="19" fill="#dbeafe">Selective contribution and adoption. Keep application-specific knowledge in the application.</text>
+  </g>
+  <g fill="#f3f7fc">
+    <rect x="28" y="113" width="188" height="80" rx="10"/><rect x="237" y="113" width="188" height="80" rx="10"/>
+    <rect x="446" y="113" width="188" height="80" rx="10"/><rect x="655" y="113" width="188" height="80" rx="10"/>
+    <rect x="864" y="113" width="188" height="80" rx="10"/>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#10243d">
+    <text x="122" y="147">Application</text><text x="122" y="175">lessons</text>
+    <text x="331" y="160">Candidates</text><text x="540" y="147">Review</text><text x="540" y="175">and tests</text>
+    <text x="749" y="147">Canonical</text><text x="749" y="175">integration</text>
+    <text x="958" y="147">Future</text><text x="958" y="175">adoption</text>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="26" text-anchor="middle" fill="#dbeafe">
+    <text x="227" y="161">›</text><text x="436" y="161">›</text><text x="645" y="161">›</text><text x="854" y="161">›</text>
+  </g>
+  <text x="540" y="245" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#dbeafe">Reviewed integration ≠ release acceptance · adoption is explicit, never automatic</text>
+</svg>

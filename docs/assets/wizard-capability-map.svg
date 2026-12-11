@@ -1,0 +1,35 @@
+<!--
+Component: Wizard visual documentation / V07
+Purpose: Editable capability map with explicit evidence categories.
+Scope: Capability coverage is not consumer installation or native acceptance.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="590" viewBox="0 0 1080 590" role="img" aria-labelledby="title desc">
+  <title id="title">Capability map: eleven connected disciplines</title>
+  <desc id="desc">Local planning proven: requirements, architecture, backup. Source workflows with separate live authority: data model, apps, source control, security, validation. Optional separately gated Automation and AI agents. Lessons require review. No tile claims a certified end-to-end app.</desc>
+  <rect width="1080" height="590" rx="16" fill="#edf3fa"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="28" y="43" font-size="27" font-weight="700" fill="#10243d">One workflow. Eleven connected disciplines.</text>
+    <text x="28" y="77" font-size="18" fill="#324c69">PLANNING = local path proven · SOURCE = implemented, live gates remain</text>
+    <text x="28" y="104" font-size="18" fill="#324c69">OPTIONAL = separately selected / authorized · REVIEW = no automatic promotion</text>
+  </g>
+  <g fill="white" stroke="#b3c5da">
+    <rect x="28" y="126" width="328" height="96" rx="10"/><rect x="376" y="126" width="328" height="96" rx="10"/><rect x="724" y="126" width="328" height="96" rx="10"/>
+    <rect x="28" y="236" width="328" height="96" rx="10"/><rect x="376" y="236" width="328" height="96" rx="10"/><rect x="724" y="236" width="328" height="96" rx="10"/>
+    <rect x="28" y="346" width="328" height="96" rx="10"/><rect x="376" y="346" width="328" height="96" rx="10"/><rect x="724" y="346" width="328" height="96" rx="10"/>
+    <rect x="28" y="456" width="328" height="96" rx="10"/><rect x="376" y="456" width="328" height="96" rx="10"/>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif" fill="#10243d" font-size="23" font-weight="700">
+    <text x="46" y="162">01  Requirements</text><text x="394" y="162">02  Architecture</text><text x="742" y="162">03  Data model</text>
+    <text x="46" y="272">04  Apps</text><text x="394" y="272">05  Automation</text><text x="742" y="272">06  AI agents</text>
+    <text x="46" y="382">07  Source control</text><text x="394" y="382">08  Security</text><text x="742" y="382">09  Validation</text>
+    <text x="46" y="492">10  Backup / recovery</text><text x="394" y="492">11  Lessons learned</text>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif" fill="#174f91" font-size="16" font-weight="700">
+    <text x="46" y="199">PLANNING · goals / current state</text><text x="394" y="199">PLANNING · decisions / boundaries</text><text x="742" y="199">SOURCE · semantic type gates</text>
+    <text x="46" y="309">SOURCE · model-driven / reports</text><text x="394" y="309">OPTIONAL · peer runtime</text><text x="742" y="309">OPTIONAL · scoped testing</text>
+    <text x="46" y="419">SOURCE · inspect / preserve</text><text x="394" y="419">SOURCE · separate authority</text><text x="742" y="419">SOURCE · CI ≠ live acceptance</text>
+    <text x="46" y="529">PLANNING · recovery proven</text><text x="394" y="529">REVIEW · selective integration</text>
+  </g>
+  <text x="724" y="492" font-family="Segoe UI, Arial, sans-serif" font-size="19" fill="#324c69">Coverage, not a release claim.</text>
+  <text x="724" y="522" font-family="Segoe UI, Arial, sans-serif" font-size="19" fill="#324c69">Native / live proof stays separate.</text>
+</svg>

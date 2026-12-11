@@ -1,77 +1,205 @@
-# Power Platform VS Code Starter
+<!-- markdownlint-configure-file {"MD033": {"allowed_elements": ["img", "details", "summary"]}} -->
+<!-- GitHub-safe HTML is limited to wrapping, width-controlled cards and the collapsed reference. -->
 
-> **Multi-step changes?** Use the [queued autonomous delivery and web-resource-first guide](docs/QUEUED_AUTONOMOUS_DELIVERY.md) for ready-to-paste VS Code Copilot instructions, dependency-aware queues, bounded self-repair, and live-first UI iteration. This is operating guidance; it does not install or activate a background executor. New builds still require concise mandatory Spec Kit planning and the usual authorization gates.
+# Power Platform VS Code Wizard
 
-![Power Platform VS Code Starter classic workflow](docs/assets/power-platform-vscode-wizard-classic-v2.svg)
+![Power Platform VS Code Wizard — AI-assisted Power Platform development. Discover deliberately, preserve work, plan together, and build within explicit authority. Community project, not an official Microsoft product.](docs/assets/wizard-hero.svg)
 
-The canonical, multi-workload `power-platform-vscode-starter` repository for
-building Power Platform solutions from VS Code using the Power Platform CLI and
-Dataverse Web API. Use it to build a model-driven app or add native Dataverse
-reporting to an existing app through guided, source-controlled workflows.
-
-This is a **reusable authoring wizard**, not a repository for one particular
-application, customer, or demonstration. A person can use the same starter to
-create many different builds; the wizard organizes each build's generated
-artifacts as part of its guided workflow.
+A reusable, source-controlled authoring wizard for **model-driven Power Apps,
+Dynamics 365 extensions and native Dataverse reporting**. Copilot helps turn
+business outcomes and existing application evidence into a reviewed plan.
+Dataverse is the application's data platform; a solution groups its components.
+PAC CLI is the Power Platform command-line tool.
 
 > [!IMPORTANT]
-> **Spec Kit planning is a mandatory gate for model-driven app builds.** Do not run app build scripts until your planning files are complete (`spec.md`, `plan.md`, and `tasks.md` in root or under `specs/<scenario-slug>/`). The app wizard helps you create them. For reporting against an existing app, use the focused [Dataverse Report Wizard guide](docs/dataverse-report-wizard.md).
+> **Reviewed source, not a released installer.** Starter PR #23 and optional
+> Automation PR #31 are merged; both main validation runs passed. Separate-checkout
+> greenfield/retrofit discovery, external backup/recovery and unchanged-app
+> preservation passed 34 source-evaluation assertions. This is **not** native
+> Copilot or end-to-end app acceptance. No stable releases; official consumer
+> **Apply remains disabled**. [Evidence and boundaries](docs/release-consolidation.md#canonical-consumer-readiness-consolidation).
+
+## Start here
+
+[<img src="docs/assets/wizard-new-application.svg" width="250" alt="New application: business outcome, discovery, design and plan.">](docs/coworker-quickstart.md#choose-new-development-or-existing-app-repair)
+[<img src="docs/assets/wizard-resume-application.svg" width="250" alt="Resume application: preserve existing work and plan from a separate source checkout.">](docs/coworker-quickstart.md#resume-an-existing-demo-now-source-evaluation)
+[<img src="docs/assets/wizard-modernize-installation.svg" width="250" alt="Modernize earlier installation: reviewed instruction-only migration or separate source evaluation; not an executable upgrade.">](docs/wizard-updates.md#local-instruction-inheritance-and-migration)
+
+Use the [consumer quick start](docs/coworker-quickstart.md) for all three paths.
+First time in VS Code? [START HERE](START%20HERE.md) explains the tools and workspace.
+Source planning requires **Git, PowerShell 7 and Python 3.10+**.
+Optional Automation uses a separate private **Python 3.11+** environment.
+Neither WSL nor Automation is required for the local planning path.
+
+## Capability map
+
+![Eleven disciplines with evidence categories: requirements, architecture and backup have proven local planning paths; data model, apps, source control, security and validation have source workflows with live gates; Automation and AI agents are optional; lessons need review.](docs/assets/wizard-capability-map.svg)
+
+**Planning** is locally proven, **source** is not live acceptance, **optional**
+means separately selected and gated, and **review** never means automatic adoption.
+See the [capability and installation reference](docs/intelligent-wizard-getting-started.md)
+and the preserved [enhancement registry](#enhancement-registry) for exact scope.
+
+## Architecture and trust boundaries
+
+Solid arrows describe the source/planning workflow; dashed arrows are optional
+or require separate authority. This is a technical map, not a claim that every
+integration is installed or every target has been validated.
+
+```mermaid
+flowchart TD
+    accTitle: Planning architecture and authorization boundaries
+    accDescr: Developer-directed Copilot uses reviewed Starter source and managed skills to plan changes while preserving application repositories. Automation and external skills are optional. Source validation is verified; Power Platform work and native acceptance require separate authority and evidence. Consumer release acceptance remains future work.
+    Dev["Developer<br/>Direction + decisions + authority"]
+    Copilot["Copilot in VS Code<br/>Assistance; native session blocked"]
+    Starter["Starter: reviewed source<br/>Separate-checkout planning verified"]
+    Internal["Managed internal skills<br/>Repository-owned instructions"]
+    External["Managed external skills<br/>Optional, pinned and reviewed"]
+    Auto["OPTIONAL Automation peer<br/>SDK planning proven<br/>Private Python 3.11+"]
+    App["Application repositories<br/>Preserve code, Git state<br/>and custom instructions"]
+    Plan["Scenario planning artifacts<br/>specs/slug/: spec.md,<br/>plan.md, tasks.md + decisions"]
+    Checks["Validation<br/>Source assertions + hosted CI<br/>Verified, not live acceptance"]
+    Gate{"Approved plan +<br/>scoped authority +<br/>applicable gates?"}
+    PP["Power Platform environments<br/>Separately authorized live work"]
+    Acceptance["Native / live acceptance<br/>Separate evidence required"]
+    Future["Future consumer release<br/>Installer, trust, licensing,<br/>real upgrades / rollback"]
+    Dev --> Copilot
+    Copilot --> Starter
+    Internal --> Starter
+    External -.-> Copilot
+    Starter -.-> Auto
+    App --> Starter
+    Starter --> Plan
+    Plan --> Checks
+    Checks --> Gate
+    Dev --> Gate
+    Gate -.-> PP
+    PP -.-> Acceptance
+    Checks -.-> Future
+    classDef proven fill:#e8f0fb,stroke:#174f91,color:#10243d
+    classDef gated fill:#fff,stroke:#52677f,color:#10243d,stroke-dasharray:5 4
+    class Starter,Plan,Checks proven
+    class Copilot,External,Auto,Gate,PP,Acceptance,Future gated
+```
+
+Internal and external skill management does **not** mean all skills are
+downloaded or enabled. Optional Automation is a separate repository/runtime;
+its validation does not certify consumer installation.
+
+On a small screen, open an SVG image at full size to read its editable labels;
+the surrounding text and image descriptions carry the same workflow boundaries.
+
+## Lifecycle: discover to improve
+
+![Discover → Design → Plan → Build → Validate → Improve, looping back to discovery with evidence. Build requires an approved plan and scoped authority.](docs/assets/wizard-lifecycle.svg)
+
+Choose the delivery goal and timeframe before the toolchain; verification is
+proportional, not optional. Create aligned `spec.md`, `plan.md` and `tasks.md`
+under `specs/<scenario-slug>/` **before any build**. Approve semantic field
+decisions and applicable report definitions separately. Follow
+[onboarding](docs/onboarding.md) for authoritative bootstrap order,
+[delivery pacing](docs/delivery-pacing-and-tooling.md) for tooling choices, and
+the [change impact gate](docs/scenario-change-impact-gate.md) for existing scenarios.
+
+### Developer and Copilot responsibilities
+
+![Developer owns direction, requirements, decisions, execution authority and acceptance. Copilot assists discovery, supported setup, verified backups, recommendations, planning, authorized implementation and testing. Assistance never grants authority.](docs/assets/wizard-responsibilities.svg)
+
+The [authorization and execution policy](docs/policies/authorization-and-execution.md)
+governs scoped permissions and safety gates. An onboarding prompt does not
+authorize deployment, runtime replacement or changes to protected functionality.
+
+## Bring an existing application safely
+
+![Existing-app onboarding: open app → Copilot → verified external backups and recovery → validated separate source → prerequisites → local discovery → clarifying questions → prioritized plan → developer authorization → development. Preserve app bytes, Git state, instructions and unknown ownership. Last steps are gated, not executed by the prompt.](docs/assets/wizard-existing-app-path.svg)
+
+Use the [copy-ready existing-app prompt](docs/coworker-quickstart.md#copy-ready-copilot-prompt)
+and its preservation checklist. Open the **application** in VS Code; point
+Copilot at the **separate pinned source checkout**. Verify an external backup and
+recovery into a new directory. Plan only remaining work, preserving existing
+requirements and native identities. Local files are not proof of deployed state.
+Never disable workspace trust or automatically trust a parent folder.
+
+## Actual validation, not a simulated product screenshot
+
+[![Genuine public GitHub Actions validation page for Starter main run 48810325611 at d0b20f5. This is CI evidence, not native Copilot chat or application acceptance.](docs/assets/wizard-validation-actions.png)](https://github.com/bradlaw76/power-platform-vscode-starter/actions/runs/48810325611)
+
+**Provenance:** browser capture of the public
+[Starter main run 48810325611](https://github.com/bradlaw76/power-platform-vscode-starter/actions/runs/48810325611),
+2026-12-11, source `d0b20f5f18aa36e6005f45022fd4dea4d5ddd8d1`.
+Native Windows and Ubuntu validation passed. Optional
+[Automation main run 48810312408](https://github.com/bradlaw76/Power-Platform-vs-code-starter-automation-pipeline/actions/runs/48810312408)
+also passed browser/verify checks.
+
+**Native screenshot limitation:** fresh first-party VS Code Copilot acceptance
+was blocked by Restricted Mode. No genuine native chat/application screenshot is
+claimed or fabricated; terminal and SDK peer planning are different evidence.
+
+## Scenario concepts
+
+![Generic scenario concepts: case management, customer service, contact center, citizen services, requests, assets and inspections, process automation. These illustrations are not screenshots, shipped templates or certified end-to-end apps.](docs/assets/wizard-scenario-concepts.svg)
+
+These are **ideas for discovery**, not a delivered app catalog. Each scenario
+needs its own requirements, licenses, data, design, authority and acceptance.
+
+## Documentation navigation
+
+| Need | Canonical starting point |
+| --- | --- |
+| New app, existing app or earlier installation | [Consumer quick start](docs/coworker-quickstart.md) |
+| First-time setup and bootstrap sequence | [START HERE](START%20HERE.md) · [Onboarding](docs/onboarding.md) |
+| Model-driven planning | `/power-platform-wizard-init` · [Wizard contract](docs/wizard-contract-v1.md) |
+| Existing-app native reports | `/dataverse-report-wizard` · [Report Wizard guide](docs/dataverse-report-wizard.md) |
+| Source identity, migration and release limits | [Updates](docs/wizard-updates.md) · [Release readiness](docs/wizard-release-readiness.md) |
+| Field types and report definitions | [Semantic fields](docs/semantic-field-type-standard.md) · [HTML reports runbook](docs/live-report-web-resources-runbook.md) |
+| Multi-step authorized work | [Queue and web-resource-first guide](docs/QUEUED_AUTONOMOUS_DELIVERY.md) — guidance, not an installed background executor |
+| Evidence and build records | [Release consolidation](docs/release-consolidation.md) · [Build log](docs/build-log.md) |
+| Advanced reference and required maintenance surfaces | [Enhancement registry](#enhancement-registry) · [Detailed contents](#table-of-contents) |
+
+## Current limitations
+
+- **No stable releases or official executable installer.** Real consumer
+  upgrades/rollback, publisher/trust/licensing and native filesystem release
+  acceptance remain incomplete. Official Apply stays disabled.
+- **Modernization is bounded:** reviewed instruction-only migration or separate
+  source evaluation; not a runtime upgrade, automatic merge or adoption.
+- **Source/CI proof is not native/live proof.** Actual SDK peer planning was
+  demonstrated, but fresh first-party Copilot remains blocked as described above.
+- **No implicit live permission:** authentication, target identity, semantic,
+  membership, publishing and acceptance gates still apply. FAST-dependent Apply
+  remains disabled; optional integrations require separate selection and authority.
+
+## Contribution and support
+
+![Evolution: application lessons → candidates → review and tests → canonical integration → future adoption. Every transition is selective; no automatic app rewrite or runtime update.](docs/assets/wizard-evolution.svg)
+
+Keep application-specific changes in the app repository. Propose reusable lessons
+with scoped evidence and tests; canonical integration and later adoption are
+separate decisions. Preserve the registry and maintenance checklist below.
+For help, use [troubleshooting](#troubleshooting) or
+[repository issues](https://github.com/bradlaw76/power-platform-vscode-starter/issues);
+include exact source/version, host and redacted reproduction details, never credentials.
 
 ---
 
-## Choose the delivery goal before the toolchain
+<details>
+<summary>Detailed operating reference, history and enhancement registry</summary>
 
-Before planning, the wizard asks whether this is a **prototype, presentation demo, connected demo, pilot, or production release**, and when it must be ready. It records that context in the scenario's Spec Kit files and proposes verification proportional to the goal without bypassing required security, data or deployment checks. The normal guided path does **not require WSL or unattended automation**. Tool selection is based on what the user actually has available; automation is optional and recommended only when it is expected to save net time after setup and verification. See [delivery pacing and tooling](docs/delivery-pacing-and-tooling.md).
+The visual guide above is the primary entry point. The detailed guidance and
+governance records below remain available; use the current consumer status and
+authoritative onboarding sequence when interpreting historical candidate notes.
 
 ## Supported workloads
 
 | Workload | Entry point | Use when |
 | --- | --- | --- |
-| Model-driven app development | `/power-platform-wizard-init` | You need to plan and build or retrofit a model-driven Power App or Dynamics 365 extension. |
-| Reporting for an existing model-driven app | `/dataverse-report-wizard` | The app and tables already exist and you want guided native Dataverse charts, dashboards, and FetchXML previews. |
-| Direct reporting runtime | `pwsh .\scripts\bootstrap\08-report-wizard.ps1` | You want to run the report wizard directly from PowerShell. |
+| Model-driven app development | `/power-platform-wizard-init` | Plan a new model-driven Power App or Dynamics 365 extension, or retrofit existing work. |
+| Existing-app native reporting | `/dataverse-report-wizard` | Add native Dataverse charts, dashboards and FetchXML previews to an existing app. |
+| Direct reporting runtime | `pwsh .\scripts\bootstrap\08-report-wizard.ps1` | Use the same reporting workflow directly from PowerShell. |
 
-The [Dataverse Report Wizard guide](docs/dataverse-report-wizard.md) covers
-simulation, live metadata discovery, review, and approved deployment. The
-reporting workload reuses this starter's authentication, Dataverse runtime,
-solution, app-module, publishing, schema, and CI capabilities; it is not a
-separate implementation.
-
----
-
-## Start here
-
-**Installing for another developer or repairing an existing application?** Use
-the single [consumer quick start](docs/coworker-quickstart.md). It distinguishes
-reviewed source evaluation from the still-unavailable official release/install
-channel, preserves application configuration, and covers retrofit and upgrades
-without requiring historical branch names.
-
-**Evaluating the intelligent wizard candidate?** Use the concise
-[installation and getting-started reference](docs/intelligent-wizard-getting-started.md)
-for exact-source installation, existing-install discovery, update/rollback limits,
-optional WSL/Playwright setup and available versus blocked capabilities.
-
-> **New to this repo?** Start with [START HERE.md](START%20HERE.md). It
-> explains how to determine whether this is the right workflow, install the
-> needed tools, create a local authoring workspace, choose a Copilot or
-> terminal route, verify the clone in the VS Code Explorer, install
-> extensions, select the workload, and complete planning before a build.
-
-**Planning a new or expanded scenario in an existing app?** Use the proportional [Scenario Change Impact Gate](docs/scenario-change-impact-gate.md). Minor maintenance retains accepted planning and uses focused checks without regenerating the full matrix. Scenario deltas reconcile affected contracts and dependent surfaces; preserve native field/security proof before live binding. This is planning guidance, not an automatic impact compiler.
-
-For field design, use the [Semantic Field Type Standard](docs/semantic-field-type-standard.md):
-business meaning determines native type, with approved categorical/date/currency
-decisions and dependent surfaces. The integrated Starter source enforces Payload
-before orchestration, live type checks in stage 30, and Metadata after relationships
-and before export. Copying this reference does not install those gates or approve
-legacy plans; functional/native acceptance remains separate.
-
-Follow the mandatory [authorization and execution policy](docs/policies/authorization-and-execution.md): reuse valid scoped permission without repeating routine approval questions, preserve platform/signature/environment gates, and distinguish source, tested, deployed and live-verified outcomes. Delivery urgency is not authorization for automation or deployment.
-
-Follow the canonical authorization-and-execution.md policy for development-first
-corrections, actual safety gates, writer recovery and native evidence; do not
-reproduce its procedures here.
+The [Report Wizard guide](docs/dataverse-report-wizard.md) covers simulation,
+metadata discovery and separately approved deployment. The reporting workload
+reuses Starter authentication, Dataverse runtime, solutions, publishing and CI.
 
 ### Enhancement registry
 
@@ -1024,3 +1152,5 @@ power-platform-vscode-starter/
 | [requirements/how-to-build-dynamics-model-driven-apps-in-vscode-with-copilot.md](requirements/how-to-build-dynamics-model-driven-apps-in-vscode-with-copilot.md) | Full implementation playbook |
 | [requirements/how-to-build-dynamics-model-driven-apps-wizard.md](requirements/how-to-build-dynamics-model-driven-apps-wizard.md) | Guided discovery wizard, Spec Kit steps, and architecture decision framework |
 | [MIGRATION.md](MIGRATION.md) | Migration guidance for existing consumers moving to the contract/profile model |
+
+</details>

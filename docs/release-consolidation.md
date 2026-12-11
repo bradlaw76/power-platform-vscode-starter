@@ -11,6 +11,75 @@ historical "not integrated in main" statements below only where ancestry or
 current-file evidence establishes integration. Historical acceptance is not
 silently promoted to current evidence.
 
+### Canonical main integration and onboarding
+
+The owner's 2026-12-11 authorization supersedes the earlier **merge** prohibition
+for the validated source improvements, not stable release, production publisher
+trust, official consumer installation/Apply, licensing or live-environment gates.
+No new consolidation campaign or H allocation was started.
+
+| Repository | Pre-merge main | Reviewed candidate | Resulting main |
+| --- | --- | --- | --- |
+| Starter, PR23 | `f75f0d726103873e4d08839ce394492d96bf3728` | `d548104406368585daef646eebe2a15914a38e3a` | `d0b20f5f18aa36e6005f45022fd4dea4d5ddd8d1` |
+| Optional Automation, PR31 | `c677bfd9e5cbbb88baab582e4edd068b0b6979c7` | `a9173decac60d8f3f1bafbcb5fbfdf885c622079` | `4cfadd3b10f31910d1d0d1e855f745af7a08c85f` |
+
+Automation integrated first, then Starter, using normal exact-head-checked
+server-side merge commits without admin/protection bypass. Both resulting trees
+equal their reviewed candidates. Required exact-head checks and established Codex
+receipts were green; review threads were empty. Branch readback reported protection
+off; Starter branch rules were empty. Automation's separate protection/rules
+management endpoints returned HTTP403 (unverified configuration, not assumed
+absence); normal merge enforcement was retained and accepted the operation.
+Ancestral overlapping PRs were not merged again; unrelated open lanes were left
+alone. External verified Git bundles preserve both pre-merge main/candidate
+histories. Exact receipts and recovery hashes remain in the existing PR records.
+
+Fresh canonical checkouts passed Git connectivity and reviewed-tree equality.
+Starter's resulting-main independent source evaluation passed **34 assertions**,
+including real greenfield/retrofit intake, external backup/recovery, dependency
+failure/recovery and unchanged application content/Git state. Optional Automation
+resulting-main [verify/browser validation](https://github.com/bradlaw76/Power-Platform-vs-code-starter-automation-pipeline/actions/runs/48810312408)
+passed. Focused native Windows ran 47 tests: 33 passed, four real-symlink privilege
+skips and ten POSIX-supervision skips. This is not a full native-host pass.
+Starter's [resulting-main workflow](https://github.com/bradlaw76/power-platform-vscode-starter/actions/runs/48810325611)
+passed both native Windows and Ubuntu static/acceptance jobs. Actual source
+readback also confirms compatible Automation `0.2.2rc2`, coverage API `1.0` and
+the required `path`/`task_ids` signature. That source probe is not an installed
+package acceptance run; the current uninstalled optional handoff tests retain
+16 explicit skips.
+
+The existing [coworker quickstart](coworker-quickstart.md#start-with-one-copilot-conversation)
+now offers one complete Agent prompt: open the existing app, paste, and answer
+material questions. The agent can prepare a selected external backup, clone and
+verify the pinned main source, validate local prerequisites and discover/plan in
+a new external runtime scenario. The backup disclaimer, exclusions, recovery
+rehearsal and explicit future implementation authorization remain mandatory.
+Canonical-source onboarding and original visual documentation are a bounded
+follow-up within this workstream, not another runtime integration initiative.
+
+The visual documentation supplement uses ten original editable SVGs for the
+hero, three onboarding paths, capability map, lifecycle, app preservation,
+responsibilities, scenario concepts and improvement loop; architecture is
+maintainable Mermaid in the README. A real public Actions validation screenshot
+is explicitly distinguished from unavailable native Copilot screenshots.
+Scenario illustrations are concepts, not screenshots of deployed applications.
+Local rendered desktop/mobile light/dark checks cover paths, contrast, wrapping
+and cropping; published GitHub rendering is checked separately after publication.
+Presentation assets stay repository-only, without expanding the H009 ownership
+policy or updater write allowlist.
+
+| Outstanding limitation | Source integration disposition | Stable/native acceptance |
+| --- | --- | --- |
+| Independent first-party Copilot disabled in Restricted Mode | Does not prevent reviewed CLI/source integration; operator permissions still required | Unaccepted; SDK/terminal evidence is not substituted |
+| Native Windows symlink privilege unavailable | Independent/indexed containment assertions retained; no security setting changed | Four real-link skips remain unaccepted |
+| Two earlier local Automation browser subprocess missing-package failures; secure backend restoration blocked by TLS | Existing installed/browser hosted paths passed at the exact source and resulting main; no local failure hidden or waived | Full local Windows/browser acceptance remains incomplete |
+| Incomplete official runtime installer and executable upgrade/rollback | Separate full source checkout avoids installation/update writes | Not delivered or enabled |
+| Publisher trust/licensing decisions and production verifier | Source access/evaluation only; no new redistribution grant inferred | Owner decisions and independently reviewed implementation still required |
+
+No stable release, official trust/Apply activation, live Dataverse mutation or
+unrelated PR merge occurred. The protected audit remains
+**HANDOFF NOT WRITTEN - BLOCKED**; normal PR/build-log records are not a bypass.
+
 ### Owner-authorized existing-consumer adoption continuation
 
 This update supersedes the earlier owner-unavailable/uncommitted disposition
