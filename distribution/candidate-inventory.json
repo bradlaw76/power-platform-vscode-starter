@@ -4,12 +4,12 @@
   "inventoryVersion": "1.0.0",
   "repository": "bradlaw76/power-platform-vscode-starter",
   "repositoryUrl": "https://github.com/bradlaw76/power-platform-vscode-starter",
-  "sourceCommit": "b501cf6228f60eca18892b6a3ad35722e6649bbe",
+  "sourceCommit": "21c4dc3d3fc8399d9b563c4e0c544b3f0860c4a1",
   "policySha256": "9e223311121e074ace316b3355a4345fc3960a0c428152884215900fe4637852",
   "publisherVerified": false,
   "automaticApply": false,
   "fileCount": 154,
-  "totalBytes": 2359311,
+  "totalBytes": 2374187,
   "files": [
     {
       "path": ".claude/skills/dataverse-report-wizard/SKILL.md",
@@ -112,8 +112,8 @@
       "category": "shared-doc",
       "consumerAction": "explicit-review",
       "gitMode": "100644",
-      "size": 64256,
-      "sha256": "228d7d2f4d2a834cf2ad15f5949f863a75cd071ee176087d6447a5faeffe9f8b"
+      "size": 72036,
+      "sha256": "f62b64f5bdac3361b6dc5695e38aa6055e04795ce2675805b80f78848d1cbcd7"
     },
     {
       "path": "SECURITY.md",
@@ -160,8 +160,8 @@
       "category": "shared-doc",
       "consumerAction": "explicit-review",
       "gitMode": "100644",
-      "size": 18090,
-      "sha256": "867f4c3f0b2143a75b9bc2fd3f698bddb08eb071a609d43e135ebad1e5f504c9"
+      "size": 24302,
+      "sha256": "cfbaf50eb776703c5b28ada407e2c2ec933c2d779da1fa8c22ebd2a0e8612f4f"
     },
     {
       "path": "docs/dataverse-report-wizard.md",
@@ -200,8 +200,8 @@
       "category": "shared-doc",
       "consumerAction": "explicit-review",
       "gitMode": "100644",
-      "size": 43213,
-      "sha256": "4e446226abf0785100248b2d3bbc62efa4451cbec2c41f7699b27803c97af66b"
+      "size": 43646,
+      "sha256": "cbf254027de094198552f211fab222b6ed204757eb0519417b2349214f6ef89e"
     },
     {
       "path": "docs/policies/authorization-and-execution.md",
@@ -240,8 +240,8 @@
       "category": "shared-doc",
       "consumerAction": "explicit-review",
       "gitMode": "100644",
-      "size": 11746,
-      "sha256": "cb5d4d7ce85fa39e94ff6b85901009e0577540469746d5d1910b9e52c5f5fe8b"
+      "size": 12197,
+      "sha256": "732f814b362d1b3f91088013a5f923b96bfa426066bfc0121ec96ac04c57bd7c"
     },
     {
       "path": "docs/solution-isolation-runbook.md",
