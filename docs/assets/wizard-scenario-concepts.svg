@@ -1,0 +1,43 @@
+<!--
+Component: Wizard visual documentation / V09
+Purpose: Original editable generic scenario concept gallery.
+Scope: Illustrative concepts, not screenshots, shipped templates or certified apps.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="580" viewBox="0 0 1080 580" role="img" aria-labelledby="title desc">
+  <title id="title">Scenario concepts, not product screenshots</title>
+  <desc id="desc">Generic concepts: case management, customer service, contact center, citizen services, requests, assets and inspections, process automation. Each needs its own discovery, approved requirements, implementation, authorization and acceptance. These are not certified end-to-end applications.</desc>
+  <rect width="1080" height="580" rx="16" fill="#edf3fa"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="28" y="43" font-size="27" font-weight="700" fill="#10243d">What could you explore?</text>
+    <text x="28" y="77" font-size="18" font-weight="700" fill="#174f91">SCENARIO CONCEPTS · not screenshots · not certified end-to-end apps</text>
+  </g>
+  <g fill="white" stroke="#b3c5da">
+    <rect x="28" y="104" width="502" height="94" rx="10"/><rect x="550" y="104" width="502" height="94" rx="10"/>
+    <rect x="28" y="212" width="502" height="94" rx="10"/><rect x="550" y="212" width="502" height="94" rx="10"/>
+    <rect x="28" y="320" width="502" height="94" rx="10"/><rect x="550" y="320" width="502" height="94" rx="10"/>
+    <rect x="28" y="428" width="502" height="94" rx="10"/>
+  </g>
+  <g fill="none" stroke="#174f91" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M49 138h30v32H49zM56 133h16v10H56m1 11h15m-15 7h10"/>
+    <path d="M573 155v-7a13 13 0 0 1 26 0v7m-26-5h5v15h-5zm21 0h5v15h-5zm5 15v7h-13"/>
+    <path d="M48 252h31v22H48zm7-8h17m-11 30v7m-8 0h21"/>
+    <path d="m570 251 16-9 16 9m-29 5v18m13-18v18m13-18v18m-29 6h32"/>
+    <path d="M49 350h30v37H49zm6 9h18m-18 8h18m-18 8h11"/>
+    <path d="m572 359 14-8 14 8v17l-14 8-14-8zm0 0 14 8 14-8m-14 8v17"/>
+    <path d="M49 462h12v12H49zm20 0h12v12H69zm-10 23h12v12H59m2-29h8m6 6v8H65v3"/>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif" fill="#10243d" font-size="23" font-weight="700">
+    <text x="100" y="143">Case management</text><text x="622" y="143">Customer service</text>
+    <text x="100" y="251">Contact center</text><text x="622" y="251">Citizen services</text>
+    <text x="100" y="359">Requests</text><text x="622" y="359">Assets / inspections</text>
+    <text x="100" y="467">Process automation</text>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif" fill="#324c69" font-size="18">
+    <text x="100" y="175">Intake, investigation, resolution.</text><text x="622" y="175">Customer context and follow-up.</text>
+    <text x="100" y="283">Interaction and handoff planning.</text><text x="622" y="283">Service access and case progress.</text>
+    <text x="100" y="391">Submission, review, fulfillment.</text><text x="622" y="391">Asset history and inspection work.</text>
+    <text x="100" y="499">Human decisions and bounded actions.</text>
+    <text x="550" y="468">Every scenario needs its own plan,</text><text x="550" y="497">permissions and acceptance evidence.</text>
+  </g>
+  <text x="28" y="555" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#324c69">Concept coverage does not imply installed connectors, licensed services or a deployed solution.</text>
+</svg>

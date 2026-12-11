@@ -12,9 +12,46 @@ You do not need the unfinished official updater or optional Automation package
 for this path. Keep your demo and its older framework files unchanged. Use a
 separate full source checkout for the newer planning tools.
 
-1. **Access and select:** use the repository URL and an owner-selected full
-   evaluation commit from the current handoff below. Follow the clone/pin
-   commands in [obtain the source](#obtain-the-selected-source-without-changing-an-old-installation).
+### Start with one Copilot conversation
+
+1. Open your **existing application folder** in VS Code.
+2. Open GitHub Copilot in an agent-capable mode. Review any native workspace
+   trust or external-folder permission yourself; never disable those controls.
+3. Paste the [complete onboarding prompt](#copy-ready-copilot-prompt) below.
+4. Answer only the material business, technical and authorization questions.
+
+Copilot can prepare the external backup, obtain the pinned canonical source,
+check prerequisites, inspect your existing work and prepare a prioritized plan.
+You do not need to clone the framework manually or know its maintenance history.
+Supported tool access and your local permissions are still required; an agent
+must report a blocked step rather than claim it completed.
+
+**Reproducible canonical source baseline:** Starter main commit
+`d0b20f5f18aa36e6005f45022fd4dea4d5ddd8d1`, paired when needed with optional
+Automation main `4cfadd3b10f31910d1d0d1e855f745af7a08c85f`. The Starter source
+evaluation passed 34 assertions at this exact main commit. Resulting-main
+[Starter validation](https://github.com/bradlaw76/power-platform-vscode-starter/actions/runs/48810325611)
+and [optional Automation validation](https://github.com/bradlaw76/Power-Platform-vs-code-starter-automation-pipeline/actions/runs/48810312408)
+are separate from native Copilot or stable-release acceptance. Later
+documentation-only commits may reference this tested baseline without changing
+its executable capabilities. A moving main tip is not automatically verified.
+
+**Backup disclaimer:** backup preparation reduces risk; it is not a guarantee of
+complete recovery. A Git bundle omits dirty, untracked and ignored files and may
+retain historical secrets. Selected-file copies omit anything not selected.
+Record exclusions, unresolved sensitivity and the actual recovery rehearsal.
+Do not upload backups or copy credentials. Ask before making a history bundle
+if its sensitive-content/storage scope is uncertain. Never rehearse recovery
+over the working application.
+
+### What the agent will do
+
+The following details explain the same conversation, not additional mandatory
+manual setup steps:
+
+1. **Access and select:** the agent uses the canonical repository URL and tested
+   main source pin above. The equivalent manual clone/pin commands are in
+   [obtain the source](#obtain-the-selected-source-without-changing-an-old-installation).
    Source selection is not publisher verification or a release.
 2. **Open your demo:** open your existing application folder in VS Code, not
    the framework folder. Keep its custom instructions and working changes.
@@ -74,37 +111,90 @@ separate full source checkout for the newer planning tools.
 
 ### Copy-ready Copilot prompt
 
-Replace the runtime path and use this in your existing demo's VS Code chat:
+Paste this unchanged into Copilot Agent in your existing application's folder:
 
 ```text
-Resume this existing Power Platform demo using the separate source-evaluation
-runtime at C:\Wizard\starter-candidate. This application folder is not the runtime.
-Read this app's existing instructions first and preserve every custom rule.
-Then read that runtime's AGENTS.md, canonical execution policy,
-.github/skills/power-platform-wizard-init/SKILL.md and docs/coworker-quickstart.md.
-Use its "Resume an existing demo now: source evaluation" path.
+Help me resume this existing Power Platform application, not create a replacement.
+Use local discovery and retrofit planning from the canonical framework source:
+https://github.com/bradlaw76/power-platform-vscode-starter.git
+Validated main source pin: d0b20f5f18aa36e6005f45022fd4dea4d5ddd8d1.
 
-Local discovery and planning only. Do not install/copy/upgrade framework files
-or instructions in my demo, change my app, authenticate, run build/Apply,
-commit, push, or write to Dataverse. Do not require official publisher approval
-or optional Automation for independent read-only source evaluation.
+You may inspect this application read-only and create a NEW separate local
+evaluation folder, selected-file backup and recovery rehearsal outside it.
+Do not change my application, its instructions/configuration, Git branch/index/
+working changes, accepted plans, solution/publisher/native IDs, or credentials.
+Do not install/update framework files into the app, authenticate, run build/Apply,
+commit, push, upload source/backups, or modify any Power Platform environment.
+Respect workspace trust, external-file permissions, repository security and
+licensing boundaries. Ask me when material uncertainty arises; do not guess,
+silently install dependencies, enable optional integrations or bypass controls.
 
-Identify my actual prior framework baseline if provable; otherwise say unknown.
-Record app and runtime identities separately. Review existing local solution
-source, tables, forms, views, flows, specs and tasks; distinguish observed source
-from unknown deployed state. Identify compatible improvements, conflicts,
-missing dependencies and unfinished work. Preserve solution/publisher/native IDs.
-Make and verify a local external backup of the selected current app files and
-Git history, including selected dirty/untracked work; report omissions and do
-not copy credentials. Never test recovery over the working application.
+1. Confirm the application root and read its applicable existing instructions.
+   Record its Git root/branch/HEAD/status using read-only Git with optional
+   locks disabled. Identify any real old framework receipt/source SHA; if not
+   provable say unknown, not the app HEAD or profile version. Inspect selected
+   existing source/plans and active-writer conflicts without exposing secrets.
 
-Check capabilities in the full runtime, not this incomplete consumer layout.
-Ask only material unresolved questions. Use a new evaluation scenario in the
-runtime for current-state spec.md, remaining-work plan.md and tasks.md; do not
-replace existing app plans. If terminal intake is useful, invoke the runtime's
-05-start-wizard.ps1 -Retrofit -WorkspaceRoot <runtime>, never -WorkspaceRoot <app>.
-Explain what is immediately usable, what needs approval or migration, and the
-smallest safe next development step. Do not claim deployed or live verification.
+2. Prepare and verify an external LOCAL backup before future app changes.
+   Explain that backups are not guaranteed complete: Git history alone omits
+   dirty/untracked/ignored files; selected copies omit unselected files.
+   Select relevant current configuration/instructions/plans/solution source
+   and dirty/untracked work; exclude credentials, auth stores and suspected
+   secret files. Do not follow symlinks/reparse points or copy nested Git roots.
+   A Git bundle retains complete selected history and may include past secrets:
+   if sensitivity or storage permission is uncertain, ask before bundling it.
+   Record hashes, coverage and exclusions. Verify any bundle and rehearse
+   selected-file recovery into another NEW directory, never over this app.
+   Report partial coverage honestly; never claim an untested full recovery.
+
+3. Automatically obtain source in a NEW non-overlapping runtime folder outside
+   this app, using Git from the URL above, branch main, with no initial checkout.
+   Disable hooks for these Git operations; do not run submodules or source code
+   before verifying selection. Check every exit code. Verify that the exact pin
+   is reachable from fetched origin/main, check it out detached, verify HEAD
+   equals the full pin and the clone is clean. Do not overwrite/reuse an old
+   installation, reset user work, select a newer unvalidated tip, or fabricate
+   publisher verification. Record the runtime path and SHA separately from app
+   identity. If the pin is unavailable/not on main, stop the affected path.
+
+4. Read the selected runtime's AGENTS.md, canonical execution policy,
+   .github/skills/power-platform-wizard-init/SKILL.md and
+   docs/coworker-quickstart.md. Use its separate-source evaluation details;
+   manual clone instructions do not need repeating after step 3.
+   Validate Git, PowerShell 7 and Python 3.10+ without silently installing them.
+   Run the runtime's 05-start-wizard.ps1 -VersionOnly,
+   04-check-wizard-update.ps1 -Action Status -AsJson, and
+   12-check-wizard-capabilities.ps1 -RepoRoot <runtime>
+     -PlanningWorkspaceRoot <runtime> -RequireNativeBuild.
+   These paths must select the external full runtime, NEVER this application.
+   Basic source planning needs neither optional Automation nor PAC/Azure login.
+   Missing dependencies block affected commands, not independent source reading.
+   Official installation, executable updates and consumer Apply stay disabled.
+
+5. Discover the current application from local evidence: tables, fields,
+   relationships, forms, views, flows, app navigation, existing specs/tasks,
+   unfinished work, intended users/outcomes and known defects. Preserve
+   native identities and accepted decisions. Local exports/prose are not proof
+   of current deployed state. Identify compatible improvements, dependencies,
+   customization conflicts and gaps without inferring an in-place upgrade.
+   Ask concise clarifying questions only for material missing facts, including
+   business direction, architecture and future implementation authorization.
+
+6. Create a NEW evaluation scenario ONLY under the runtime's specs directory:
+   current-state spec.md, remaining-work plan.md, prioritized tasks.md and
+   required related planning contracts. Do not auto-approve semantic/report
+   decisions. If guided intake is useful, run external
+   05-start-wizard.ps1 -Retrofit -WorkspaceRoot <runtime>; never target the app.
+   Use a fresh credential-free runtime and "not selected - local planning only"
+   for an unselected environment. Distinguish runtime Git intake from app Git.
+
+7. Verify my application files and Git state remain unchanged. Summarize backup
+   coverage/recovery evidence, app/runtime identities, observed versus unknown
+   state, ready improvements and blocked dependencies. Recommend the smallest
+   safe next implementation slice with acceptance criteria and recovery scope.
+   STOP at the plan: obtain my explicit scoped authorization before app edits,
+   build/authentication or live work. Never claim native/deployed acceptance
+   from local tests, documentation or an SDK conversation.
 ```
 
 Acceptance covers an independent full source checkout, greenfield and retrofit
@@ -132,26 +222,30 @@ still says development/unknown and has no approved publisher policy.
 Do not treat `main`, an old review branch, a copied skill, or an Automation
 package version as an authenticated Starter release.
 
-Use the reviewed full commit supplied in the
-[current consolidation handoff](release-consolidation.md#canonical-consumer-readiness-consolidation).
-You do not need historical branch names or internal workstream IDs. If you
+Canonical `main` contains the integrated source improvements. The pinned main
+baseline above is reproducible and is not an authenticated stable release.
+The [source-integration handoff](release-consolidation.md#canonical-main-integration-and-onboarding)
+records exact integration and validation evidence; developers need no historical
+branch names or internal workstream IDs. If you
 need a stable installation into an application repository now, stop: the
 official installer/update and publisher gates are not implemented/approved.
 The following is explicit source evaluation, not a bypass of those gates.
 
 ### Obtain the selected source without changing an old installation
 
-Choose a new, unused folder. Substitute the approved full 40-character commit
-from the review handoff, not a moving branch name:
+This is the optional manual equivalent of the Copilot prompt, not a prerequisite
+for it. Choose a new, unused folder and retain the exact tested main source pin:
 
 ```powershell
-$approvedStarterCommit = 'REPLACE_WITH_APPROVED_FULL_STARTER_SHA'
+$approvedStarterCommit = 'd0b20f5f18aa36e6005f45022fd4dea4d5ddd8d1'
 if ($approvedStarterCommit -notmatch '^[0-9a-f]{40}$') {
     throw 'Select the reviewed full Starter commit before cloning.'
 }
-git clone --no-checkout https://github.com/bradlaw76/power-platform-vscode-starter.git C:\Wizard\starter-candidate
+git -c core.hooksPath=NUL clone --no-checkout --branch main --single-branch https://github.com/bradlaw76/power-platform-vscode-starter.git C:\Wizard\starter-candidate
 if ($LASTEXITCODE -ne 0) { throw 'Clone failed; do not continue.' }
-git -C C:\Wizard\starter-candidate checkout --detach $approvedStarterCommit
+git -C C:\Wizard\starter-candidate merge-base --is-ancestor $approvedStarterCommit origin/main
+if ($LASTEXITCODE -ne 0) { throw 'Source pin is not on canonical main; do not continue.' }
+git -c core.hooksPath=NUL -C C:\Wizard\starter-candidate checkout --detach $approvedStarterCommit
 if ($LASTEXITCODE -ne 0) { throw 'Reviewed source unavailable; do not continue.' }
 git -C C:\Wizard\starter-candidate rev-parse HEAD
 code --new-window C:\Wizard\starter-candidate

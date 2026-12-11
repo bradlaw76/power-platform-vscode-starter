@@ -1,0 +1,24 @@
+<!-- Component: Wizard visual documentation / V04. Purpose: Editable iterative lifecycle. Scope: Build requires approved plan and scoped authority. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="294" viewBox="0 0 1080 294" role="img" aria-labelledby="title desc">
+  <title id="title">Discover, Design, Plan, Build, Validate, Improve</title>
+  <desc id="desc">Iterate using evidence. Discovery and planning precede approved build work. Validation informs improvement and renewed discovery, never automatic deployment.</desc>
+  <rect width="1080" height="294" rx="16" fill="#10243d"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="28" y="43" font-size="27" font-weight="700" fill="white">Iterate with evidence, not assumptions.</text>
+    <text x="28" y="78" font-size="18" fill="#dbeafe">Approve the plan and scope before Build. Reconcile changed requirements on each loop.</text>
+  </g>
+  <g fill="#ffffff">
+    <rect x="28" y="112" width="154" height="74" rx="10"/><rect x="202" y="112" width="154" height="74" rx="10"/>
+    <rect x="376" y="112" width="154" height="74" rx="10"/><rect x="550" y="112" width="154" height="74" rx="10"/>
+    <rect x="724" y="112" width="154" height="74" rx="10"/><rect x="898" y="112" width="154" height="74" rx="10"/>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#10243d">
+    <text x="105" y="157">Discover</text><text x="279" y="157">Design</text><text x="453" y="157">Plan</text>
+    <text x="627" y="157">Build</text><text x="801" y="157">Validate</text><text x="975" y="157">Improve</text>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="26" fill="#dbeafe" text-anchor="middle">
+    <text x="192" y="158">›</text><text x="366" y="158">›</text><text x="540" y="158">›</text><text x="714" y="158">›</text><text x="888" y="158">›</text>
+  </g>
+  <path d="M975 200v26H105v-26m-7 8 7-8 7 8" stroke="#93c5fd" stroke-width="2" fill="none"/>
+  <text x="540" y="265" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#dbeafe">Learning feeds the next discovery · no automatic promotion or execution</text>
+</svg>

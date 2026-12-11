@@ -1,0 +1,14 @@
+<!-- Component: Wizard visual documentation / V02. Purpose: Editable modernization navigation card. Scope: No executable upgrade. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="228" viewBox="0 0 380 228" role="img" aria-labelledby="title desc">
+  <title id="title">Modernize earlier installation</title><desc id="desc">Review instruction-only migration or evaluate pinned source separately. No executable runtime upgrade; official Apply is disabled.</desc>
+  <rect x="1" y="1" width="378" height="226" rx="16" fill="#f3f7fc" stroke="#adbfD5" stroke-width="2"/>
+  <rect x="22" y="22" width="48" height="48" rx="12" fill="#174f91"/>
+  <path d="M34 56h24M46 57V34m-9 9 9-9 9 9" stroke="white" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <g font-family="Segoe UI, Arial, sans-serif" fill="#10243d">
+    <text x="22" y="104" font-size="25" font-weight="700">Modernize earlier</text>
+    <text x="22" y="133" font-size="25" font-weight="700">installation</text>
+    <text x="22" y="167" font-size="18">Instructions / source evaluation only.</text>
+    <text x="22" y="192" font-size="18">No executable upgrade.</text>
+    <text x="22" y="216" font-size="16" font-weight="700" fill="#174f91">Review migration boundaries →</text>
+  </g>
+</svg>

@@ -1,0 +1,21 @@
+<!-- Component: Wizard visual documentation / V06. Purpose: Editable human and Copilot responsibilities. Scope: Assistance never transfers authority. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="362" viewBox="0 0 1080 362" role="img" aria-labelledby="title desc">
+  <title id="title">Developer directs. Copilot assists. Evidence decides.</title>
+  <desc id="desc">Developer owns direction, requirements, decisions, authority and acceptance. Copilot assists discovery, supported setup, verified backups, recommendations, planning, authorized implementation and testing. Copilot does not grant itself deployment permission.</desc>
+  <rect width="1080" height="362" rx="16" fill="#edf3fa"/>
+  <rect x="24" y="24" width="506" height="264" rx="12" fill="white"/>
+  <rect x="550" y="24" width="506" height="264" rx="12" fill="#10243d"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="48" y="67" font-size="27" font-weight="700" fill="#10243d">Developer owns</text>
+    <text x="48" y="111" font-size="21" fill="#324c69">Direction and business requirements</text>
+    <text x="48" y="150" font-size="21" fill="#324c69">Design decisions and trade-offs</text>
+    <text x="48" y="189" font-size="21" fill="#324c69">Environment and execution authority</text>
+    <text x="48" y="228" font-size="21" fill="#324c69">Review and acceptance of outcomes</text>
+    <text x="574" y="67" font-size="27" font-weight="700" fill="white">Copilot assists</text>
+    <text x="574" y="111" font-size="21" fill="#dbeafe">Discovery and supported setup</text>
+    <text x="574" y="150" font-size="21" fill="#dbeafe">Verified backups and recommendations</text>
+    <text x="574" y="189" font-size="21" fill="#dbeafe">Planning and scoped implementation</text>
+    <text x="574" y="228" font-size="21" fill="#dbeafe">Testing and evidence reporting</text>
+    <text x="540" y="330" font-size="20" font-weight="700" fill="#174f91" text-anchor="middle">Assistance is not authorization. A passing test is not live acceptance.</text>
+  </g>
+</svg>

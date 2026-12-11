@@ -1,0 +1,36 @@
+<!--
+Component: Wizard visual documentation / V05
+Purpose: Editable complete existing-app onboarding path.
+Scope: Verified preservation and local planning; last steps require developer authority.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="588" viewBox="0 0 1080 588" role="img" aria-labelledby="title desc">
+  <title id="title">Existing-app onboarding: preserve first, then plan</title>
+  <desc id="desc">Open app, Copilot subject to workspace trust, verified external backups and recovery, validated separate source, prerequisites, local discovery, clarifying questions, prioritized plan, developer authorization, development. Authorization and development are gated, not performed by the onboarding prompt. Preserve app bytes, Git state, custom instructions, configuration and unknown ownership.</desc>
+  <rect width="1080" height="588" rx="16" fill="#edf3fa"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="28" y="43" font-size="27" font-weight="700" fill="#10243d">Preservation is the starting condition.</text>
+    <text x="28" y="77" font-size="19" fill="#324c69">Keep app bytes, Git state, instructions, configuration and unknown ownership intact.</text>
+    <rect x="28" y="100" width="1024" height="42" rx="8" fill="#10243d"/>
+    <text x="44" y="128" font-size="18" fill="white">Separate reviewed source checkout · verified external backup · recovery into a new directory</text>
+  </g>
+  <g fill="white" stroke="#b3c5da">
+    <rect x="28" y="172" width="314" height="88" rx="10"/><rect x="383" y="172" width="314" height="88" rx="10"/><rect x="738" y="172" width="314" height="88" rx="10"/>
+    <rect x="28" y="290" width="314" height="88" rx="10"/><rect x="383" y="290" width="314" height="88" rx="10"/><rect x="738" y="290" width="314" height="88" rx="10"/>
+    <rect x="28" y="408" width="314" height="88" rx="10"/><rect x="383" y="408" width="314" height="88" rx="10"/>
+  </g>
+  <rect x="738" y="408" width="314" height="88" rx="10" fill="#dbeafe" stroke="#174f91" stroke-width="2" stroke-dasharray="6 4"/>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#10243d">
+    <text x="46" y="207">01  Open existing app</text><text x="401" y="207">02  Open Copilot</text><text x="756" y="207">03  Verified backups</text>
+    <text x="46" y="325">04  Validated source</text><text x="401" y="325">05  Prerequisites</text><text x="756" y="325">06  Local discovery</text>
+    <text x="46" y="443">07  Clarifying questions</text><text x="401" y="443">08  Prioritized plan</text><text x="756" y="443">09  Developer authority</text>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#324c69">
+    <text x="46" y="239">Inspect; do not overwrite.</text><text x="401" y="239">Respect native trust restrictions.</text><text x="756" y="239">Hashes + tested recovery.</text>
+    <text x="46" y="357">Separate checkout; pinned commit.</text><text x="401" y="357">Git / PowerShell 7 / Python 3.10+</text><text x="756" y="357">Files ≠ deployed-state proof.</text>
+    <text x="46" y="475">Resolve only material unknowns.</text><text x="401" y="475">Remaining work; accepted scope.</text><text x="756" y="475">GATED · not granted by a prompt</text>
+  </g>
+  <g fill="none" stroke="#174f91" stroke-width="2">
+    <path d="M350 216h25m-7-6 7 6-7 6M705 216h25m-7-6 7 6-7 6M350 334h25m-7-6 7 6-7 6M705 334h25m-7-6 7 6-7 6M350 452h25m-7-6 7 6-7 6M705 452h25m-7-6 7 6-7 6"/>
+  </g>
+  <text x="28" y="552" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#174f91">10  Development → scoped implementation + testing, only after approval and applicable gates</text>
+</svg>

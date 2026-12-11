@@ -1,0 +1,13 @@
+<!-- Component: Wizard visual documentation / V02. Purpose: Editable new-app navigation card. Scope: Planning, not build authorization. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="228" viewBox="0 0 380 228" role="img" aria-labelledby="title desc">
+  <title id="title">New application</title><desc id="desc">Start with outcomes and discovery. Confirm a plan before building. Opens the consumer quick start.</desc>
+  <rect x="1" y="1" width="378" height="226" rx="16" fill="#f3f7fc" stroke="#adbfD5" stroke-width="2"/>
+  <rect x="22" y="22" width="48" height="48" rx="12" fill="#174f91"/>
+  <path d="M46 34v24M34 46h24" stroke="white" stroke-width="3" stroke-linecap="round"/>
+  <g font-family="Segoe UI, Arial, sans-serif" fill="#10243d">
+    <text x="22" y="109" font-size="26" font-weight="700">New application</text>
+    <text x="22" y="145" font-size="19">Start with the business outcome.</text>
+    <text x="22" y="173" font-size="19">Discover → design → plan.</text>
+    <text x="22" y="207" font-size="17" font-weight="700" fill="#174f91">Explore the guided start →</text>
+  </g>
+</svg>

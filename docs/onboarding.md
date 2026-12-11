@@ -31,7 +31,12 @@ Existing applications can resume local discovery/planning through the
 It uses the full runtime's existing intake and a new scenario there, leaves the
 application unchanged and needs neither official updater activation nor optional
 Automation. It is not a consumer installation, a new bootstrap stage or a change
-to the build sequence below; live work retains all existing gates.
+to the build sequence below; live work retains all existing gates. Open the app,
+use Copilot Agent and paste the quickstart's single onboarding prompt: it can
+prepare a verified external backup, obtain pinned canonical main source, check
+local prerequisites and discover/plan without changing the app. Missing tool
+permissions, uncertain backup coverage and material requirements require honest
+questions, not guessed success or weakened workspace trust.
 
 The terminal shows the [H009 installed-version banner](wizard-updates.md) before
 discovery, offline and without another question or build stage. Chat agents use
@@ -39,8 +44,9 @@ the confirmed runtime's `04-check-wizard-update.ps1 -Action Status`. Review
 changes / Update wizard / Skip for now share that command; Skip continues
 unchanged. A development checkout has unknown release identity. Network checks
 are opt-in; official Apply stays blocked without verified publisher policy.
-H009 is still the unmerged PR16 candidate at the Q18 handoff, not an installed
-main-branch release. Check the [supported host/evidence matrix](wizard-updates.md#supported-host-and-verification-matrix)
+These source capabilities are integrated in canonical main; the historical
+Q18 PR16 handoff is not an installed or authenticated stable release. Check the
+[supported host/evidence matrix](wizard-updates.md#supported-host-and-verification-matrix)
 and [reviewed candidate installation](skill-distribution.md#reviewed-candidate-installation)
 before expecting these optional commands in another clone.
 

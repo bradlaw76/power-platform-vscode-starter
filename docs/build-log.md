@@ -4,6 +4,38 @@ Record each build run here. One row per execution.
 
 Use this to document what was planned, built, validated, and promoted.
 
+## Canonical main source integration - H008/Q13, 2026-12-11
+
+- Owner explicitly authorized controlled source merges, separately from stable
+  release, trust, licensing, official installation/update and live deployment.
+- Normal merge commits: Automation PR31 from main `c677bfd9e5cbbb88baab582e4edd068b0b6979c7`
+  and candidate `a9173decac60d8f3f1bafbcb5fbfdf885c622079` to
+  `4cfadd3b10f31910d1d0d1e855f745af7a08c85f`; then Starter PR23 from main
+  `f75f0d726103873e4d08839ce394492d96bf3728` and candidate
+  `d548104406368585daef646eebe2a15914a38e3a` to
+  `d0b20f5f18aa36e6005f45022fd4dea4d5ddd8d1`.
+- Exact-head CI/Codex review and empty unresolved threads checked before merge.
+  Verified external main/candidate recovery bundles and Git integrity retained.
+  No protection bypass, unrelated PR merge or active-worktree replacement.
+- Fresh main trees equal the reviewed source. Starter source evaluation passed
+  34 assertions with external backup/recovery and unchanged consumer content/
+  Git state. Optional Automation resulting-main verify/browser checks passed;
+  focused Windows 47 run/33 passed/14 skips (four link privilege, ten POSIX).
+- Existing coworker quickstart now has a canonical-source Agent onboarding
+  prompt with automatic supported external preparation and explicit backup
+  limitations/material questions. Source pin records the tested main baseline,
+  not an authenticated release; implementation remains separately authorized.
+- Visual supplement: ten original SVGs, Mermaid architecture, clickable
+  onboarding cards and genuine public main-CI screenshot; concepts/native Chat
+  limitations are labeled. Detailed enhancement registry/checklist preserved.
+  Repository presentation assets do not expand updater ownership/Apply.
+- Remaining native first-party Restricted Mode, real-link/full local browser,
+  TLS dependency restoration, official installer/executable lifecycle and
+  publisher/licensing gaps remain explicit in the
+  [integration handoff](release-consolidation.md#canonical-main-integration-and-onboarding).
+- App/sitemap/inventory/sync/publish/export: not performed. Official consumer
+  installation/Apply stays disabled; no live Power Platform changes or release.
+
 ## Owner-authorized existing-consumer adoption - H008/Q13
 
 - Supersedes the previous owner-unavailable publication hold, not publisher,
