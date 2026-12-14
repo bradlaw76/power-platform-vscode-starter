@@ -46,7 +46,7 @@ The reporting skill additionally requires compatible versions of:
 - `schemas/payloads/reporting.schema.json`
 - `scripts/ci/test-report-wizard.ps1`
 
-If runtime files are missing, stop and present a reviewed bootstrap plan. Never overwrite existing instructions, skills, scripts, specs, or payloads automatically.
+Missing optional wizard runtime blocks only the affected wizard execution path; it does not block independent work using an established project's supported local workflow. For routine authorized corrections in an existing application, use its current policy, scripts, Spec Kit and verified evidence; do not bootstrap or migrate the wizard merely to complete them. If actual wizard execution is required and its runtime is absent, stop that path and offer a reviewed bootstrap plan. Mandatory authority, safety, ownership and build prerequisites remain binding. Never overwrite existing instructions, skills, scripts, specs, or payloads automatically.
 
 ## Compatibility preflight
 
