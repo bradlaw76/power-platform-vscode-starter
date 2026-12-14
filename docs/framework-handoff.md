@@ -18,6 +18,8 @@ lifecycle, chronology, metrics, cancellation and concurrency. Read-only/no-repor
 designs require only their accepted surfaces. A narrowed read-only task cannot
 satisfy accepted mutations; mapping and source existence are not functional proof.
 Fictional confirmation uses `kind: simulation`, never native approval.
+Owner-approved fictional scenario inputs may be prepared or corrected within actual scoped nonproduction permission without external customer or real constituent confirmation. See [fictional demonstration data versus operational authority](policies/authorization-and-execution.md#fictional-demonstration-data-versus-operational-authority). Do not convert fictional confirmation into actual transaction approval or native acceptance.
+
 
 Terminal intake accepts `-RequirementsCoveragePath` from that same confirmation.
 For existing accepted artifacts, generate/validate without rediscovery:
