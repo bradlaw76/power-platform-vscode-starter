@@ -51,6 +51,12 @@ Standing permission cannot approve a semantic/report definition or sign an artif
 hash by implication. Satisfy signed approvals and required platform prompts through
 their real mechanisms; never fabricate or auto-sign acceptance.
 
+## Fictional demonstration data versus operational authority
+
+For explicitly approved fictional presales/demo scenarios in authorized nonproduction environments, the project owner or delegated scenario owner defines the narrative, fictional identities and reported concerns, and may authorize preparation or correction of those records within the approved scope. No external customer employee or real constituent confirmation is needed merely to prepare fictional data. Record the fictional scope, source, authorized effects and correction provenance; preserve prior values, correlation and protected history using supported operations. Do not infer actual events, verified identity, payment outcomes, business approvals or production permissions from the fictional narrative. Demonstrated business controls remain intact and must be exercised or accurately reported as unverified. Actual access, tenant/record protections, approved write/deployment scope, human review, required platform approvals, security and production gates remain binding. Unknown environments or unclassified data are not presumed fictional.
+
+Reuse accepted owner direction instead of inventing external approval dependencies. Continue independently authorized work when a specific operation is blocked. Keep presenter/build instructions out of normal business UI, preserve necessary warnings and truthful fidelity indicators, and verify source, deployment and actual intended-user acceptance separately.
+
 ## Proportional documentation and tracking
 
 | Change | Minimum relevant record |
