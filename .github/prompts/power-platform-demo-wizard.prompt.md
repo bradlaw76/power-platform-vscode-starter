@@ -25,6 +25,8 @@ Load and follow [authorization and execution](../../docs/policies/authorization-
 for every workload and generated project; preserve required safety gates and
 reuse existing valid scoped permission.
 
+Missing optional wizard runtime blocks only the affected wizard execution path; it does not block independent work using an established project's supported local workflow. For routine authorized corrections in an existing application, use its current policy, scripts, Spec Kit and verified evidence; do not bootstrap or migrate the wizard merely to complete them. If actual wizard execution is required and its runtime is absent, stop that path and offer a reviewed bootstrap plan. Mandatory authority, safety, ownership and build prerequisites remain binding.
+
 Follow the canonical authorization-and-execution.md policy for development-first
 corrections, actual safety gates, writer recovery and native evidence; do not
 reproduce its procedures here.
