@@ -102,6 +102,12 @@
         ".github/copilot-instructions.md",
         ".github/prompts/power-platform-demo-wizard.prompt.md",
         ".github/skills/dataverse-report-wizard/SKILL.md",
+        ".github/skills/power-platform-demo-delivery/SKILL.md",
+        ".github/skills/power-platform-demo-delivery/references/delivery-method.md",
+        ".github/skills/power-platform-demo-delivery/references/hero-data.md",
+        ".github/skills/power-platform-demo-delivery/references/validation-readiness.md",
+        ".github/skills/power-platform-demo-delivery/references/rehearsal-reset.md",
+        ".github/skills/power-platform-demo-delivery/references/presenter-integration.md",
         ".github/skills/power-platform-wizard-init/SKILL.md",
         ".github/skills/power-platform-wizard-init/references/progress-monitoring.md"
       ]
@@ -111,6 +117,12 @@
       "consumerAction": "explicit-review",
       "paths": [
         ".claude/skills/dataverse-report-wizard/SKILL.md",
+        ".claude/skills/power-platform-demo-delivery/SKILL.md",
+        ".claude/skills/power-platform-demo-delivery/references/delivery-method.md",
+        ".claude/skills/power-platform-demo-delivery/references/hero-data.md",
+        ".claude/skills/power-platform-demo-delivery/references/validation-readiness.md",
+        ".claude/skills/power-platform-demo-delivery/references/rehearsal-reset.md",
+        ".claude/skills/power-platform-demo-delivery/references/presenter-integration.md",
         ".claude/skills/power-platform-vscode-wizard/SKILL.md"
       ]
     },
@@ -128,6 +140,7 @@
         "docs/coworker-quickstart.md",
         "docs/dataverse-report-wizard.md",
         "docs/delivery-pacing-and-tooling.md",
+        "docs/demo-delivery.md",
         "docs/framework-handoff.md",
         "docs/live-report-web-resources-runbook.md",
         "docs/onboarding.md",
@@ -157,10 +170,12 @@
         "scripts/ci/AlternateKeys.Tests.ps1",
         "scripts/ci/AuthorizationExecution.Tests.ps1",
         "scripts/ci/DataverseRuntime.Tests.ps1",
+        "scripts/ci/DemoDelivery.Tests.ps1",
         "scripts/ci/RelationshipPayload.Tests.ps1",
         "scripts/ci/SkillParity.Tests.ps1",
         "scripts/ci/WizardUpdateEntryPoints.Tests.ps1",
         "scripts/ci/fixtures/report-metadata-missing-field.json",
+        "scripts/ci/fixtures/demo-delivery-scenarios.json",
         "scripts/ci/fixtures/report-metadata-rich.json",
         "scripts/ci/fixtures/report-metadata-sparse.json",
         "scripts/ci/fixtures/report-wizard-metadata.json",

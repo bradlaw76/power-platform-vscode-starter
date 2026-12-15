@@ -64,6 +64,18 @@ INSTRUCTION_PATHS = (
     ".github/skills/dataverse-report-wizard/SKILL.md",
     ".claude/skills/power-platform-vscode-wizard/SKILL.md",
     ".claude/skills/dataverse-report-wizard/SKILL.md",
+    ".github/skills/power-platform-demo-delivery/SKILL.md",
+    ".github/skills/power-platform-demo-delivery/references/delivery-method.md",
+    ".github/skills/power-platform-demo-delivery/references/hero-data.md",
+    ".github/skills/power-platform-demo-delivery/references/validation-readiness.md",
+    ".github/skills/power-platform-demo-delivery/references/rehearsal-reset.md",
+    ".github/skills/power-platform-demo-delivery/references/presenter-integration.md",
+    ".claude/skills/power-platform-demo-delivery/SKILL.md",
+    ".claude/skills/power-platform-demo-delivery/references/delivery-method.md",
+    ".claude/skills/power-platform-demo-delivery/references/hero-data.md",
+    ".claude/skills/power-platform-demo-delivery/references/validation-readiness.md",
+    ".claude/skills/power-platform-demo-delivery/references/rehearsal-reset.md",
+    ".claude/skills/power-platform-demo-delivery/references/presenter-integration.md",
     "docs/QUEUED_AUTONOMOUS_DELIVERY.md",
 )
 

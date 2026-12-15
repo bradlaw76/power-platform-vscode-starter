@@ -1,5 +1,35 @@
 # AI-neutral instruction and implementation handoff
 
+## H011 - dedicated demonstration delivery (2026-12-15)
+
+- Dedicated branch `feature/power-platform-demo-delivery` starts at Wizard PR27
+  `7494925ebbe328b139c5924c06eaba240478b41f`; current main is its ancestor.
+  Existing dirty worktree and all consolidated changes are preserved. No PR merge.
+- Paired Automation Pipeline PR38
+  `26a29967bdaefc25341931e2392519379455d5a3` changes five policy/guidance Markdown
+  files, not runtime code. Reuse existing tasks/recovery/conditional regression;
+  no second queue, scheduler or automatic runtime adoption.
+- Reviewed delivery-pacing, both Wizard families/prompt, scripts 06/07, upstream
+  hero-record and proposed automation-pattern guides, generalized SSA lessons and
+  Demo Presenter standards. Immutable provenance is in the portable
+  [presenter reference](../../.github/skills/power-platform-demo-delivery/references/presenter-integration.md).
+  No application/customer artifacts are copied.
+- Added paired skill/five references, explicit/automatic goal routing, portable
+  installation, initializer and explicit migration ownership. No new discovery
+  question/mode, build stage or verification-profile change. Canonical execution
+  policy and existing live approval gates are unchanged.
+- Added fictional conceptual benefit-service regressions, actual routing checks,
+  real intake demo/pilot/production assertions and full-reference install/
+  initialization checks. Instruction contracts are not agent or native acceptance.
+- Initial focused run: 112 passed, five failed. Two new wording expectations
+  corrected; three initializer tests and real intake hit the existing reparse-point
+  guard on this OneDrive source path. Do not weaken that guard. Validate the exact
+  committed candidate from a separate supported non-reparse source checkout.
+- Validation and exact-source inventory receipts: pending completion below.
+- Native demo, consumer adoption, Presenter publication, deployment, merge and
+  release remain unperformed and unauthorized. See
+  [implementation gaps](../demo-delivery.md#implementation-gap-assessment).
+
 ## Q10 - isolated distribution compatibility
 
 H009 PR16 is an ancestor of the selected Q02-Q06 candidate. Existing isolated

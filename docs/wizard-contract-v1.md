@@ -1,5 +1,20 @@
 # Wizard Contract v1
 
+## Dedicated demonstration delivery
+
+Confirmed `presentation-demo` and `connected-demo` goals route to
+`power-platform-demo-delivery`; terminal intake records the methodology in
+answers/spec/plan/tasks without invoking an agent. Chat entrypoints load the
+paired skill. Existing approved demos retain their planning, components and
+valid evidence; ask only material missing questions and update affected scope.
+See [demo delivery](demo-delivery.md) for fidelity, native validation, rehearsal,
+reset, evidence-gated readiness and future automation gaps.
+
+This is not another discovery mode, questionnaire, build stage or verification
+profile. Pilot/production workflows, `Legacy` verification default, optional
+automation selection and canonical authorization policies remain unchanged.
+
+
 Confirmed outcomes must not be narrowed to mapping/read-only delivery when they
 require mutations. Use scenario `requirements-coverage.json` to bind original
 confirmation excerpts/hash, real tasks and proportional functional criteria;

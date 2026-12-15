@@ -1,5 +1,11 @@
 # Dynamics Model-Driven App Wizard (VS Code + Copilot)
 
+Confirmed presentation/connected-demo delivery uses
+[the dedicated demonstration skill](../docs/demo-delivery.md), explicitly
+`/power-platform-demo-delivery`. Reuse accepted existing-demo planning; capture
+only material gaps. Journey/fidelity/native verification/rehearsal/reset guidance
+does not change discovery modes, verification profiles or actual authority.
+
 Reuse existing confirmation for original accepted outcomes; link exact
 excerpts/hash, implementation tasks and proportional functional criteria in
 `requirements-coverage.json`. Mapping/read-only completion cannot replace

@@ -203,8 +203,8 @@ alone is insufficient. New files are excluded until explicitly added to policy.
 | Core runtime | Explicit generic bootstrap scripts | Review identity/dependencies; never execute on distribution |
 | Helpers | Explicit PowerShell/Python helpers | Review original ownership and hashes |
 | Schemas/profiles | Explicit schemas, descriptors and policy | Review compatibility; no scenario payloads |
-| Copilot assets | Two skills, references, prompt and instruction template | Human instruction edits always require explicit comparison |
-| Claude assets | Two checked-in skill sources | User-installed path requires separate verified bundle receipt |
+| Copilot assets | Three skills, references, prompt and instruction template | Human instruction edits always require explicit comparison |
+| Claude assets | Three checked-in skill sources and portable references | User-installed path requires separate verified bundle receipt |
 | Shared docs | Named guides and two generic requirement guides | Templates only; never replace a customer's README/instructions |
 | Validation | Named tests, generic fixture metadata, lint config | Source tooling only; not a standalone dependency-complete package |
 

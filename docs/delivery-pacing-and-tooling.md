@@ -21,6 +21,13 @@ The terminal timeframe must be a single line. Line breaks are rejected so a supp
 
 ## Validation proportional to delivery purpose
 
+Confirmed `presentation-demo` and `connected-demo` goals automatically use
+[dedicated demo delivery](demo-delivery.md), explicitly available through
+`/power-platform-demo-delivery`. It adds journey/fidelity, hero consistency and
+rehearsal/reset methodology, not a new discovery mode or verification profile.
+Existing demos reuse approved planning and evidence; pilot/production workflows
+remain unchanged.
+
 | Goal | Initial verification emphasis | Required evidence and non-waivable gates |
 | --- | --- | --- |
 | Prototype | Small, focused changed-behavior checks | Accurate status; no production claims, unsafe operations or unchecked data changes |

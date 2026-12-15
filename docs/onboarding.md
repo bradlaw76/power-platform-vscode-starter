@@ -26,6 +26,12 @@ Direct stage 30 requires `-ScenarioSlug` or an unambiguous
 
 Use this document when setting up this repo for the first time in VS Code.
 
+For presentation/connected-demo goals, use
+[dedicated demonstration delivery](demo-delivery.md), or explicitly invoke
+`/power-platform-demo-delivery`. Existing approved demos can continue without
+reinitialization or regeneration. This methodology does not change the
+authoritative sequence, discovery modes, verification profiles or authorization.
+
 Existing applications can resume local discovery/planning through the
 [separate-source evaluation procedure](coworker-quickstart.md#resume-an-existing-demo-now-source-evaluation).
 It uses the full runtime's existing intake and a new scenario there, leaves the

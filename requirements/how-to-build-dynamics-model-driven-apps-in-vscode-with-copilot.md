@@ -1,5 +1,11 @@
 # How to Build Dynamics Model-Driven Apps in VS Code with Copilot
 
+For confirmed `presentation-demo` or `connected-demo`, automatically load
+[demo delivery](../docs/demo-delivery.md), also `/power-platform-demo-delivery`.
+Existing and previously deployed demos keep approved planning and working
+components. Complete the critical journey with explicit fidelity and native
+evidence, rehearsal and scoped reset; pilot/production workflows are unchanged.
+
 Reuse existing confirmation for original accepted outcomes; link exact
 excerpts/hash, implementation tasks and proportional functional criteria in
 `requirements-coverage.json`. Mapping/read-only completion cannot replace

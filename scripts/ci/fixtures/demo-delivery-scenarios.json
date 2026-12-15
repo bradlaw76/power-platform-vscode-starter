@@ -1,0 +1,17 @@
+{
+  "kind": "synthetic-instruction-contract-fixtures",
+  "heroKey": "DEMO-CEDAR-001",
+  "scenarios": [
+    {"name": "new-presentation", "goal": "presentation-demo", "existing": false, "deadline": "next week", "personas": 1, "optionalAutomation": false, "route": true, "reference": "delivery-method.md", "required": ["complete business journey", "minimum implementation", "per-capability classification"]},
+    {"name": "new-connected", "goal": "connected-demo", "existing": false, "deadline": "next week", "personas": 2, "optionalAutomation": false, "route": true, "reference": "validation-readiness.md", "required": ["persisted", "reopen", "connected boundary"]},
+    {"name": "existing-enhancement", "goal": "connected-demo", "existing": true, "deadline": "next week", "personas": 1, "optionalAutomation": false, "route": true, "reference": "delivery-method.md", "required": ["previously deployed", "not an entire planning package", "Do not rebuild accepted components"]},
+    {"name": "existing-deadline", "goal": "presentation-demo", "existing": true, "deadline": "today", "personas": 1, "optionalAutomation": false, "route": true, "reference": "delivery-method.md", "required": ["deadline-only change does not reopen architecture", "last verified working baseline", "feature-freeze"]},
+    {"name": "multi-persona", "goal": "connected-demo", "existing": true, "deadline": "next week", "personas": 3, "optionalAutomation": false, "route": true, "reference": "delivery-method.md", "required": ["actual intended-role sessions", "explicit handoff timing", "access/ownership"]},
+    {"name": "single-operator", "goal": "presentation-demo", "existing": true, "deadline": "today", "personas": 1, "optionalAutomation": false, "route": true, "reference": "delivery-method.md", "required": ["role switching is not proof", "prepared scenes"]},
+    {"name": "production-exclusion", "goal": "production", "existing": true, "deadline": "today", "personas": 3, "optionalAutomation": false, "route": false, "reference": "SKILL.md", "required": ["retain the project's existing delivery and acceptance workflow", "even after explicit invocation"]},
+    {"name": "pilot-exclusion", "goal": "pilot", "existing": true, "deadline": "today", "personas": 2, "optionalAutomation": false, "route": false, "reference": "SKILL.md", "required": ["do not select demo routing or reduce its checks"]},
+    {"name": "missing-optional-automation", "goal": "connected-demo", "existing": true, "deadline": "today", "personas": 1, "optionalAutomation": false, "route": true, "reference": "rehearsal-reset.md", "required": ["rehearse manually", "Do not reinitialize", "does not operate the app or certify native acceptance"]},
+    {"name": "prototype-exclusion", "goal": "prototype", "existing": false, "deadline": "no fixed deadline", "personas": 1, "optionalAutomation": false, "route": false, "reference": "SKILL.md", "required": ["confirmed delivery goal"]},
+    {"name": "unconfirmed-exclusion", "goal": "unconfirmed", "existing": true, "deadline": "today", "personas": 1, "optionalAutomation": false, "route": false, "reference": "SKILL.md", "required": ["resolve it before selecting this methodology"]}
+  ]
+}

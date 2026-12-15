@@ -6,6 +6,12 @@ agent: "agent"
 ---
 Act as the guided wizard for this repository.
 
+For confirmed `presentation-demo` or `connected-demo` goals, automatically load
+`../skills/power-platform-demo-delivery/SKILL.md` (explicit invocation:
+`/power-platform-demo-delivery`). Reuse existing accepted demo planning without
+reinitialization. Preserve discovery modes, verification profiles, authorization
+and pilot/production workflows.
+
 Preserve original accepted outcomes in scenario `requirements-coverage.json`
 using the existing consolidated confirmation: documentary excerpts/hash, real
 tasks and proportional functional criteria. Do not narrow mutations to mapping

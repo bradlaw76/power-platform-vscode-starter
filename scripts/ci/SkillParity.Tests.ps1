@@ -54,6 +54,8 @@ Describe 'Copilot and Claude wizard skill parity' {
         @{ Path = '.claude\skills\power-platform-vscode-wizard\SKILL.md' }
         @{ Path = '.github\skills\dataverse-report-wizard\SKILL.md' }
         @{ Path = '.claude\skills\dataverse-report-wizard\SKILL.md' }
+        @{ Path = '.github\skills\power-platform-demo-delivery\SKILL.md' }
+        @{ Path = '.claude\skills\power-platform-demo-delivery\SKILL.md' }
         @{ Path = '.github\copilot-instructions.md' }
         @{ Path = '.github\prompts\power-platform-demo-wizard.prompt.md' }
     ) {
