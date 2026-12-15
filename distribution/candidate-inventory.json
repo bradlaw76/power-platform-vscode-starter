@@ -4,12 +4,12 @@
   "inventoryVersion": "1.0.0",
   "repository": "bradlaw76/power-platform-vscode-starter",
   "repositoryUrl": "https://github.com/bradlaw76/power-platform-vscode-starter",
-  "sourceCommit": "ff342dc12af68d4d1b4e17c37748dc213220a457",
-  "policySha256": "9e223311121e074ace316b3355a4345fc3960a0c428152884215900fe4637852",
+  "sourceCommit": "dc71bb0fbe359f1248aaf482e479104c013f6ebe",
+  "policySha256": "67fb65d71660c524ee0b0528e0492f5c9e76f62357c7119831c022a23fda6726",
   "publisherVerified": false,
   "automaticApply": false,
-  "fileCount": 154,
-  "totalBytes": 2374495,
+  "fileCount": 169,
+  "totalBytes": 2459027,
   "files": [
     {
       "path": ".claude/skills/dataverse-report-wizard/SKILL.md",
@@ -20,28 +20,76 @@
       "sha256": "c01c3fc4cb8117ac4892ac145cbc7015a2f5acda01e69408f62e420688ef32d9"
     },
     {
+      "path": ".claude/skills/power-platform-demo-delivery/SKILL.md",
+      "category": "claude-asset",
+      "consumerAction": "explicit-review",
+      "gitMode": "100644",
+      "size": 4988,
+      "sha256": "abe4d61816534a59228dd02f309c1f76c146f5bd693f160a83e8f7460fcdfe54"
+    },
+    {
+      "path": ".claude/skills/power-platform-demo-delivery/references/delivery-method.md",
+      "category": "claude-asset",
+      "consumerAction": "explicit-review",
+      "gitMode": "100644",
+      "size": 4608,
+      "sha256": "05eec542c60838fb614d0c94098e6813cb29084013e932c95776c3e77ae9b00e"
+    },
+    {
+      "path": ".claude/skills/power-platform-demo-delivery/references/hero-data.md",
+      "category": "claude-asset",
+      "consumerAction": "explicit-review",
+      "gitMode": "100644",
+      "size": 2476,
+      "sha256": "2c76e233ff4928dfbdb2d08430a2b8f4399210831734f88682067222d906fb31"
+    },
+    {
+      "path": ".claude/skills/power-platform-demo-delivery/references/presenter-integration.md",
+      "category": "claude-asset",
+      "consumerAction": "explicit-review",
+      "gitMode": "100644",
+      "size": 2832,
+      "sha256": "1b98d4671ba1f031200fc3a4ee016154a3f06c28f2ee2f8d6ba8e6e5c0d4ba96"
+    },
+    {
+      "path": ".claude/skills/power-platform-demo-delivery/references/rehearsal-reset.md",
+      "category": "claude-asset",
+      "consumerAction": "explicit-review",
+      "gitMode": "100644",
+      "size": 3344,
+      "sha256": "e7e3e0af066e9c080a8ee9394937bf7d63311107e2df6961d3b1854774459957"
+    },
+    {
+      "path": ".claude/skills/power-platform-demo-delivery/references/validation-readiness.md",
+      "category": "claude-asset",
+      "consumerAction": "explicit-review",
+      "gitMode": "100644",
+      "size": 3457,
+      "sha256": "0bdb4b3107f5adb8a7421d5458c482ec775bb15826d74576a8db8933e9d30b78"
+    },
+    {
       "path": ".claude/skills/power-platform-vscode-wizard/SKILL.md",
       "category": "claude-asset",
       "consumerAction": "explicit-review",
       "gitMode": "100644",
-      "size": 30090,
-      "sha256": "d886593e078458d80f05127e0e2fe2fddc085598ba9149f3d67d2df5b6da0c19"
+      "size": 30960,
+      "sha256": "b3ac65bb10c27d2ceadaaf219b96d0696d3e8652484f8453b3e342c264ad8d09"
     },
     {
       "path": ".github/copilot-instructions.md",
       "category": "copilot-asset",
       "consumerAction": "explicit-review",
       "gitMode": "100644",
-      "size": 5855,
-      "sha256": "6104a96ead66a5191e1360f82483588ab7a95cf1b40024186a2af6d16dc5d28b"
+      "size": 6244,
+      "sha256": "b601777e4710ed9471bf96cf3688ecea4e65f9cac249ac4c329aecf4a4c9c907"
     },
     {
       "path": ".github/prompts/power-platform-demo-wizard.prompt.md",
       "category": "copilot-asset",
       "consumerAction": "explicit-review",
       "gitMode": "100644",
-      "size": 20672,
-      "sha256": "9d6f8367719fcf2e1ac76f89602a2bb3d2b3d6cdb0c02175a908513de5cf2b1d"
+      "size": 21580,
+      "sha256": "abbaa3f6368de65dfac711487cc1a8b371a854dc62758ca5153cfb9d6c3380d6"
     },
     {
       "path": ".github/skills/dataverse-report-wizard/SKILL.md",
@@ -52,12 +100,60 @@
       "sha256": "60998172e61c12f7119c64f7f648cfb7b3937394d634c68e03f8eade48acd208"
     },
     {
+      "path": ".github/skills/power-platform-demo-delivery/SKILL.md",
+      "category": "copilot-asset",
+      "consumerAction": "explicit-review",
+      "gitMode": "100644",
+      "size": 4988,
+      "sha256": "abe4d61816534a59228dd02f309c1f76c146f5bd693f160a83e8f7460fcdfe54"
+    },
+    {
+      "path": ".github/skills/power-platform-demo-delivery/references/delivery-method.md",
+      "category": "copilot-asset",
+      "consumerAction": "explicit-review",
+      "gitMode": "100644",
+      "size": 4608,
+      "sha256": "05eec542c60838fb614d0c94098e6813cb29084013e932c95776c3e77ae9b00e"
+    },
+    {
+      "path": ".github/skills/power-platform-demo-delivery/references/hero-data.md",
+      "category": "copilot-asset",
+      "consumerAction": "explicit-review",
+      "gitMode": "100644",
+      "size": 2476,
+      "sha256": "2c76e233ff4928dfbdb2d08430a2b8f4399210831734f88682067222d906fb31"
+    },
+    {
+      "path": ".github/skills/power-platform-demo-delivery/references/presenter-integration.md",
+      "category": "copilot-asset",
+      "consumerAction": "explicit-review",
+      "gitMode": "100644",
+      "size": 2832,
+      "sha256": "1b98d4671ba1f031200fc3a4ee016154a3f06c28f2ee2f8d6ba8e6e5c0d4ba96"
+    },
+    {
+      "path": ".github/skills/power-platform-demo-delivery/references/rehearsal-reset.md",
+      "category": "copilot-asset",
+      "consumerAction": "explicit-review",
+      "gitMode": "100644",
+      "size": 3344,
+      "sha256": "e7e3e0af066e9c080a8ee9394937bf7d63311107e2df6961d3b1854774459957"
+    },
+    {
+      "path": ".github/skills/power-platform-demo-delivery/references/validation-readiness.md",
+      "category": "copilot-asset",
+      "consumerAction": "explicit-review",
+      "gitMode": "100644",
+      "size": 3457,
+      "sha256": "0bdb4b3107f5adb8a7421d5458c482ec775bb15826d74576a8db8933e9d30b78"
+    },
+    {
       "path": ".github/skills/power-platform-wizard-init/SKILL.md",
       "category": "copilot-asset",
       "consumerAction": "explicit-review",
       "gitMode": "100644",
-      "size": 24893,
-      "sha256": "8997b44d6f65f7d816d0406789ee52e9475a8c9bfe3735307f3b5f29b50e0128"
+      "size": 25763,
+      "sha256": "36ab0f419d39863d330ab6d5fc486a33a8dd8f36fbac9ec47f354fd485d7df9f"
     },
     {
       "path": ".github/skills/power-platform-wizard-init/references/progress-monitoring.md",
@@ -112,8 +208,8 @@
       "category": "shared-doc",
       "consumerAction": "explicit-review",
       "gitMode": "100644",
-      "size": 72344,
-      "sha256": "3a1d869c7c411ff45f87e64b0f693963e1629841ce58727013cff3557bf01c7f"
+      "size": 73199,
+      "sha256": "3d0bdaf6ae169c3a75c161a4416b5ea5b4ea8c2718629ee40eb814325678c8c8"
     },
     {
       "path": "SECURITY.md",
@@ -136,8 +232,8 @@
       "category": "schema-profile",
       "consumerAction": "explicit-review",
       "gitMode": "100644",
-      "size": 8890,
-      "sha256": "557077e4c14a0756b1fe38ab602d1f9c3595e3988e0d45adfa016d1c74efbc59"
+      "size": 10016,
+      "sha256": "d26712e2f40e05a67cf6f496ba67d36b9c9fd48878d3435529785ab39d977003"
     },
     {
       "path": "docs/QUEUED_AUTONOMOUS_DELIVERY.md",
@@ -176,16 +272,24 @@
       "category": "shared-doc",
       "consumerAction": "explicit-review",
       "gitMode": "100644",
-      "size": 7691,
-      "sha256": "dacca3d51e8d28e964ee2cd5894f7cdf8e4121d00102b1198d6e2f9e66864e2a"
+      "size": 8098,
+      "sha256": "81fef1102190c87f53bdc25a5ac2cca653862c4ad0b33b0281f2898a5e67b9a9"
+    },
+    {
+      "path": "docs/demo-delivery.md",
+      "category": "shared-doc",
+      "consumerAction": "explicit-review",
+      "gitMode": "100644",
+      "size": 5612,
+      "sha256": "6bc0879be114cb47b739c2c8dc108d8b6220ad997f160377eb951e03c218c5e3"
     },
     {
       "path": "docs/framework-handoff.md",
       "category": "shared-doc",
       "consumerAction": "explicit-review",
       "gitMode": "100644",
-      "size": 30802,
-      "sha256": "92fdb61c0d52fe66443de3857c3e46e055fc3bbd3dc67f94a745277b7b755c7e"
+      "size": 32392,
+      "sha256": "6f029e5d3ee1e044732d4e6db8cdcf6e52074ffab249c5251e12d6daa191c407"
     },
     {
       "path": "docs/live-report-web-resources-runbook.md",
@@ -200,16 +304,16 @@
       "category": "shared-doc",
       "consumerAction": "explicit-review",
       "gitMode": "100644",
-      "size": 43646,
-      "sha256": "cbf254027de094198552f211fab222b6ed204757eb0519417b2349214f6ef89e"
+      "size": 43995,
+      "sha256": "585436522e420d29f732918245749c5e70b893a0971d0b66e5051be2da04226a"
     },
     {
       "path": "docs/policies/authorization-and-execution.md",
       "category": "shared-doc",
       "consumerAction": "explicit-review",
       "gitMode": "100644",
-      "size": 10587,
-      "sha256": "4b365082a5ed3b93fcd6d660076ff21905c6c456a700da121fa2cdea5ade9dd5"
+      "size": 17791,
+      "sha256": "53ff7aa2a72e1d17921fa4a3d6659b1977403a3232ccaeef56cf8f75eac0b99a"
     },
     {
       "path": "docs/powershell-component-header-standard.md",
@@ -240,8 +344,8 @@
       "category": "shared-doc",
       "consumerAction": "explicit-review",
       "gitMode": "100644",
-      "size": 12197,
-      "sha256": "732f814b362d1b3f91088013a5f923b96bfa426066bfc0121ec96ac04c57bd7c"
+      "size": 13805,
+      "sha256": "cffc0886dd147ae4940af1f325e376e3c8186cac49edbbcb0356ee5f075f89b5"
     },
     {
       "path": "docs/solution-isolation-runbook.md",
@@ -272,8 +376,8 @@
       "category": "shared-doc",
       "consumerAction": "explicit-review",
       "gitMode": "100644",
-      "size": 30778,
-      "sha256": "25dc4a9e5e5cc32c81745751d7afa05034bc2dabc861f6990aa3cc4663d0d43f"
+      "size": 32403,
+      "sha256": "8aea687b0dafdcc3d83826a2647711c59958411f5e4874f83dce39f52447f7d1"
     },
     {
       "path": "docs/wizard-hardening-runbook.md",
@@ -288,8 +392,8 @@
       "category": "shared-doc",
       "consumerAction": "explicit-review",
       "gitMode": "100644",
-      "size": 37311,
-      "sha256": "a29dccf23613d7b48001f30396f02a3e2fdce48da3ebca3eb088396d4a2aa6ca"
+      "size": 37339,
+      "sha256": "69721297fd54505139f04fdb43c85d6c2e7b22d228caed88fa553eb56f4c455e"
     },
     {
       "path": "docs/wizard-updates.md",
@@ -312,16 +416,16 @@
       "category": "shared-doc",
       "consumerAction": "explicit-review",
       "gitMode": "100644",
-      "size": 35172,
-      "sha256": "90cd24fbd1b8a4bd4e99bc49e7f2f223a4365af8f2db1a8d22f5152c4785f08a"
+      "size": 35558,
+      "sha256": "88aafa0202dc252f0df9644678807033c5624c58e714c4e8cdb6863a291626ea"
     },
     {
       "path": "requirements/how-to-build-dynamics-model-driven-apps-wizard.md",
       "category": "shared-doc",
       "consumerAction": "explicit-review",
       "gitMode": "100644",
-      "size": 33488,
-      "sha256": "365f02802005de39d7f66edfa6cbc35b91dd4fd8616451424a01c24b01db48d3"
+      "size": 33853,
+      "sha256": "4a46db2941605d454799cbd4a15a45ce8b830710fd7f2faf9a084938ebaa893f"
     },
     {
       "path": "schemas/examples/field-type-decisions.example.json",
@@ -472,8 +576,8 @@
       "category": "core-runtime",
       "consumerAction": "explicit-review",
       "gitMode": "100644",
-      "size": 6472,
-      "sha256": "d2871c7fcec2823311546dea1a64525e94aadf1a4bd323942c06c6faea2d62e0"
+      "size": 6791,
+      "sha256": "45feb5ffd642adea9daea58bdb60b307b836778711efcde43465ced1e2def3f1"
     },
     {
       "path": "scripts/bootstrap/04-check-wizard-update.ps1",
@@ -488,8 +592,8 @@
       "category": "core-runtime",
       "consumerAction": "explicit-review",
       "gitMode": "100644",
-      "size": 126217,
-      "sha256": "0fff79db4ebf723c6561b0ac44058e5bc4c0be83e01da03cd4da171812033175"
+      "size": 126817,
+      "sha256": "18f495cf5c469a6ed2db080fc7c3dc6e42b3cf6f6ba1df94f48e7c608ea19333"
     },
     {
       "path": "scripts/bootstrap/06-demo-script-wizard.ps1",
@@ -864,8 +968,8 @@
       "category": "helper",
       "consumerAction": "explicit-review",
       "gitMode": "100644",
-      "size": 64584,
-      "sha256": "5490722368d7ed5c357682ac602c556e8a2d33dcee5c975d619239a01a565549"
+      "size": 65524,
+      "sha256": "c66dba35d928e76084da9ffdff153d96710e8b8433ebf2dd107a10bec5fd7747"
     },
     {
       "path": "scripts/ci/AlternateKeys.Tests.ps1",
@@ -880,8 +984,8 @@
       "category": "validation",
       "consumerAction": "explicit-review",
       "gitMode": "100644",
-      "size": 21306,
-      "sha256": "beca23634c62050ac161de6b4d71c8173d95be1bab2d143b8bc0b2de9a37be7a"
+      "size": 22314,
+      "sha256": "23e35b925166d8561d527d027f32ad63a04175b0cf5d90bab1a4da439467f7f4"
     },
     {
       "path": "scripts/ci/DataverseRuntime.Tests.ps1",
@@ -890,6 +994,14 @@
       "gitMode": "100644",
       "size": 9918,
       "sha256": "1f8a836a0e4c9de045b5ad48372f01ba730557a67380d38e82751f72af4dd738"
+    },
+    {
+      "path": "scripts/ci/DemoDelivery.Tests.ps1",
+      "category": "validation",
+      "consumerAction": "explicit-review",
+      "gitMode": "100644",
+      "size": 7596,
+      "sha256": "fc5537ca663619a1e65c24a47e41c0377e74724680ea056cd2c97c11e16236a8"
     },
     {
       "path": "scripts/ci/RelationshipPayload.Tests.ps1",
@@ -904,8 +1016,8 @@
       "category": "validation",
       "consumerAction": "explicit-review",
       "gitMode": "100644",
-      "size": 10941,
-      "sha256": "fd3de729f858ce52ff24586a15fb2a6a195fdbbb3f3e44b7005caba2214dbd1e"
+      "size": 11091,
+      "sha256": "c1fdb18880c1478a59b4beaf87b0bb1335bb7ea69c7c0249f361976ff02fc7f3"
     },
     {
       "path": "scripts/ci/WizardUpdateEntryPoints.Tests.ps1",
@@ -914,6 +1026,14 @@
       "gitMode": "100644",
       "size": 6474,
       "sha256": "8050134e7bb1f6a0ba4c128c6c18a919187d34483033c5b7ba8b25836a2f2e6c"
+    },
+    {
+      "path": "scripts/ci/fixtures/demo-delivery-scenarios.json",
+      "category": "validation",
+      "consumerAction": "explicit-review",
+      "gitMode": "100644",
+      "size": 3183,
+      "sha256": "bb5a0cbf2c620fe731578584ca173e986198330eae3db343baf46cedaa878e43"
     },
     {
       "path": "scripts/ci/fixtures/report-metadata-missing-field.json",
@@ -1000,8 +1120,8 @@
       "category": "validation",
       "consumerAction": "explicit-review",
       "gitMode": "100644",
-      "size": 8428,
-      "sha256": "b51d2ce8d49210db2c5a2af415292367b4a65407cc393385cb5e9ba88b436c3a"
+      "size": 9928,
+      "sha256": "da3a6a3d73c1a2f0b8394cc5d89fafa41dbd4dda327566e86c3277e4c0279545"
     },
     {
       "path": "scripts/ci/test-form-population.ps1",
@@ -1176,8 +1296,8 @@
       "category": "validation",
       "consumerAction": "explicit-review",
       "gitMode": "100644",
-      "size": 47976,
-      "sha256": "cb930a7af3d1de13de78d5aa9440ca08ae3b22d13d9b145cd84757f636be936a"
+      "size": 49399,
+      "sha256": "9d9a4467b1c51a05e88b326dd80e2292aa609d45e4cb84a84d130b1c58a1332c"
     },
     {
       "path": "scripts/ci/test-wizard-source-control-acceptance.ps1",
@@ -1232,8 +1352,8 @@
       "category": "schema-profile",
       "consumerAction": "explicit-review",
       "gitMode": "100644",
-      "size": 15799,
-      "sha256": "e519d846e013027467b30b89ff19d49a06bf1e7362701e68a3a8c06814735335"
+      "size": 16010,
+      "sha256": "ea081b406953f47997aff65a8db3912f7c5b80de59a4b38d8c1b796208f7585d"
     },
     {
       "path": "wizard.release.json",

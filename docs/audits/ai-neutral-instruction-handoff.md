@@ -25,7 +25,39 @@
   corrected; three initializer tests and real intake hit the existing reparse-point
   guard on this OneDrive source path. Do not weaken that guard. Validate the exact
   committed candidate from a separate supported non-reparse source checkout.
-- Validation and exact-source inventory receipts: pending completion below.
+- Validated implementation commit:
+  `dc71bb0fbe359f1248aaf482e479104c013f6ebe`. The full local validation clone
+  uses a normal non-reparse Windows temporary path; guards were not altered.
+  Final status of that tested checkout was clean.
+
+| Executed credential-free check | Actual result |
+| --- | --- |
+| Full Pester discovery under `scripts/ci` | 156 passed, zero failed/skipped; includes 15 new demo cases, actual temporary-home install/rerun, full-reference initialization, policy and parity |
+| `test-wizard-modes.ps1` | Passed; real presentation/connected-demo intake, pilot/production exclusion, retained three discovery modes and existing H010 consent cases |
+| Python `test_wizard_update.py` | 33 run: 32 passed, one explicit POSIX-permission skip on Windows; actual migration, rollback, customizations, writer/ownership and fail-closed release tests |
+| Python `test_wizard_distribution.py` | Eight passed; canonical archive, ownership, tamper and no-overwrite checks |
+| `test-verification-profiles.ps1` | 176 assertions passed; stage bodies stubbed, no live validation |
+| `test-wizard-source-control-acceptance.ps1` / `test-preview-nonmutation.ps1` | Both passed |
+| `test-docs-consistency.ps1` / `test-contract-integrity.ps1` | Both passed |
+| `test-json-schema.ps1` | 99 documents parsed, 60 payloads schema-matched |
+| All PowerShell parse / configured repository PSScriptAnalyzer | Passed, zero findings |
+| Pinned Markdown lint at repository root | 125 files passed; explicit hidden Copilot/Claude patterns: 21 files passed |
+| Python syntax | Standard-library AST parse passed; Pylance MCP unavailable (transport initialization failure), no editor-diagnostics claim |
+| Canonical policy, stages 14/90 versus PR27 | Byte-identical in Git; no authorization/build-verification changes |
+
+Inventory generated externally with the existing no-overwrite generator from
+the exact committed implementation above, then deliberately refreshed in the
+tracked historical inventory: **169 files, 2,459,027 bytes**. Exact-source
+verification passed; `publisherVerified` and `automaticApply` remain false.
+The first direct generation correctly refused to overwrite an existing output.
+A concurrent wrapper initially saw the old inventory and rejected policy drift;
+the completed refreshed inventory was then verified sequentially. Neither
+failure changed a guard. Full wrapper/final-head receipts follow at submission.
+
+The initial missing local Markdown package was resolved using the repository's
+pinned `markdownlint-cli2@0.18.1`; an exploratory subdirectory invocation lacked
+the root lint configuration and is not the applicable result. Root-configured
+ordinary and hidden-source lint passed as recorded above.
 - Native demo, consumer adoption, Presenter publication, deployment, merge and
   release remain unperformed and unauthorized. See
   [implementation gaps](../demo-delivery.md#implementation-gap-assessment).
