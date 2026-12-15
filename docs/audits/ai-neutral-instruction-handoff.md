@@ -52,7 +52,14 @@ verification passed; `publisherVerified` and `automaticApply` remain false.
 The first direct generation correctly refused to overwrite an existing output.
 A concurrent wrapper initially saw the old inventory and rejected policy drift;
 the completed refreshed inventory was then verified sequentially. Neither
-failure changed a guard. Full wrapper/final-head receipts follow at submission.
+failure changed a guard. The complete distribution wrapper then passed: all eight
+tests plus verification of the refreshed committed-source inventory.
+
+Submission: [PR #28](https://github.com/bradlaw76/power-platform-vscode-starter/pull/28),
+stacked on PR27's integration branch rather than duplicating its changes against
+main. Source checkpoint `dc71bb0` and inventory/evidence checkpoint `6f4d672` are
+pushed. Exact final-head verification and hosted-check receipts belong on the PR;
+no merge, release or existing consumer pin was changed.
 
 The initial missing local Markdown package was resolved using the repository's
 pinned `markdownlint-cli2@0.18.1`; an exploratory subdirectory invocation lacked

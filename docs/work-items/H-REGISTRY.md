@@ -15,7 +15,7 @@ was found. SSA H099+ items belong to a different project and are not this sequen
 
 | ID | Outcome | Status | Scope and evidence |
 | --- | --- | --- | --- |
-| H011 | Dedicated Power Platform demonstration delivery skill | Active | Owner-authorized 2026-12-15; branch `feature/power-platform-demo-delivery`; [accepted scope, exclusions and acceptance](../../specs/power-platform-demo-delivery/spec.md); [plan](../../specs/power-platform-demo-delivery/plan.md); [tasks](../../specs/power-platform-demo-delivery/tasks.md) |
+| H011 | Dedicated Power Platform demonstration delivery skill | In Review | Owner-authorized 2026-12-15; branch `feature/power-platform-demo-delivery`; [PR #28](https://github.com/bradlaw76/power-platform-vscode-starter/pull/28), stacked on #27; [accepted scope, exclusions and acceptance](../../specs/power-platform-demo-delivery/spec.md); [plan](../../specs/power-platform-demo-delivery/plan.md); [tasks](../../specs/power-platform-demo-delivery/tasks.md) |
 
 Highest allocated: H011. Next candidate: H012, not allocated.
 Normal review/history preserves this allocation; do not reuse it on retry.

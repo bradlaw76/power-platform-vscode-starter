@@ -8,4 +8,4 @@
 - [x] Update navigation and record future automation gaps.
 - [x] Execute focused regression and applicable existing credential-free checks.
 - [x] Reconcile handoff with actual evidence; commit source and exact inventory.
-- [ ] Verify push SHA and create PR; leave merge and release for separate review.
+- [x] Push the dedicated branch and create [PR #28](https://github.com/bradlaw76/power-platform-vscode-starter/pull/28); verify final remote SHA separately and leave merge/release for review.
