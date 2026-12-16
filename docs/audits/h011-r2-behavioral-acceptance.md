@@ -211,6 +211,9 @@ establish general causality, improvement rates or cross-model reliability.
 | Affected Pester installation, policy, routing and parity suites | 49 passed, zero failed/skipped; actual temporary-home install and project initialization |
 | Guarded `InstructionMigrationTests` | Eight passed; actual preview/hash-approved fixture apply, preservation and recovery; no consumer upgrade |
 | Python syntax | Standard-library AST parse passed; Pylance unavailable because its MCP transport failed to initialize |
+| Real Wizard intake | Both demo goals route; pilot/production remain excluded; existing mode/reporting consent checks passed |
+| Documentation and source checks | Docs consistency/contract integrity passed; nine affected Markdown files lint clean; changed PowerShell passed configured analysis; 101 JSON documents parsed, 60 payloads schema-matched |
+| Distribution | Eight tests passed; exact-source inventory verified against `54d133294bfb990421b5d46d3fe0a0bbfb4e697e`: 169 files, 2,461,399 bytes; publisher verification and automatic apply remain false |
 | PR #27 compatibility | Exact `7494925ebbe328b139c5924c06eaba240478b41f` remains an ancestor; canonical policy and stages 14/90 unchanged |
 | Paired generic boundary | Complete tracked-tree scanner passed; 18 local tests, 17 passed and one explicit Windows native-symlink privilege skip |
 | Paired hosted CI | `generic-content` passed at `b19b53142a5bee5cc88a3b8f3aae83bffd62f01c`, [run 49821959126](https://github.com/bradlaw76/Power-Platform-vs-code-starter-automation-pipeline/actions/runs/49821959126) |
@@ -219,8 +222,11 @@ The old retained validation clone had an unavailable Git pack index and was not
 used to claim test success. A fresh independent HTTPS clone in a normal
 non-reparse temporary path ran the successful tests; no shared source object
 store, OneDrive guard or repository protection was repaired or weakened.
-Final distribution refresh, applicable documentation checks and exact-head
-Starter CI receipts are recorded in the existing
+The portable audit driver also completed an additional actual broken-handoff
+smoke run successfully and again refused source/deployment-only readiness.
+Scoped Git attributes preserve exact raw-response bytes across checkouts.
+Final-head distribution comparison and exact-head Starter CI receipts are
+recorded in the existing
 [handoff](ai-neutral-instruction-handoff.md) and PR #28 closeout comment.
 
 ## Remaining automation and recommendation boundary

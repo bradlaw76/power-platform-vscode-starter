@@ -4,12 +4,12 @@
   "inventoryVersion": "1.0.0",
   "repository": "bradlaw76/power-platform-vscode-starter",
   "repositoryUrl": "https://github.com/bradlaw76/power-platform-vscode-starter",
-  "sourceCommit": "dc71bb0fbe359f1248aaf482e479104c013f6ebe",
+  "sourceCommit": "54d133294bfb990421b5d46d3fe0a0bbfb4e697e",
   "policySha256": "67fb65d71660c524ee0b0528e0492f5c9e76f62357c7119831c022a23fda6726",
   "publisherVerified": false,
   "automaticApply": false,
   "fileCount": 169,
-  "totalBytes": 2459027,
+  "totalBytes": 2461399,
   "files": [
     {
       "path": ".claude/skills/dataverse-report-wizard/SKILL.md",
@@ -208,8 +208,8 @@
       "category": "shared-doc",
       "consumerAction": "explicit-review",
       "gitMode": "100644",
-      "size": 73199,
-      "sha256": "3d0bdaf6ae169c3a75c161a4416b5ea5b4ea8c2718629ee40eb814325678c8c8"
+      "size": 73355,
+      "sha256": "e4a9b1175f6942d844e97100c056e27f3640b5502a16597eee31786cb69984c4"
     },
     {
       "path": "SECURITY.md",
@@ -280,8 +280,8 @@
       "category": "shared-doc",
       "consumerAction": "explicit-review",
       "gitMode": "100644",
-      "size": 5612,
-      "sha256": "6bc0879be114cb47b739c2c8dc108d8b6220ad997f160377eb951e03c218c5e3"
+      "size": 6034,
+      "sha256": "cb51f21d33772549148f43d8163d10e460c5a8845071d6f5bbcdbeb1f5634190"
     },
     {
       "path": "docs/framework-handoff.md",
@@ -984,8 +984,8 @@
       "category": "validation",
       "consumerAction": "explicit-review",
       "gitMode": "100644",
-      "size": 22314,
-      "sha256": "23e35b925166d8561d527d027f32ad63a04175b0cf5d90bab1a4da439467f7f4"
+      "size": 23222,
+      "sha256": "232b5b8f7695d91efd2f21cc4a9a2a54415fa7a1e2416232d49595f0bb3d25a6"
     },
     {
       "path": "scripts/ci/DataverseRuntime.Tests.ps1",
@@ -1344,8 +1344,8 @@
       "category": "validation",
       "consumerAction": "explicit-review",
       "gitMode": "100644",
-      "size": 56824,
-      "sha256": "ec44789eb57afa1e485f4afe701b446861fb6090bc8b510b4de3341df1bf3ab9"
+      "size": 57710,
+      "sha256": "451a742e450495f9b17b31583207fa1f1921255a1640bd4e3849a28fa8f91f85"
     },
     {
       "path": "wizard.profile.json",

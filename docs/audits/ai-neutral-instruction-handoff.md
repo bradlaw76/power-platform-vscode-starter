@@ -30,7 +30,15 @@
   [run 49821959126](https://github.com/bradlaw76/Power-Platform-vs-code-starter-automation-pipeline/actions/runs/49821959126).
 - Starter PR27 remains ancestor `7494925ebbe328b139c5924c06eaba240478b41f`;
   canonical authorization policy and stages 14/90 are byte-unchanged.
-  Final inventory and Starter exact-head CI receipts follow in PR28 closeout.
+  Real Wizard intake/mode exclusions, docs consistency and contract integrity
+  passed. Affected Markdown lint: nine files, zero errors; changed PowerShell
+  passed configured analysis. JSON: 101 parsed, 60 payloads schema-matched.
+- Exact source checkpoint `54d133294bfb990421b5d46d3fe0a0bbfb4e697e` generated
+  the refreshed inventory externally: **169 files, 2,461,399 bytes**.
+  Distribution suite **eight passed** and exact-source verification passed;
+  `publisherVerified` and `automaticApply` remain false. Raw response artifacts
+  disable text conversion locally so their recorded byte hashes survive checkout.
+  Final-head comparison and Starter exact-head CI receipts follow in PR28 closeout.
   No merges, release/publication, live modifications or consumer upgrades.
 
 ## H011 - dedicated demonstration delivery (2026-12-15)
