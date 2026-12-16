@@ -38,7 +38,13 @@
   Distribution suite **eight passed** and exact-source verification passed;
   `publisherVerified` and `automaticApply` remain false. Raw response artifacts
   disable text conversion locally so their recorded byte hashes survive checkout.
-  Final-head comparison and Starter exact-head CI receipts follow in PR28 closeout.
+  Candidate head `48e826960c20c129181edb9b87100e6ccf5bfa3d` independently
+  reproduced every owned hash/path/mode/category/action and policy digest.
+  All nine committed raw-response hashes and six paired skill/reference Git
+  blobs verified. Both exact-head Starter jobs passed in
+  [run 49825324064](https://github.com/bradlaw76/power-platform-vscode-starter/actions/runs/49825324064).
+  Final documentation-only head SHA, repeated external owned-byte comparison
+  and exact-head hosted receipts are recorded on PR28.
   No merges, release/publication, live modifications or consumer upgrades.
 
 ## H011 - dedicated demonstration delivery (2026-12-15)

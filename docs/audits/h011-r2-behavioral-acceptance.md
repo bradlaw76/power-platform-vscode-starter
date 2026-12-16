@@ -217,6 +217,7 @@ establish general causality, improvement rates or cross-model reliability.
 | PR #27 compatibility | Exact `7494925ebbe328b139c5924c06eaba240478b41f` remains an ancestor; canonical policy and stages 14/90 unchanged |
 | Paired generic boundary | Complete tracked-tree scanner passed; 18 local tests, 17 passed and one explicit Windows native-symlink privilege skip |
 | Paired hosted CI | `generic-content` passed at `b19b53142a5bee5cc88a3b8f3aae83bffd62f01c`, [run 49821959126](https://github.com/bradlaw76/Power-Platform-vs-code-starter-automation-pipeline/actions/runs/49821959126) |
+| Starter candidate hosted CI | Both jobs passed at `48e826960c20c129181edb9b87100e6ccf5bfa3d`, [run 49825324064](https://github.com/bradlaw76/power-platform-vscode-starter/actions/runs/49825324064); independent inventory comparison proved all owned bytes/policy identical to the pin |
 
 The old retained validation clone had an unavailable Git pack index and was not
 used to claim test success. A fresh independent HTTPS clone in a normal

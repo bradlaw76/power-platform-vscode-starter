@@ -17,4 +17,4 @@
 - [x] Preserve raw fictional responses, a policy-only comparison, rubric and hashed provenance; state actual execution limits.
 - [x] Correct paired PR38 generic recovery guidance, retain boundary validation and verify its hosted exact-head check.
 - [x] Verify installed reference resolution and guarded existing-consumer adoption without changing approved planning or custom instructions.
-- [ ] Refresh final applicable distribution inventory, push R2 and verify exact-head hosted Starter CI.
+- [x] Refresh final applicable distribution inventory, push R2 and verify exact-head hosted Starter CI; candidate `48e8269` passed both jobs in [run 49825324064](https://github.com/bradlaw76/power-platform-vscode-starter/actions/runs/49825324064), with final documentation-only head receipts recorded on PR #28.
