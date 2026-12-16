@@ -1,0 +1,147 @@
+No—the dropdown changes presentation labels, not authenticated identity or permissions. Say: “I’m
+presenting three business perspectives from one authenticated demo session. The role labels guide
+the story; this demonstration does not validate role-based access or multi-user collaboration.”
+
+Discovery questions
+
+Reuse the approved architecture and scope. The next material question is: Which agent-review and
+supervisor-decision actions must actually save during the presentation?
+
+Also resolve only missing details: the presentation date/timezone, authorized nonproduction target
+and permitted record changes, and the business decision benefits managers should take away. Do not
+reopen accepted requirements or require three operators.
+
+Recommended implementation scope
+
+Keep the existing application and deliver one coherent fictional case from opening through decision:
+
+ - A prepared citizen request with clear provenance.
+ - Native agent review, including the agreed real save.
+ - Native supervisor decision and persisted outcome, where approved.
+ - A final view showing the case’s resulting status and relevant history.
+
+Use one fictional business key throughout, such as DEMO-CEDAR-001. Preserve existing controls,
+warnings and history. Do not imply actual identity verification, payment execution or downstream
+integration.
+
+The administrator session may demonstrate authorized application behavior, but cannot establish
+ordinary agent or supervisor access. Verify its actual principal, target and applicable write scope
+before any mutation; credentials alone are insufficient.
+
+Prefer spoken transitions or presenter notes over the cosmetic dropdown. If retained, label it
+clearly as a story perspective—not a security-role switch. Keep walkthrough instructions outside
+normal business UI.
+
+Fidelity classifications
+
+┌───────────────────┬──────────────────────────────────────────────────────────────────────────┐
+│ Capability        │ Classification and claim boundary                                        │
+├───────────────────┼──────────────────────────────────────────────────────────────────────────┤
+│ Citizen opening   │ Prepared: a previously created fictional request, not a fresh submission │
+├───────────────────┼──────────────────────────────────────────────────────────────────────────┤
+│ Persona dropdown  │ Simulated: narrative perspective only; no permission claim               │
+├───────────────────┼──────────────────────────────────────────────────────────────────────────┤
+│ Agent review/save │ Live, only after authorized native save, readback and reopen are         │
+│                   │ verified for the actual presenter identity                               │
+├───────────────────┼──────────────────────────────────────────────────────────────────────────┤
+│ Supervisor        │ Live, under the same evidence conditions; not proof of supervisor-role   │
+│ decision/save     │ enforcement                                                              │
+├───────────────────┼──────────────────────────────────────────────────────────────────────────┤
+│ Role-to-role      │ Narrated unless an actual routing/state transition is demonstrated and   │
+│ handoff           │ verified                                                                 │
+├───────────────────┼──────────────────────────────────────────────────────────────────────────┤
+│ Previously        │ Prepared, identified as an earlier result                                │
+│ captured fallback │                                                                          │
+├───────────────────┼──────────────────────────────────────────────────────────────────────────┤
+│ External          │ Connected only if each claimed boundary and resulting state is verified; │
+│ integration       │ otherwise do not claim it                                                │
+└───────────────────┴──────────────────────────────────────────────────────────────────────────┘
+
+One presenter can use sequential genuine role sessions if role-specific access later becomes
+required. That is not necessary for the currently accepted narrative demonstration.
+
+Critical journey
+
+Target 18 minutes of content plus two minutes of recovery reserve.
+
+┌───────┬───────────────────────────────────┬──────────────────────────────────────────────────┐
+│ Time  │ Beat                              │ Visible outcome                                  │
+├───────┼───────────────────────────────────┼──────────────────────────────────────────────────┤
+│ 0–2   │ Explain the fictional scenario    │ Audience understands the business problem and    │
+│ min   │ and session limitations           │ demonstration boundaries                         │
+├───────┼───────────────────────────────────┼──────────────────────────────────────────────────┤
+│ 2–5   │ Show the prepared citizen request │ Stable case identity, requested change and       │
+│ min   │                                   │ coherent chronology                              │
+├───────┼───────────────────────────────────┼──────────────────────────────────────────────────┤
+│ 5–10  │ Narrate the agent perspective;    │ Review persists when reopened                    │
+│ min   │ review and save agreed findings   │                                                  │
+├───────┼───────────────────────────────────┼──────────────────────────────────────────────────┤
+│ 10–14 │ Narrate the supervisor            │ Decision and expected status/history persist     │
+│ min   │ perspective; make the authorized  │                                                  │
+│       │ decision                          │                                                  │
+├───────┼───────────────────────────────────┼──────────────────────────────────────────────────┤
+│ 14–17 │ Reopen the resulting case         │ Request, review and decision form one traceable  │
+│ min   │                                   │ story                                            │
+├───────┼───────────────────────────────────┼──────────────────────────────────────────────────┤
+│ 17–18 │ Recap business value              │ Managers see decision visibility and             │
+│ min   │                                   │ traceability—not unverified security or payment  │
+│       │                                   │ claims                                           │
+└───────┴───────────────────────────────────┴──────────────────────────────────────────────────┘
+
+Prioritized development sequence
+
+ 1. Days 1–2: Reuse accepted artifacts, confirm exact live actions, inspect affected components and
+capture recoverable before-state.
+ 2. Days 2–4: Complete the critical journey first. Correct only blocking navigation, persistence,
+correlation or presentation defects.
+ 3. Day 5: Verify affected native interactions and prepare truthful fallbacks.
+ 4. Day 6: Run a timed rehearsal, including transitions and recovery. Freeze the verified baseline.
+ 5. Day 7: Refresh session, target and fixture checks. Avoid expansion; make only necessary, bounded
+corrections with targeted retesting.
+
+Do not rebuild the architecture or install optional automation for this delivery.
+
+Testing requirements
+
+For each claimed live action, observe the actual browser identity and target, use the intended app
+navigation, perform the action, inspect the visible result, read back persistence and reopen the
+record. Check downstream effects only where claimed.
+
+Verify fictional-record consistency, relationships, chronology and expected history. Exercise an
+applicable unavailable or failure path and its safe fallback. Check projection readability and the
+complete 20-minute timing.
+
+Reuse valid unchanged evidence. Administrator success is not role-permission acceptance; testing all
+three roles is unnecessary unless that claim enters scope.
+
+Documentation requirements
+
+Update the existing demo script and acceptance/build record—not a new backlog—with the timed
+storyboard, per-beat fidelity, actual presenter identity, stable fictional key, expected effects,
+evidence references, fallback and unresolved gaps.
+
+Record prepared-scene provenance, scoped backup/reset details and the frozen version. Keep
+implementation, deployment, functional verification and rehearsal statuses separate. Reconcile only
+affected stale specifications.
+
+Recovery procedures
+
+If a save fails or its result is uncertain, stop that action and read back the record before
+retrying. Do not duplicate transactions or overwrite unexpected changes.
+
+Use a separately prepared outcome scene or read-only replay, saying: “This is a previously captured
+result; the live action did not complete.” Rejoin at the business-value recap. That fallback does
+not satisfy an unmet accepted live requirement.
+
+Reset only explicitly authorized fictional records and values, preserving history and concurrent
+edits. Otherwise use read-only replay; do not claim reset repeatability.
+
+Readiness determination
+
+This is a delivery plan, not verified Demo Ready status. No execution evidence has been supplied.
+
+The journey can become Demo Ready without three operators or proven multi-user permissions when all
+accepted live actions are verified under the disclosed presenter identity, the timed rehearsal and
+fallback pass, and recovery is ready. Missing role-permission proof does not block this scope; an
+unmet required live save does.
+

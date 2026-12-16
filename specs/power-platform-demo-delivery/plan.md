@@ -30,3 +30,13 @@ parity, documentation, contract, distribution and update tests.
 Commit source/policy first, then regenerate inventory against that immutable
 commit. Verify committed inventory and an external final-head inventory. Push
 the dedicated branch and create a review PR; do not publish a release.
+
+## H011-R2 continuation
+
+Reuse the accepted implementation and PR #28. Evaluate eight isolated actual-agent
+responses using the exact skill/references and a preregistered substantive rubric;
+separate response evidence from automatic selection and native acceptance.
+Correct only demonstrated deficiencies. Strengthen installed-reference and
+existing-consumer preservation checks, correct paired PR38 generic guidance
+without weakening its boundary, then refresh exact-source inventory and check
+hosted CI. Preserve PR27 ancestry, current consumer pins and all live exclusions.

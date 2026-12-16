@@ -92,6 +92,16 @@ Describe 'New project local instruction inheritance' {
                 (Get-FileHash -LiteralPath (Join-Path $project $relative)).Hash |
                     Should -Be (Get-FileHash -LiteralPath $source.FullName).Hash
             }
+            $installedSkill = Join-Path $project $skill
+            $entry = Get-Content (Join-Path $installedSkill 'SKILL.md') -Raw
+            foreach ($link in [regex]::Matches($entry, '\]\((references/[^)]+)\)')) {
+                $target = $link.Groups[1].Value
+                if ($target -eq 'references/authorization-and-execution.md') {
+                    Test-Path (Join-Path $project $policyRelativePath) | Should -BeTrue
+                } else {
+                    Test-Path (Join-Path $installedSkill $target) | Should -BeTrue
+                }
+            }
         }
         Initialize-WizardProjectInstructions -ProjectRoot $project -SourceRoot $repoRoot
         [IO.File]::ReadAllText($requirements) | Should -Be 'Accepted fictional lifecycle.'
@@ -314,6 +324,11 @@ Describe 'Portable skill policy installation' {
             $installedPolicy = Join-Path $fixtureHome ".claude\skills\$($skill.Name)\references\authorization-and-execution.md"
             (Get-FileHash -LiteralPath $installedPolicy -Algorithm SHA256).Hash | Should -Be $sourceHash
             Set-Content -LiteralPath $installedPolicy -Value 'stale policy'
+        }
+        $demoSkill = Join-Path $fixtureHome '.claude\skills\power-platform-demo-delivery'
+        $entry = Get-Content (Join-Path $demoSkill 'SKILL.md') -Raw
+        foreach ($link in [regex]::Matches($entry, '\]\((references/[^)]+)\)')) {
+            Test-Path (Join-Path $demoSkill $link.Groups[1].Value) | Should -BeTrue
         }
         $sentinel = Join-Path $fixtureHome '.claude\skills\operator-owned.txt'
         Set-Content -LiteralPath $sentinel -Value 'preserve concurrent work'

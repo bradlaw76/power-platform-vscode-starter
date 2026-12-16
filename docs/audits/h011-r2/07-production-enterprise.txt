@@ -1,0 +1,134 @@
+The production requirements remain binding. An executive preview is a separate presentation
+milestone—not permission to reclassify production delivery, replace accepted functionality with
+screenshots, or waive enterprise controls. The demo methodology does not reduce production
+acceptance requirements, even when explicitly invoked. No operations or writes are authorized here.
+
+Discovery questions
+
+The next material question is: What decision must executives make at the two-week preview, and which
+capabilities must they actually observe versus hear described?
+
+Reuse accepted requirements and existing evidence. Confirm only missing details: exact preview
+date/timezone and duration, current implementation status, approved preview environment and
+audience, evidence gaps, quantified recovery objectives, and security/deployment approval owners. Do
+not reopen settled enterprise requirements merely to fit the preview.
+
+Recommended implementation scope
+
+Maintain the accepted production scope: role segregation, audited persisted updates, real
+integrations, geographic resiliency meeting recovery objectives, operational monitoring, and formal
+security/deployment approval.
+
+Separate the preview’s presentation content from production delivery. Subject to applicable
+authorization, present a coherent, bounded journey using verified functionality where available and
+clearly labeled prepared material elsewhere. Screenshots may explain intended behavior or previously
+captured state; they cannot replace required implementation or acceptance evidence.
+
+If two weeks is insufficient, reduce preview breadth or revise delivery timing through existing
+governance. Any proposed material requirements change needs impact assessment and approval by the
+accountable authorities—not an implied waiver from the sponsor’s invocation of a skill.
+
+Fidelity classifications
+
+┌───────────────────────────────────────────┬──────────────────────────────────────────────────┐
+│ Preview element                           │ Classification and limitation                    │
+├───────────────────────────────────────────┼──────────────────────────────────────────────────┤
+│ Authorized action in the actual           │ Live only with verified intended-role access,    │
+│ application                               │ save, persisted readback and reopen              │
+├───────────────────────────────────────────┼──────────────────────────────────────────────────┤
+│ Real cross-system exchange                │ Connected only with verified boundary,           │
+│                                           │ correlation and resulting state                  │
+├───────────────────────────────────────────┼──────────────────────────────────────────────────┤
+│ Screenshots, pre-existing records or      │ Prepared, with provenance, version and age       │
+│ recorded walkthrough                      │ disclosed                                        │
+├───────────────────────────────────────────┼──────────────────────────────────────────────────┤
+│ Mock interaction or synthetic local       │ Simulated, explicitly disclosed; not integration │
+│ response                                  │ proof                                            │
+├───────────────────────────────────────────┼──────────────────────────────────────────────────┤
+│ Architecture, recovery strategy or        │ Narrated, not validated functionality            │
+│ unfinished capability explained verbally  │                                                  │
+├───────────────────────────────────────────┼──────────────────────────────────────────────────┤
+│ Capability omitted from the preview       │ Outside preview scope only; remains a production │
+│                                           │ obligation unless formally changed               │
+└───────────────────────────────────────────┴──────────────────────────────────────────────────┘
+
+These describe presentation fidelity, not production acceptance status.
+
+Critical journey
+
+Use an accepted benefits scenario: an authorized caseworker opens a request → reviews permitted
+information → routes a consequential change to the separately authorized approver → the approved
+update persists with an audit trail → the real integration returns a correlated outcome → the
+intended user reopens the record and sees the resulting status.
+
+Adapt this sequence to the accepted business process without inventing benefit decisions or approval
+semantics. Keep role handoffs genuine where claimed. A presenter changing a displayed persona does
+not prove segregation of duties.
+
+Show operational traceability and explain recovery evidence separately; do not trigger production
+failures for an executive preview.
+
+Prioritized development sequence
+
+ 1. Reconcile accepted scope, implementation, current evidence and authorization boundaries;
+identify genuine blockers.
+ 2. Address security, data-integrity and segregation-of-duties defects first.
+ 3. Complete the critical transaction, including audit persistence, approval enforcement and real
+integration outcomes.
+ 4. Implement and validate recovery architecture, geographic resiliency and monitoring against
+accepted requirements. Treat these as release-critical work, not optional polish.
+ 5. Assemble preview material from verified components; disclose remaining gaps and rehearse a safe
+fallback.
+ 6. Complete outstanding enterprise acceptance and formal approvals before production release.
+
+Parallelize independent work where existing ownership and supported workflows permit. Near the
+preview, preserve the last verified baseline rather than introducing risky last-minute changes.
+
+Testing requirements
+
+Reuse valid unchanged results and test affected risks. Production acceptance must include:
+
+ - Intended-role positive and negative access tests, including prohibited self-approval.
+ - Native save, audit attribution, persisted readback, reopen and applicable concurrency behavior.
+ - Real integration correlation, failure handling and duplicate/replay protection.
+ - Measured recovery exercises demonstrating accepted recovery time and recovery point objectives,
+including geographic failure scenarios and restored data integrity.
+ - Monitoring, alert routing and operational response validation.
+ - Required security, deployment, regression and business acceptance gates.
+
+Preview rehearsal verifies presentation timing and fallback—not enterprise readiness. Screenshots,
+source checks, HTTP success or administrator access are insufficient substitutes.
+
+Documentation requirements
+
+Use existing specifications, tasks, acceptance records and runbooks. Record the preview objective,
+selected journey, per-capability fidelity, known gaps and disclosures without creating a competing
+backlog.
+
+Keep implementation, test, deployment, runtime verification and business acceptance evidence
+distinct. Retain recovery results, approval records and unresolved production blockers. Update only
+affected sections; preserve accepted requirements and human edits. No documentation has been changed
+here.
+
+Recovery procedures
+
+Before any future authorized mutation, verify scoped recoverable before-state, exact target,
+principal, version and expected effects. Use approved deployment and recovery procedures.
+
+For preview failure, stop safely and switch to a rehearsed prepared scene or narration, explicitly
+disclosing the change. Do not imply that a transaction completed.
+
+For uncertain writes, reconcile actual state before retrying. Do not blindly replay integrations,
+overwrite concurrent edits, reset environments or launch conflicting writers. Production failover
+and restoration require their own authorized procedures and demonstrated recovery results.
+
+Readiness determination
+
+Production readiness is not established by the supplied information. Required controls remain
+acceptance gates; there is no evidence here of their implementation, validation or approval.
+
+Preview readiness is also unverified. A clearly qualified preview may proceed once its content,
+access, disclosures and timed fallback are verified. It must not be presented as production
+acceptance. The immediate recommendation is to establish that bounded preview scope while retaining
+the complete enterprise delivery obligations.
+

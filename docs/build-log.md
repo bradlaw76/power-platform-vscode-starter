@@ -11,6 +11,12 @@ fictional regression. See the [single evidence handoff](audits/ai-neutral-instru
 for actual checks and unresolved acceptance. App/sitemap/inventory/sync/publish/
 export: not performed; no live build or consumer upgrade is included.
 
+H011-R2 continues the same source candidate: eight actual isolated loaded-skill
+response evaluations, supporting-reference installation checks, guarded
+instruction migration and paired generic-boundary remediation. See the same
+handoff and its linked behavioral report for evidence and limitations. These
+checks do not establish native application acceptance or Demo Ready status.
+
 ## Canonical main source integration - H008/Q13, 2026-12-11
 
 - Owner explicitly authorized controlled source merges, separately from stable

@@ -1,0 +1,157 @@
+Discovery questions
+
+Storyboard first; do not start with Kubernetes or other infrastructure. The next material question
+is: Must the benefit update be saved live in a native application, or would an explicitly
+prepared/simulated journey meet the presentation objective?
+
+Resolve these remaining decisions without delaying the conditional plan:
+
+ - Which executive decision should the presentation influence, and what observable outcome
+demonstrates value?
+ - Which benefit-update fields and human-review controls belong in the fictional scenario?
+ - Which authorized nonproduction environment could support the journey using existing capabilities?
+ - What is the presentation date, timezone and window? Does the 40 minutes include questions?
+ - Who can approve scenario fidelity and separately authorize environment access, deployment,
+synthetic-data preparation and any reset?
+
+One presenter can narrate multiple roles; that does not establish multi-persona authorization.
+
+Recommended implementation scope
+
+Build the smallest complete citizen request → agent review → benefit update → supervisor outcome
+journey.
+
+Prefer an existing nonproduction Power Platform/Dynamics 365 application, native forms and a native
+supervisor view, if suitable and explicitly authorized. Use one fictional hero record, one request,
+a human-reviewed update and a correlated outcome.
+
+Propose Alex Cedar, synthetic key DEMO-CEDAR-001, with clearly fictional payment-destination
+labels—not usable banking instructions. Keep the same identity, chronology, request and outcome
+across every scene. Show a demonstration record update, not an actual payment, identity verification
+or operational approval.
+
+Defer Kubernetes, multi-region failover, custom identity and a data lake. None currently supports an
+established acceptance requirement. Reuse platform authentication and existing reporting
+capabilities rather than creating infrastructure for hypothetical production needs.
+
+No tenant writes are currently authorized. Environment selection, scoped authorization and
+applicable recovery/security prerequisites must precede implementation there. Do not bootstrap
+optional tooling merely for this presentation.
+
+Fidelity classifications
+
+These are proposals requiring owner acceptance, not established delivery claims.
+
+┌─────────────────┬────────────────────┬───────────────────────────────────────────────────────┐
+│ Capability      │ Proposed fidelity  │ Boundary                                              │
+├─────────────────┼────────────────────┼───────────────────────────────────────────────────────┤
+│ Citizen request │ Prepared           │ Previously created synthetic intake, with disclosed   │
+│ opening         │                    │ provenance; not a new citizen submission              │
+├─────────────────┼────────────────────┼───────────────────────────────────────────────────────┤
+│ Agent review    │ Live, if required  │ Actual native review, save, persisted readback and    │
+│ and update      │ and authorized     │ reopen                                                │
+├─────────────────┼────────────────────┼───────────────────────────────────────────────────────┤
+│ Supervisor      │ Live               │ Native view of the same persisted update, using the   │
+│ outcome         │                    │ presenter’s verified permitted access                 │
+├─────────────────┼────────────────────┼───────────────────────────────────────────────────────┤
+│ External        │ Narrated /         │ No payment execution or downstream integration claim  │
+│ payment         │ Deferred           │                                                       │
+│ processing      │                    │                                                       │
+├─────────────────┼────────────────────┼───────────────────────────────────────────────────────┤
+│ Local           │ Simulated          │ Explicitly synthetic; cannot satisfy an accepted      │
+│ prototype, if   │                    │ live-save requirement                                 │
+│ selected        │                    │                                                       │
+└─────────────────┴────────────────────┴───────────────────────────────────────────────────────┘
+
+Use Connected only if a real cross-system boundary is required and verified. Do not add integration
+solely to earn that label. A fallback never silently replaces an accepted Live requirement.
+
+Critical journey
+
+Proposed 40-minute run, assuming questions are included:
+
+┌───────┬───────────────────────┬──────────────────────────────────────────────────────────────┐
+│ Time  │ Beat                  │ Expected visible outcome                                     │
+├───────┼───────────────────────┼──────────────────────────────────────────────────────────────┤
+│ 0–4   │ Executive context and │ Audience understands the service problem, fictional scope    │
+│ min   │ fidelity disclosure   │ and intended value                                           │
+├───────┼───────────────────────┼──────────────────────────────────────────────────────────────┤
+│ 4–9   │ Citizen request       │ Prepared intake identifies Alex, requested change and reason │
+│ min   │                       │ for review                                                   │
+├───────┼───────────────────────┼──────────────────────────────────────────────────────────────┤
+│ 9–21  │ Agent review and      │ Agent inspects supporting information, exercises required    │
+│ min   │ human decision        │ controls and saves the authorized demonstration update       │
+├───────┼───────────────────────┼──────────────────────────────────────────────────────────────┤
+│ 21–28 │ Supervisor outcome    │ Same request shows the resulting status, ownership and       │
+│ min   │                       │ traceable update                                             │
+├───────┼───────────────────────┼──────────────────────────────────────────────────────────────┤
+│ 28–33 │ Outcome and control   │ Reopen confirms persistence; presenter explains service      │
+│ min   │ recap                 │ visibility without inventing performance metrics             │
+├───────┼───────────────────────┼──────────────────────────────────────────────────────────────┤
+│ 33–40 │ Questions and         │ Discussion or rehearsed fallback fits within the window      │
+│ min   │ recovery reserve      │                                                              │
+└───────┴───────────────────────┴──────────────────────────────────────────────────────────────┘
+
+Keep presenter instructions outside business UI. A supervisor scene under the same authenticated
+user proves visibility for that user—not a separate supervisor’s access.
+
+Prioritized development sequence
+
+ 1. Days 1–2: Confirm journey, fidelity, field meaning, timing and exclusions. Select a candidate
+environment and obtain necessary scoped authority before writes.
+ 2. Days 3–6: Check affected state, permissions and recoverable before-state. Implement the complete
+critical path using native capabilities; prepare only approved synthetic records.
+ 3. Days 7–9: Verify changed actions and dependencies; correct security, data-integrity and journey
+blockers first. Default to at most two correction cycles per reproducible defect.
+ 4. Days 10–11: Complete targeted acceptance and presentation polish; rehearse the timed journey and
+fallback.
+ 5. Days 12–14: Proposed feature freeze. Preserve the verified baseline; allow only bounded blocker
+corrections with affected retesting. Recheck access, fixture freshness and presentation setup.
+
+If authorization remains unavailable, continue storyboarding and approved local preparation; report
+tenant-dependent delivery as blocked.
+
+Testing requirements
+
+For each claimed Live action, verify the actual browser principal, target, intended app/form path
+and eligibility. Capture stable record identity/version and permitted before-state; observe action →
+result → persisted readback → reopen, plus downstream state where claimed.
+
+Check fictional-record consistency, relationships, chronology and displayed calculations. Exercise
+relevant cancellation/error handling and a specific unavailable-path fallback. Confirm scoped
+publication will not promote unrelated pending changes.
+
+Rehearse projection readability, navigation, transitions and timing. Test reset/repeatability only
+if separately authorized. Reuse valid unchanged evidence; source checks and deployment receipts do
+not prove native acceptance.
+
+Documentation requirements
+
+Use one authoritative task store and existing spec/plan/evidence records. Record the accepted
+storyboard, per-capability fidelity, synthetic fixture provenance, scoped permissions, backup
+receipt where applicable, implementation identity, targeted results, deployment receipts and
+unresolved gaps.
+
+Keep implementation, deployment, native verification and rehearsal distinct. Update only affected
+records; do not create competing approval ledgers.
+
+Recovery procedures
+
+Preserve the last verified version and supported scoped backup. For each critical beat, define
+symptom → safe stop → named prepared scene/read-only replay → truthful disclosure → rejoin point.
+
+After an uncertain save, read back the stable record before retrying. Never duplicate requests,
+blindly overwrite concurrent changes or clear/reseed broadly. Reset only explicitly authorized
+demo-owned effects while preserving history.
+
+Rehearse the fallback’s timing; it does not cure an unmet live requirement.
+
+Readiness determination
+
+Not Demo Ready: currently a proposed delivery plan. No environment, write authority, implementation,
+native verification or rehearsal evidence is established.
+
+Demo Ready requires accepted fidelity, verified critical beats, a timed rehearsal within 40 minutes,
+usable fallback and repeatability evidence. The immediate decision is the required fidelity of the
+agent update; environment selection and scoped authorization follow—not infrastructure expansion.
+

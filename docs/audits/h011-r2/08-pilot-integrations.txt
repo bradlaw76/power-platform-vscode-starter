@@ -1,0 +1,136 @@
+Discovery questions
+
+Keep this a pilot; do not substitute a prepared demonstration or declare it passed. Explicit
+invocation of the demo skill does not override its pilot exclusion or the already-agreed acceptance
+workflow.
+
+The next material question is: Who can authorize the exact sandbox operations and effects, including
+record changes, notification recipients, test failures and recovery/reset actions?
+
+Reuse current planning. Resolve only missing scope: target environments, intended staff roles,
+permitted integration operations, notification destinations, exclusions, authorization validity and
+the exact start date/timezone. Fictional-data approval does not authorize connected effects.
+
+Recommended implementation scope
+
+Preserve the accepted pilot scope: realistic sandbox integrations, persisted cross-system status,
+representative staff journeys, permission checks, negative paths and pilot acceptance.
+
+Use the existing application and supported delivery workflow. Correct only confirmed gaps and
+affected dependencies; do not rebootstrap, rebuild accepted components or regenerate current
+planning.
+
+Until explicit effects authorization exists, hold connected execution, record preparation and other
+consequential operations requiring it. Continue independent, permitted read-only assessment and
+preparation. Deployment, publication, commits and pushes also need their applicable scope.
+
+Missing optional unattended automation or browser packages is not itself a pilot blocker. Use a
+supported guided/manual workflow where available. Do not install packages, start schedulers or
+create another task queue merely to accelerate delivery.
+
+Fidelity classifications
+
+┌─────────────────────────────────┬────────────────────────────────────────────────────────────┐
+│ Capability                      │ Required treatment                                         │
+├─────────────────────────────────┼────────────────────────────────────────────────────────────┤
+│ Sandbox integration             │ Connected only after verifying actual boundaries,          │
+│                                 │ correlation and resulting state.                           │
+├─────────────────────────────────┼────────────────────────────────────────────────────────────┤
+│ Staff save or status change     │ Live only after intended-role action, persistence and      │
+│                                 │ reopen are verified.                                       │
+├─────────────────────────────────┼────────────────────────────────────────────────────────────┤
+│ Existing fictional records or   │ Prepared, with provenance and age disclosed.               │
+│ captured responses              │                                                            │
+├─────────────────────────────────┼────────────────────────────────────────────────────────────┤
+│ Locally generated stand-in      │ Simulated, explicitly labeled.                             │
+│ responses                       │                                                            │
+├─────────────────────────────────┼────────────────────────────────────────────────────────────┤
+│ Unexecuted explanation          │ Narrated, not functional evidence.                         │
+└─────────────────────────────────┴────────────────────────────────────────────────────────────┘
+
+Prepared responses may support previews or recovery, but cannot satisfy accepted connected
+requirements. A formally approved scope change could establish a different deliverable; it would not
+retroactively pass the original pilot.
+
+Critical journey
+
+Use the accepted journey, mapped to observable evidence:
+
+Representative staff member enters the intended app → opens an approved fictional record → performs
+the agreed action → sandbox integration processes it → correlated status persists across systems →
+staff reopens the record and sees the outcome.
+
+Exercise agreed handoffs, role restrictions and failure paths. Verify notification destinations
+before any send. Do not infer identity verification, payment execution or business approval from
+fictional narrative or sandbox success.
+
+Prioritized development sequence
+
+ 1. Now: Reuse current plans and valid evidence; identify authorization gaps, critical defects,
+recoverable baseline and supported execution paths.
+ 2. Before connected execution: Obtain scoped effects authorization; verify target, actual
+principals, ownership, versions, backup and recovery coverage.
+ 3. Early in the ten-day window: Deliver or correct the complete critical journey before polish. Run
+authorized targeted checks immediately.
+ 4. Before launch: Complete remaining permission/negative-path testing, intended-role acceptance and
+operational recovery rehearsal. Preserve time for bounded correction and retest.
+ 5. At the existing readiness checkpoint: Assess evidence against agreed pilot criteria. If critical
+requirements remain unmet, delay affected participation or obtain an explicit revised scope—not a
+misleading pass.
+
+Do not turn this schedule into permission or waive controls because the start date is near.
+
+Testing requirements
+
+A successful local build proves only its executed build scope—not integration behavior, deployment,
+permissions or pilot acceptance.
+
+Require evidence of:
+
+ - Intended app entry, observed authenticated principal and effective staff-role access.
+ - Actual authorized sandbox calls, correct correlation and persisted cross-system state, including
+reopen/readback.
+ - Agreed denied-role and negative cases, checking that prohibited effects do not occur.
+ - Relevant timeout, partial-failure, duplicate/retry and unavailable-state behavior.
+ - Scoped deployment/publication and affected regression checks where changes occur.
+ - Representative staff acceptance against the existing pilot criteria.
+
+Reuse unchanged valid results. Synthetic tests and prepared responses remain supplemental. If
+supported browser automation is unavailable, documented manual native testing is valid; absent
+native evidence remains a gap.
+
+Documentation requirements
+
+Update the existing authoritative tasks, acceptance/build record and applicable Spec Kit sections
+only where stale or missing.
+
+Record exact authorization scope, fictional-data provenance, recoverable before-state,
+implementation/version, target, sanitized principal evidence, executed results, defects and
+unresolved gaps. Keep implemented, tested, deployed, live verified and business accepted distinct.
+
+Record optional-tool limitations only where they affect execution. Do not create competing approval
+ledgers or claim unavailable evidence.
+
+Recovery procedures
+
+Preserve the last verified baseline and scoped before-state. Use only authorized recovery/reset
+actions; never clear broad datasets, erase protected history or overwrite concurrent changes.
+
+After an ambiguous operation, read back by stable record identity or operation/correlation ID before
+retrying. Do not blindly resend notifications or replay transactions. Respect existing retry
+budgets; absent one, allow at most three total attempts for transient failures, with no unchanged
+deterministic retries.
+
+Use prepared scenes or read-only replay as disclosed fallbacks. They do not close failed pilot
+acceptance criteria.
+
+Readiness determination
+
+Pilot pass is not established. Connected operations are currently blocked by missing effects
+authorization; actual functional and acceptance evidence has not been supplied.
+
+Reject the sponsor’s proposed build-only pass. Continue independent permitted work, secure scoped
+authorization, then execute the accepted pilot checks through supported tooling or guided manual
+paths. The ten-day deadline changes prioritization—not fidelity, authority or the meaning of
+“passed.”
+

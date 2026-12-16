@@ -1,5 +1,38 @@
 # AI-neutral instruction and implementation handoff
 
+## H011-R2 - behavioral acceptance and integration (2026-12-16)
+
+- Continued H011/PR28 without restarting discovery or creating another skill.
+  [Detailed judgments and raw evidence](h011-r2-behavioral-acceptance.md):
+  eight actual isolated Copilot responses passed nine substantive dimensions
+  each; one policy-only comparison showed methodology-specific differences, not
+  proof of general reliability. Complete model-input delivery, unchanged skill
+  bytes and zero tool calls were verified from session evidence.
+- The first `-p` plus stdin attempt omitted the instructions and was excluded.
+  Corrected the harness and verified full inputs before judging responses.
+  No demonstrated loaded-skill policy defect required speculative skill changes.
+  Automatic skill discovery, actual Claude execution and native acceptance remain
+  unproven; byte parity is not cross-assistant behavior evidence.
+- Strengthened real install/initializer reference resolution and guarded
+  existing-consumer migration. Custom instructions and approved fictional
+  spec/plan/tasks/script survive apply/rollback. Affected Pester: **49 passed**;
+  instruction migration: **eight passed**; Python AST parse passed. Pylance MCP
+  initialization remained unavailable; no editor-diagnostics claim.
+- An old retained validation clone failed Git pack-index lookup before testing.
+  Used a fresh independent HTTPS clone on a supported non-reparse path; did not
+  alter shared source objects, protections or path guards.
+- Paired Automation Pipeline PR38 correction:
+  `b19b53142a5bee5cc88a3b8f3aae83bffd62f01c`. Replaced machine/project incident
+  history, H111 status and unapproved origins with generic technical lessons.
+  Boundary rules/allowlists unchanged. Complete-tree scanner passed; local
+  boundary tests **18 run, 17 passed, one explicit Windows symlink-privilege
+  skip**. Exact-head hosted `generic-content` passed in
+  [run 49821959126](https://github.com/bradlaw76/Power-Platform-vs-code-starter-automation-pipeline/actions/runs/49821959126).
+- Starter PR27 remains ancestor `7494925ebbe328b139c5924c06eaba240478b41f`;
+  canonical authorization policy and stages 14/90 are byte-unchanged.
+  Final inventory and Starter exact-head CI receipts follow in PR28 closeout.
+  No merges, release/publication, live modifications or consumer upgrades.
+
 ## H011 - dedicated demonstration delivery (2026-12-15)
 
 - Dedicated branch `feature/power-platform-demo-delivery` starts at Wizard PR27

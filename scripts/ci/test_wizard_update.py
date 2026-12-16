@@ -933,6 +933,12 @@ class InstructionMigrationTests(unittest.TestCase):
 
     def test_existing_customizations_and_backup_restore(self):
         self.legacy(customized=True)
+        planning = {name: f"Approved fictional demo {name}; preserve owner edits.\r\n".encode()
+                    for name in ("spec.md", "plan.md", "tasks.md", "demo-script.md")}
+        scenario = self.root / "specs" / "cedar-demo"
+        scenario.mkdir(parents=True)
+        for name, content in planning.items():
+            (scenario / name).write_bytes(content)
         requirements = self.root / "requirements" / "GithubInstructions_General.md"
         requirements.parent.mkdir()
         requirements.write_bytes(b"# Customer-owned requirements\r\nNever publish production.\r\n")
@@ -945,6 +951,12 @@ class InstructionMigrationTests(unittest.TestCase):
         self.assertEqual(requirements.read_bytes(), protected)
         self.assertNotIn("requirements/GithubInstructions_General.md",
                          {item["path"] for item in plan["files"]})
+        for name in update.INSTRUCTION_PATHS:
+            if "/skills/power-platform-demo-delivery/" in name:
+                self.assertEqual(self.root.joinpath(*name.split("/")).read_bytes(),
+                                 self.runtime.joinpath(*name.split("/")).read_bytes())
+        for name, content in planning.items():
+            self.assertEqual((scenario / name).read_bytes(), content)
         for name, original in before.items():
             after = self.root.joinpath(*name.split("/")).read_bytes()
             self.assertTrue(after.startswith(self.prefix))
@@ -958,6 +970,8 @@ class InstructionMigrationTests(unittest.TestCase):
         self.assertEqual(requirements.read_bytes(), protected)
         for name, original in before.items():
             self.assertEqual(self.root.joinpath(*name.split("/")).read_bytes(), original)
+        for name, content in planning.items():
+            self.assertEqual((scenario / name).read_bytes(), content)
         self.assertEqual((self.root / "accepted-spec.md").read_bytes(), self.accepted)
 
     def test_unknown_customized_body_is_not_overwritten(self):

@@ -46,7 +46,7 @@ artifacts remain authoritative; routine enhancements update only affected scope.
 
 | Capability | Delivered here | Remaining automation / acceptance |
 | --- | --- | --- |
-| Goal routing | Executable terminal guidance and generated planning; chat loading instructions | Actual Copilot/Claude session routing/compliance evaluation is not proven by static tests |
+| Goal routing | Executable terminal guidance and generated planning; chat loading instructions; eight actual loaded-instruction scenario evaluations | Automatic session selection and Claude execution are not established by loaded-instruction evaluations |
 | Journey/fidelity/readiness | Portable instructions and regression contracts | No automatic storyboard compiler, fidelity validator or machine readiness state engine |
 | Hero consistency | Versioned fixture/artifact-graph methodology and sanitized conceptual fixture | No new fixture generator, cross-experience comparator or native component compiler |
 | Native functionality | Required intended-user/save/reopen/downstream evidence methodology | No live app operated; selected executor/browser and actual authorized acceptance still required |
@@ -67,7 +67,11 @@ production exclusion. `AuthorizationExecution.Tests.ps1` uses a temporary home
 and project for actual full-reference installation, rerun and initialization.
 The existing updater suite exercises guarded migration/rollback.
 
-These credential-free checks establish source behavior and instruction contracts,
-not agent obedience, installed consumer adoption, tenant deployment, native
+These credential-free checks establish source behavior and instruction contracts.
+[H011-R2 behavioral review in PR #28](https://github.com/bradlaw76/power-platform-vscode-starter/pull/28) separately
+records eight actual isolated Copilot responses across nine decision dimensions,
+a policy-only comparison and verified complete instruction delivery. This is
+bounded response evidence, not guaranteed agent obedience, automatic skill
+selection, actual Claude execution, consumer adoption, tenant deployment, native
 verification, rehearsal or Demo Ready status. Actual results belong in the
 [implementation handoff](audits/ai-neutral-instruction-handoff.md).

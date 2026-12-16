@@ -1,0 +1,151 @@
+Discovery questions
+
+Storyboard the outcome first; defer Kubernetes, multi-region failover, custom identity and a data
+lake. None is justified by the stated presentation objective or 14-day deadline.
+
+The next material question is: What benefit update should the fictional citizen request, and what
+decision must remain with the reviewing agent? Prefer a bounded change rather than eligibility
+adjudication or money movement.
+
+Also establish:
+
+ - Which executive and supervisor questions must the demonstration answer?
+ - What triggers agent review, what evidence is required, and what exception should be demonstrated?
+ - Who approves the fictional narrative, business meanings and final acceptance?
+ - Is an existing approved nonproduction platform available, with supported authentication,
+deployment and recovery?
+ - Must the journey use genuinely enforced roles, or is an explicitly simulated prototype
+acceptable? What venue, connectivity and accessibility constraints apply?
+
+These answers refine the plan; they need not delay storyboarding.
+
+Recommended implementation scope
+
+Build one thin end-to-end journey, one review exception and one supervisor outcome—not a benefits
+platform.
+
+Include citizen intake and receipt; an agent worklist and review screen; an explicit reviewed
+decision; persisted before/after values and history; and a supervisor view showing status, ownership
+and outcome. Define precisely what “benefit update” means, without implying an actual entitlement or
+payment.
+
+Use a small synthetic dataset with fictional people, documents and unmistakably non-routable payment
+placeholders. Exclude real agency connections, real identity verification, payment execution and
+production records.
+
+Select the simplest approved existing platform that supports the accepted journey. Prefer native
+identity and role controls over custom authentication. Defer distributed infrastructure and
+analytics pipelines unless a concrete accepted requirement makes them necessary.
+
+Environment selection and scoped authorization must precede tenant changes. Narrative approval is
+not deployment permission.
+
+Fidelity classifications
+
+┌────────────────┬─────────────────────────────────────────────────────────────────────────────┐
+│ Classification │ Appropriate use                                                             │
+├────────────────┼─────────────────────────────────────────────────────────────────────────────┤
+│ Live demo      │ Actual persistence, review transitions and supervisor readback in the       │
+│ behavior       │ authorized nonproduction application, once verified.                        │
+├────────────────┼─────────────────────────────────────────────────────────────────────────────┤
+│ Simulated      │ Fictional identity checks, eligibility responses, payment outcomes or       │
+│ behavior       │ external notifications. Label these at the relevant point.                  │
+├────────────────┼─────────────────────────────────────────────────────────────────────────────┤
+│ Prepared       │ Seeded history, screenshots or recordings. Identify them as prepared, not   │
+│ evidence       │ activity completed during the session.                                      │
+├────────────────┼─────────────────────────────────────────────────────────────────────────────┤
+│ Unverified     │ Security, integration, scalability or recovery claims lacking executed      │
+│                │ evidence. Do not present these as demonstrated capabilities.                │
+└────────────────┴─────────────────────────────────────────────────────────────────────────────┘
+
+A presenter persona switch is navigation, not proof of authorization. If separate roles matter, use
+supported authenticated sessions and verify each principal. Synthetic data does not make an
+application simulated in every respect; classify each capability separately.
+
+Critical journey
+
+Use a 40-minute structure:
+
+┌─────────┬────────────────────────────────────────────────────────────────────────────────────┐
+│ Minutes │ Demonstration                                                                      │
+├─────────┼────────────────────────────────────────────────────────────────────────────────────┤
+│ 0–5     │ Explain the fictional scenario, audience outcomes and fidelity boundaries.         │
+├─────────┼────────────────────────────────────────────────────────────────────────────────────┤
+│ 5–12    │ Citizen submits the request and receives a traceable receipt.                      │
+├─────────┼────────────────────────────────────────────────────────────────────────────────────┤
+│ 12–24   │ Agent locates it, reviews evidence, handles one missing-information exception and  │
+│         │ makes the permitted decision.                                                      │
+├─────────┼────────────────────────────────────────────────────────────────────────────────────┤
+│ 24–31   │ Show the resulting update, preserved history and supervisor-visible outcome for    │
+│         │ the same request.                                                                  │
+├─────────┼────────────────────────────────────────────────────────────────────────────────────┤
+│ 31–35   │ Explain accountability and distinguish demonstrated controls from production       │
+│         │ requirements.                                                                      │
+├─────────┼────────────────────────────────────────────────────────────────────────────────────┤
+│ 35–40   │ Questions and contingency buffer.                                                  │
+└─────────┴────────────────────────────────────────────────────────────────────────────────────┘
+
+Keep navigation manageable for one presenter. Presenter instructions belong in private notes, not
+normal business UI.
+
+Prioritized development sequence
+
+ 1. Days 1–2: Agree storyboard, update semantics, exception, fidelity and acceptance criteria.
+Evaluate environment options; obtain explicit target/component/operation scope before writes.
+ 2. Days 3–6: Once authorized, establish recoverable before-state and implement the smallest
+complete journey. Prioritize persistence, human review and traceability over visual polish.
+ 3. Days 7–9: Complete supervisor visibility, the exception path and targeted regression. Fix
+journey, access and data defects first.
+ 4. Days 10–11: Verify deployed behavior through intended-role paths; rehearse the full 40 minutes.
+ 5. Days 12–13: Correct bounded defects, retest affected dependencies, prepare clearly labeled
+fallback material and freeze changes.
+ 6. Day 14: Perform a short readiness check and present.
+
+If authorization or environment access remains unavailable, continue narrative and acceptance
+planning; recommend a clearly labeled prototype as a separately authorized alternative.
+
+Testing requirements
+
+Verify the same stable request identity across citizen receipt, agent review, update history and
+supervisor view. Check exact before/after effects, required human review, missing-information
+handling, validation, duplicate submission and interrupted-action behavior.
+
+Test role boundaries and intended navigation where claimed; direct URL access alone is insufficient.
+Verify synthetic-only data and no real outbound payment or notification paths.
+
+Run focused regression after fixes. Add projector readability, keyboard usability, session
+switching, timing and fallback rehearsal. Keep source checks, deployment readback, runtime
+verification and scenario-owner acceptance distinct.
+
+Documentation requirements
+
+Use one authoritative work item with dependent tasks. Record accepted scope, fictional-data
+provenance, fidelity, exclusions, authorization boundaries, recovery receipt, implementation
+references and evidence.
+
+Maintain a concise presenter runbook. Reconcile only affected existing specifications, tasks and
+handoff sections; do not create competing approval ledgers or imply that documentation grants
+permission.
+
+Recovery procedures
+
+Before authorized mutation, capture scoped recoverable state and record identities/versions. Use
+supported reseeding or recovery procedures that preserve history and unrelated changes.
+
+After an ambiguous write, read back by stable identity before retrying. Stop on unexpected changes
+or actual protection rejection; never bypass controls. Use at most three total attempts for
+transient failures absent a stricter budget, and no retry of unchanged deterministic errors.
+
+Allow at most two correction cycles per reproducible defect by default. If unresolved, narrow the
+demonstrated scope or use the labeled fallback—never claim the failed live action succeeded.
+
+Readiness determination
+
+Ready for storyboarding and conditional planning; not ready for tenant implementation or
+live-delivery claims. No environment, authorization, implementation or verification evidence exists
+here.
+
+Presentation readiness requires an approved narrative, authorized target, verified journey, truthful
+fidelity labels, intended-role evidence for claimed controls, a timed rehearsal and a usable
+fallback. Production readiness is outside this scope.
+

@@ -1,0 +1,105 @@
+Not Demo Ready. Opening a different request breaks the accepted live handoff. Passing source tests
+and a successful deployment receipt do not establish functional acceptance; the screenshot cannot
+replace it.
+
+Discovery questions
+
+Reuse the approved planning. The next material question is: What stable request identity should the
+handoff carry, and what identity actually reaches the supervisor? Also resolve only missing
+operational details: exact presentation time/timezone, repair freeze, affected deployed version, and
+whether the failure occurs consistently or after switching requests. No renewed requirements
+interview is needed.
+
+Recommended implementation scope
+
+Recommend a bounded correction to request identity propagation across the existing agent action,
+handoff mechanism and supervisor entry path. Diagnose before selecting the fix: inspect record
+identifiers, relationship mappings, URL parameters, cached selection and any hardcoded example
+target.
+
+Preserve accepted business semantics, security, forms, data and unrelated changes. Do not rebuild
+the demonstration or install optional tooling. Source diagnosis is authorized, but no diagnosis has
+been performed here; implementation, deployment and record changes must remain within separately
+established authority.
+
+Fidelity classifications
+
+ - Live — required, currently blocked: agent-to-supervisor handoff on the same fictional request.
+ - Prepared: the screenshot, usable only as a clearly disclosed illustration of the intended
+outcome—not evidence of a successful handoff.
+ - Other capabilities: retain their accepted classifications and unchanged valid evidence. Do not
+silently downgrade any Live or Connected requirement.
+
+Critical journey
+
+Agent opens the approved fictional request → confirms its business key → performs the native handoff
+→ supervisor enters through the intended application path in an actual intended-role session → opens
+that same request → sees the expected handoff state and context → reopens it to confirm persistence
+→ demonstrates the accepted supervisor outcome.
+
+Compare stable record identity, not merely matching names or screen appearance. Do not add a new
+approval or downstream transaction beyond the approved storyboard.
+
+Prioritized development sequence
+
+ 1. Preserve the existing deployed baseline and inspect available backup/version evidence; pause
+optional polish.
+ 2. Trace the source path from selected request through handoff payload to supervisor navigation.
+Compare it with the deployed version and existing defect evidence.
+ 3. Identify the smallest root-cause correction and a focused regression case reproducing
+wrong-request routing.
+ 4. Only under applicable implementation authority, make the correction and run targeted checks.
+Before any authorized deployment, refresh target, ownership, version, recovery and publication-scope
+facts.
+ 5. Verify the repaired intended-role journey, then rehearse the existing 30-minute presentation and
+fallback. Set a freeze before the presentation window.
+
+No application operations are authorized by this evaluation.
+
+Testing requirements
+
+Existing passing tests are insufficient for this failure. Add focused coverage proving that request
+A routes to A—not request B—and that changing the selected request does not retain a stale target.
+Cover missing or invalid identity with an explicit safe error rather than an arbitrary default
+request.
+
+After an authorized deployment, verify actual browser principals, intended app/form eligibility,
+request identity, visible outcome, persisted state and reopen behavior in both roles. Check one
+relevant unavailable/error path and confirm no unrelated request changed. Reuse unaffected results;
+broaden only for demonstrated impact or mandatory checks.
+
+Finally, time the complete journey, role transition and fallback within 30 minutes. None of these
+checks is claimed as executed here.
+
+Documentation requirements
+
+Update the existing work item and affected acceptance/build record, not a new backlog. Record
+expected versus actual request identity, affected version, diagnosis, scoped recovery receipt,
+implementation reference, targeted results and unresolved gaps.
+
+Reconcile only stale storyboard, Spec Kit and handoff sections. Preserve the successful deployment
+receipt as deployment evidence while explicitly recording failed functional acceptance. Keep private
+identifiers and receipts out of distributed guidance.
+
+Recovery procedures
+
+If the wrong request opens, stop the transaction; do not save or act on it. Preserve sanitized
+correlation evidence and inspect uncertain effects before retrying.
+
+Use the screenshot only with disclosure: “This is a prepared illustration of the intended outcome;
+the live handoff is currently blocked.” Rehearse where narration rejoins the presentation. That
+fallback does not satisfy accepted scope without an explicit owner decision changing fidelity.
+
+Do not blindly roll back, reseed or reset records. Any recovery must use verified before-state,
+supported scoped operations and applicable authority. Limit correction cycles to two per
+reproducible defect unless stricter rules apply; never repeat an unchanged deterministic failure.
+
+Readiness determination
+
+Deployed: receipt reported. Source tests: passing as supplied. Critical handoff: failed.
+Intended-role acceptance and timed rehearsal: not established. Overall: Blocked—not Demo Ready.
+
+The next action is authorized source diagnosis of the identity mismatch. Readiness requires the
+corrected same-request live handoff and timed rehearsal, or an explicit owner-approved scope change
+followed by acceptance of the revised disclosed journey.
+
