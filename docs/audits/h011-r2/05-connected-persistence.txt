@@ -1,0 +1,131 @@
+Discovery questions
+
+The connected-demo is blocked, not ready. A prepared scene and JavaScript animation cannot prove the
+accepted native update, persistence or linked supervisor outcome.
+
+Next material question: Is there continuing explicit authorization for an executor to diagnose,
+correct and test this exact nonproduction app, fictional record and linked view? This evaluation
+authorizes no writes; the recommendations below are conditional.
+
+Reuse existing answers, clarifying only missing facts: exact presentation time/timezone, intended
+operator and supervisor identities, affected app/form/field/view, stable fictional request key, last
+verified baseline and available recovery receipt.
+
+Recommended implementation scope
+
+Repair only the critical persistence-and-supervisor journey. Preserve accepted components, security,
+business rules, unrelated pending changes and the last recoverable baseline. Do not rebuild the app,
+add automation infrastructure or substitute animation for functionality.
+
+Investigate the actual failed path before changing anything: native Save submission and response,
+exact record/field/target, persisted value, applicable validation or server-side processing, and
+linked view relationship, filters and refresh behavior. These are diagnostic possibilities, not
+established causes.
+
+Fidelity classifications
+
+┌───────────────────────────┬──────────────────────────────────────────────────────────────────┐
+│ Capability                │ Current classification and evidence                              │
+├───────────────────────────┼──────────────────────────────────────────────────────────────────┤
+│ Native record update      │ Required Live; not verified and currently failing acceptance     │
+├───────────────────────────┼──────────────────────────────────────────────────────────────────┤
+│ Persistence after reopen  │ Required Live; observed failure                                  │
+├───────────────────────────┼──────────────────────────────────────────────────────────────────┤
+│ Linked supervisor view    │ Required Connected; expected resulting state not observed        │
+├───────────────────────────┼──────────────────────────────────────────────────────────────────┤
+│ Prepared scene            │ Prepared; disclose provenance and age                            │
+├───────────────────────────┼──────────────────────────────────────────────────────────────────┤
+│ Local JavaScript          │ Simulated; illustrative only                                     │
+│ animation                 │                                                                  │
+├───────────────────────────┼──────────────────────────────────────────────────────────────────┤
+│ Deployment/API response   │ Supporting technical evidence, not proof of the business journey │
+└───────────────────────────┴──────────────────────────────────────────────────────────────────┘
+
+No fidelity change has been approved. Disclosing a fallback does not satisfy or downgrade the
+accepted live requirements.
+
+Critical journey
+
+A practical 15-minute storyboard:
+
+ 1. 0–2 minutes: Explain the operational need and open the approved fictional request through the
+intended app path.
+ 2. 2–6 minutes: The intended operator reviews and changes the native field, then saves.
+ 3. 6–8 minutes: Leave and reopen the same stable record; show the saved value persisted.
+ 4. 8–12 minutes: Open the linked supervisor view through its intended role/path; show the same
+request and consistent updated state.
+ 5. 12–15 minutes: Explain the supervisory value and retain transition/recovery reserve.
+
+Use one fictional request key throughout. A cosmetic persona switch is not proof of supervisor
+access.
+
+Prioritized development sequence
+
+All execution below requires applicable authority outside this evaluation.
+
+ 1. First hour: Reuse accepted scope and valid evidence; refresh principal, target, ownership,
+record version and recoverable backup facts. Reconcile any uncertain earlier write before replay.
+ 2. Hours 1–3: Diagnose and apply the smallest justified correction to the persistence failure and
+its affected dependencies. Make a linked-view correction only if separately indicated.
+ 3. Hours 3–4: Run targeted native acceptance and bounded remediation. Allow at most two correction
+cycles per reproducible defect, preserving prior attempt counts; do not retry an unchanged
+deterministic failure.
+ 4. Hours 4–5: Rehearse the full timed journey and fallback. Freeze the verified version.
+ 5. Final hour: Check session/target and fixture freshness, prepare windows and recovery artifacts;
+avoid optional polish or broad publication.
+
+These are timeboxes, not promises. If blocked, continue only independent authorized preparation.
+
+Testing requirements
+
+Require actual intended-user evidence for:
+
+ - Native app/form eligibility, effective access and the exact fictional record.
+ - Action → Save → visible result → persisted readback → reopen with the new value.
+ - The linked supervisor view showing the same correlated request and expected updated state, using
+the intended supervisor path.
+ - One relevant failure/unavailable path and safe fallback.
+ - Affected relationships, business rules and concurrency behavior where the correction creates
+risk.
+
+Verify browser principals separately from API identities. If publication is needed, prove its scope
+does not promote unrelated changes. Reuse unchanged evidence; avoid blanket regression.
+
+HTTP 200, successful deployment, screenshots and synthetic checks do not replace these acceptance
+results.
+
+Documentation requirements
+
+Update the existing task/build record and affected storyboard—not a new ledger—with the defect,
+accepted outcome, scoped backup receipt, implementation/version, exact test results and unresolved
+gaps.
+
+Keep implementation, deployment, runtime verification and business acceptance separate. Retain
+sanitized principal/target, record identity/version, before/after effects, timestamps and evidence
+references; never credentials. Reconcile only stale affected specification, plan, task and handoff
+sections.
+
+Recovery procedures
+
+If Save is ambiguous or reopening restores the old value, stop affected writes and read back the
+stable record before any replay. Preserve history and concurrent edits; do not blindly roll back,
+reseed or delete/recreate records.
+
+Reconcile outstanding writes before browser recovery, then repeat principal and target preflight.
+Use an existing supported recovery method.
+
+For presentation failure: safely stop, switch to the prepared scene or animation, explicitly
+identify it as prepared/simulated, explain that persistence and supervisor propagation remain
+unverified, and rejoin the business narrative. This is a fallback, not successful connected
+acceptance. Reset requires separate scoped authority and verified starting-state assertions.
+
+Readiness determination
+
+Not Demo Ready for the accepted connected-demo. Deployment success is reported, but persistence
+fails and the linked supervisor outcome is absent; rehearsal and repeatability are unverified.
+
+Readiness requires corrected, intended-user verification of all three accepted outcomes plus a
+successful timed rehearsal and recovery preparation. Otherwise, the owner must explicitly accept a
+revised presentation scope—or the connected demonstration remains blocked. No operations or
+verification were performed in this evaluation.
+

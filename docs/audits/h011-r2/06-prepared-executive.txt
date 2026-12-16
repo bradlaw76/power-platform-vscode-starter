@@ -1,0 +1,120 @@
+Discovery questions
+
+No—do not install Dataverse, WSL, an environment or optional automation, and do not generate tenant
+records. None is needed for the explicitly approved, fully Prepared presentation.
+
+Reuse the accepted plan and timed story. The next material question is: Which existing approved
+recipient name and chronology are authoritative? If the accepted records resolve this, use them
+without reopening discovery. Confirm the exact presentation window/timezone and whether the two runs
+share the 20-minute slot only if these are missing from existing records.
+
+Recommended implementation scope
+
+Make a bounded consistency correction across the document, screenshot, chart and talk track:
+
+ - Use one fictional recipient, stable story key and fixed story clock.
+ - Align dates, episode boundaries, event order and labels.
+ - Reconcile chart inputs with the approved fictional story; preserve approved metric definitions
+and business meaning.
+ - Keep everything local and read-only during presentation.
+ - Preserve the current artifact set before editing and freeze the corrected version after
+verification.
+
+Correct the screenshot from its editable source where available. Any illustrative reconstruction
+must remain clearly identified as Prepared fictional material—not evidence of a native application
+or transaction. Do not rebuild accepted components or add infrastructure.
+
+Fidelity classifications
+
+┌─────────────────────────────┬────────────────────────────────────────────────────────────────┐
+│ Element                     │ Classification and disclosure                                  │
+├─────────────────────────────┼────────────────────────────────────────────────────────────────┤
+│ Document, screenshot and    │ Prepared: pre-created local fictional artifacts                │
+│ chart                       │                                                                │
+├─────────────────────────────┼────────────────────────────────────────────────────────────────┤
+│ Talk track and scene        │ Prepared: scripted presentation, not executed service actions  │
+│ transitions                 │                                                                │
+├─────────────────────────────┼────────────────────────────────────────────────────────────────┤
+│ Depicted updates, decisions │ Prepared story states; no actual transaction, identity         │
+│ or outcomes                 │ verification or payment outcome claimed                        │
+├─────────────────────────────┼────────────────────────────────────────────────────────────────┤
+│ Integration and live        │ Outside accepted scope; neither required nor demonstrated      │
+│ application behavior        │                                                                │
+└─────────────────────────────┴────────────────────────────────────────────────────────────────┘
+
+Use a clear opening disclosure such as: “This is a prepared fictional service-improvement scenario;
+no live system actions occur.” Keep essential fidelity labels visible without cluttering
+business-facing scenes with presenter instructions.
+
+Critical journey
+
+Retain the accepted sequence and timing:
+
+Fictional recipient’s need → service challenge → illustrated improved handling → prepared
+decision/handoff → prepared outcome → executive business-value recap.
+
+Each transition must show the same person and coherent chronology. Distinguish the story’s fictional
+dates from artifact preparation/version dates. Present improvements as illustrative unless supported
+by actual evidence.
+
+End at the accepted business conclusion, then return to the identical opening scene for the second
+run.
+
+Prioritized development sequence
+
+ 1. Preserve a recoverable copy of the current artifacts; identify the authoritative fictional
+identity and timeline.
+ 2. Correct mismatches across all four artifacts, including consequential chart or narration
+references.
+ 3. Check the complete affected journey for contradictions and broken local navigation.
+ 4. Rehearse the accepted timing, fallback and non-mutating reset.
+ 5. Repeat from the same starting state, record results and freeze the verified bundle.
+
+Defer optional polish that risks the working story. No bootstrap, runtime installation, tenant
+deployment or new backlog is warranted.
+
+Testing requirements
+
+Validate the actual local presentation experience—not hypothetical platform behavior:
+
+ - Compare names, dates, relationships, episode labels and chart calculations across the artifacts.
+ - Open every artifact and follow the presentation path at the intended display size; check
+readability, local links and absence of unexpected network dependencies.
+ - Complete two timed runs from the same opening state, including transitions and recovery
+allowance.
+ - Exercise one unavailable-artifact path and its disclosed fallback.
+ - Verify that reset restores the opening scene without modifying files, duplicating data or
+retaining unintended navigation state.
+
+Reuse unaffected accepted evidence. Native save, browser-principal, Dataverse and integration tests
+are inapplicable because none is claimed.
+
+Documentation requirements
+
+Update only the existing demo script, task and rehearsal/evidence records with the canonical
+fictional identity/timeline, affected versions, correction provenance, targeted results, elapsed
+times, reset instructions and fallback.
+
+Reconcile stale affected planning sections without regenerating the accepted package. Keep presenter
+instructions separate from normal business scenes. No deployment receipt should be invented or
+required.
+
+Recovery procedures
+
+Keep the last verified bundle available locally. For an opening or navigation failure: stop the
+failed path, open the matching verified backup artifact, disclose that it is the prepared scene, and
+rejoin at the documented beat.
+
+Between runs, close or rewind viewers, restore the opening scene and check the same artifact
+versions and starting assertions. Do not reseed or reset an environment. If an artifact cannot be
+recovered, report the missing beat rather than silently treating narration as equivalent acceptance.
+
+Readiness determination
+
+Demo Ready is not yet demonstrated: known identity/date inconsistencies remain, and no
+corrected-artifact or repeat-run evidence has been supplied.
+
+The presentation can reach Demo Ready—fully Prepared scope once consistency corrections, affected
+local checks, timed rehearsal, fallback and repeatability pass. Deployment and live verification are
+not applicable, not blockers. No operations or verification were performed in this response.
+

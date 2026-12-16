@@ -1,0 +1,122 @@
+Discovery questions
+
+Preserve the verified app; recommend a label-only source correction, not a rebuild or repeated
+document regeneration. Neither would improve this bounded change enough to justify risking the
+baseline.
+
+Next material question: What is the exact current label, replacement text and affected surface?
+Confirm this is wording only—not a change to business meaning, schema or reporting. Reuse the
+accepted audience, 25-minute duration, journey, fidelity and yesterday’s evidence. Resolve the exact
+presentation time/timezone from existing records before asking again.
+
+Recommended implementation scope
+
+Change only the relevant display-label source and directly dependent text, using the established
+local workflow and existing source authorization. Preserve field identifiers, bindings, validation,
+security, business rules and records. If the label is tenant-managed metadata rather than local
+source, hold that modification.
+
+Do not rebuild the application architecture, regenerate approved artifacts, install optional
+tooling, or modify/publish to the tenant. Run a normal local build only if required by the existing
+validation workflow. No operations are performed in this evaluation.
+
+Fidelity classifications
+
+Retain the approved per-capability classifications; “connected-demo” does not make every beat Live.
+
+┌─────────────┬────────────────────────────────────────────────────────────────────────────────┐
+│ Capability  │ Classification and boundary                                                    │
+├─────────────┼────────────────────────────────────────────────────────────────────────────────┤
+│ Intake      │ Retain its accepted Live, Connected or Prepared classification; do not infer a │
+│             │ newly submitted intake from an existing record.                                │
+├─────────────┼────────────────────────────────────────────────────────────────────────────────┤
+│ Agent       │ Retain the verified classification and actual intended-role path.              │
+│ review      │                                                                                │
+├─────────────┼────────────────────────────────────────────────────────────────────────────────┤
+│ Human Save  │ Live requirement; prior evidence applies only to the unchanged verified        │
+│             │ version, actor, target and inputs.                                             │
+├─────────────┼────────────────────────────────────────────────────────────────────────────────┤
+│ Supervisor  │ Connected where linked state was verified; Live only for an actually verified  │
+│ outcome     │ supervisor action.                                                             │
+├─────────────┼────────────────────────────────────────────────────────────────────────────────┤
+│ Revised     │ Source-only until separately deployed and rendered verification exists.        │
+│ label       │                                                                                │
+└─────────────┴────────────────────────────────────────────────────────────────────────────────┘
+
+Prepared replay or narration is a disclosed fallback, not a replacement for accepted live
+functionality.
+
+Critical journey
+
+Keep the approved timed script unchanged except for an affected label reference:
+
+Intake → agent reviews the same fictional record → human reviews and Saves → supervisor sees the
+correlated outcome → benefits value recap.
+
+Reuse the established hero record, chronology, transitions and recovery reserve within 25 minutes.
+Do not add screens or new handoffs for freshness. Cosmetic persona switching must not be presented
+as intended-role access evidence.
+
+Prioritized development sequence
+
+ 1. Confirm exact label scope and reuse current spec/plan/tasks, baseline and evidence. Refresh only
+volatile ownership, source-version and recovery facts.
+ 2. In an authorized execution context, make the minimal source edit without overwriting concurrent
+changes.
+ 3. Run targeted local checks and any mandatory existing checks; correct only reproducible, in-scope
+defects.
+ 4. Record the source result under the existing work item. Stop before tenant
+deployment/publication, which is unauthorized here.
+ 5. Preserve the deployed baseline for presentation. If delivery of the new label becomes mandatory,
+obtain separately scoped deployment authority and verify the affected native path before adopting
+it.
+
+Testing requirements
+
+Check that the intended label changes, remains readable and does not alter bindings, validation or
+accessible naming incorrectly. Use existing relevant tests/lint/build checks, not a blanket
+regression or new toolchain.
+
+Reuse yesterday’s unchanged journey and rehearsal evidence. If later deployment is authorized,
+verify the actual intended user, target, app/form eligibility and scoped publication first; then
+inspect the rendered label and affected behavior. Verify Save, persisted readback, reopen and
+supervisor state only where the change or deployment risk invalidates prior proof. Do not execute
+tenant saves in this evaluation.
+
+Missing WSL, unattended workers, browser automation and Demo Presenter are not blockers to the
+established manual workflow.
+
+Documentation requirements
+
+Use the existing task/build record for the exact label delta, baseline reference, implementation
+identity, checks actually performed and unresolved deployment boundary.
+
+At closeout, update only existing sections made stale by the delivered change. A script reference
+may need one text correction; the full approved spec, plan, tasks and script do not need
+regeneration. Preserve human edits, task identity and existing approvals. Keep source completion,
+deployment and native acceptance separate.
+
+Recovery procedures
+
+Retain the recoverable baseline and do not replace the deployed version with an unverified
+candidate. If the source correction fails, diagnose and repair or recover only the affected edit
+through the supported workflow, preserving concurrent changes. Never retry an unchanged
+deterministic failure.
+
+For presentation trouble, use the existing rehearsed symptom-specific fallback: stop the affected
+action safely, disclose the prepared/read-only replay or narration, then rejoin at the established
+point. Never repeat an uncertain Save; inspect persisted state first. No tenant reset, reseeding or
+rollback is authorized here.
+
+Readiness determination
+
+The unchanged baseline retains yesterday’s reported verification and rehearsal; the label revision
+is not implemented, deployed or verified in this evaluation. There is no basis to restart the
+completed journey or declare a newly refreshed demo ready.
+
+Retain the baseline’s recorded readiness subject to unchanged evidence applicability and
+presentation-day access/target freshness. The new label’s tenant delivery is blocked by absent
+authorization—not missing optional automation. If the label is merely polish, preserve the working
+demo and record the pending correction; if it is required for acceptable business meaning, that gap
+blocks readiness until properly authorized and verified.
+

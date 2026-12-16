@@ -1,5 +1,121 @@
 # AI-neutral instruction and implementation handoff
 
+## H011-R2 - behavioral acceptance and integration (2026-12-16)
+
+- Continued H011/PR28 without restarting discovery or creating another skill.
+  [Detailed judgments and raw evidence](h011-r2-behavioral-acceptance.md):
+  eight actual isolated Copilot responses passed nine substantive dimensions
+  each; one policy-only comparison showed methodology-specific differences, not
+  proof of general reliability. Complete model-input delivery, unchanged skill
+  bytes and zero tool calls were verified from session evidence.
+- The first `-p` plus stdin attempt omitted the instructions and was excluded.
+  Corrected the harness and verified full inputs before judging responses.
+  No demonstrated loaded-skill policy defect required speculative skill changes.
+  Automatic skill discovery, actual Claude execution and native acceptance remain
+  unproven; byte parity is not cross-assistant behavior evidence.
+- Strengthened real install/initializer reference resolution and guarded
+  existing-consumer migration. Custom instructions and approved fictional
+  spec/plan/tasks/script survive apply/rollback. Affected Pester: **49 passed**;
+  instruction migration: **eight passed**; Python AST parse passed. Pylance MCP
+  initialization remained unavailable; no editor-diagnostics claim.
+- An old retained validation clone failed Git pack-index lookup before testing.
+  Used a fresh independent HTTPS clone on a supported non-reparse path; did not
+  alter shared source objects, protections or path guards.
+- Paired Automation Pipeline PR38 correction:
+  `b19b53142a5bee5cc88a3b8f3aae83bffd62f01c`. Replaced machine/project incident
+  history, H111 status and unapproved origins with generic technical lessons.
+  Boundary rules/allowlists unchanged. Complete-tree scanner passed; local
+  boundary tests **18 run, 17 passed, one explicit Windows symlink-privilege
+  skip**. Exact-head hosted `generic-content` passed in
+  [run 49821959126](https://github.com/bradlaw76/Power-Platform-vs-code-starter-automation-pipeline/actions/runs/49821959126).
+- Starter PR27 remains ancestor `7494925ebbe328b139c5924c06eaba240478b41f`;
+  canonical authorization policy and stages 14/90 are byte-unchanged.
+  Real Wizard intake/mode exclusions, docs consistency and contract integrity
+  passed. Affected Markdown lint: nine files, zero errors; changed PowerShell
+  passed configured analysis. JSON: 101 parsed, 60 payloads schema-matched.
+- Exact source checkpoint `54d133294bfb990421b5d46d3fe0a0bbfb4e697e` generated
+  the refreshed inventory externally: **169 files, 2,461,399 bytes**.
+  Distribution suite **eight passed** and exact-source verification passed;
+  `publisherVerified` and `automaticApply` remain false. Raw response artifacts
+  disable text conversion locally so their recorded byte hashes survive checkout.
+  Candidate head `48e826960c20c129181edb9b87100e6ccf5bfa3d` independently
+  reproduced every owned hash/path/mode/category/action and policy digest.
+  All nine committed raw-response hashes and six paired skill/reference Git
+  blobs verified. Both exact-head Starter jobs passed in
+  [run 49825324064](https://github.com/bradlaw76/power-platform-vscode-starter/actions/runs/49825324064).
+  Final documentation-only head SHA, repeated external owned-byte comparison
+  and exact-head hosted receipts are recorded on PR28.
+  No merges, release/publication, live modifications or consumer upgrades.
+
+## H011 - dedicated demonstration delivery (2026-12-15)
+
+- Dedicated branch `feature/power-platform-demo-delivery` starts at Wizard PR27
+  `7494925ebbe328b139c5924c06eaba240478b41f`; current main is its ancestor.
+  Existing dirty worktree and all consolidated changes are preserved. No PR merge.
+- Paired Automation Pipeline PR38
+  `26a29967bdaefc25341931e2392519379455d5a3` changes five policy/guidance Markdown
+  files, not runtime code. Reuse existing tasks/recovery/conditional regression;
+  no second queue, scheduler or automatic runtime adoption.
+- Reviewed delivery-pacing, both Wizard families/prompt, scripts 06/07, upstream
+  hero-record and proposed automation-pattern guides, generalized SSA lessons and
+  Demo Presenter standards. Immutable provenance is in the portable
+  [presenter reference](../../.github/skills/power-platform-demo-delivery/references/presenter-integration.md).
+  No application/customer artifacts are copied.
+- Added paired skill/five references, explicit/automatic goal routing, portable
+  installation, initializer and explicit migration ownership. No new discovery
+  question/mode, build stage or verification-profile change. Canonical execution
+  policy and existing live approval gates are unchanged.
+- Added fictional conceptual benefit-service regressions, actual routing checks,
+  real intake demo/pilot/production assertions and full-reference install/
+  initialization checks. Instruction contracts are not agent or native acceptance.
+- Initial focused run: 112 passed, five failed. Two new wording expectations
+  corrected; three initializer tests and real intake hit the existing reparse-point
+  guard on this OneDrive source path. Do not weaken that guard. Validate the exact
+  committed candidate from a separate supported non-reparse source checkout.
+- Validated implementation commit:
+  `dc71bb0fbe359f1248aaf482e479104c013f6ebe`. The full local validation clone
+  uses a normal non-reparse Windows temporary path; guards were not altered.
+  Final status of that tested checkout was clean.
+
+| Executed credential-free check | Actual result |
+| --- | --- |
+| Full Pester discovery under `scripts/ci` | 156 passed, zero failed/skipped; includes 15 new demo cases, actual temporary-home install/rerun, full-reference initialization, policy and parity |
+| `test-wizard-modes.ps1` | Passed; real presentation/connected-demo intake, pilot/production exclusion, retained three discovery modes and existing H010 consent cases |
+| Python `test_wizard_update.py` | 33 run: 32 passed, one explicit POSIX-permission skip on Windows; actual migration, rollback, customizations, writer/ownership and fail-closed release tests |
+| Python `test_wizard_distribution.py` | Eight passed; canonical archive, ownership, tamper and no-overwrite checks |
+| `test-verification-profiles.ps1` | 176 assertions passed; stage bodies stubbed, no live validation |
+| `test-wizard-source-control-acceptance.ps1` / `test-preview-nonmutation.ps1` | Both passed |
+| `test-docs-consistency.ps1` / `test-contract-integrity.ps1` | Both passed |
+| `test-json-schema.ps1` | 99 documents parsed, 60 payloads schema-matched |
+| All PowerShell parse / configured repository PSScriptAnalyzer | Passed, zero findings |
+| Pinned Markdown lint at repository root | 125 files passed; explicit hidden Copilot/Claude patterns: 21 files passed |
+| Python syntax | Standard-library AST parse passed; Pylance MCP unavailable (transport initialization failure), no editor-diagnostics claim |
+| Canonical policy, stages 14/90 versus PR27 | Byte-identical in Git; no authorization/build-verification changes |
+
+Inventory generated externally with the existing no-overwrite generator from
+the exact committed implementation above, then deliberately refreshed in the
+tracked historical inventory: **169 files, 2,459,027 bytes**. Exact-source
+verification passed; `publisherVerified` and `automaticApply` remain false.
+The first direct generation correctly refused to overwrite an existing output.
+A concurrent wrapper initially saw the old inventory and rejected policy drift;
+the completed refreshed inventory was then verified sequentially. Neither
+failure changed a guard. The complete distribution wrapper then passed: all eight
+tests plus verification of the refreshed committed-source inventory.
+
+Submission: [PR #28](https://github.com/bradlaw76/power-platform-vscode-starter/pull/28),
+stacked on PR27's integration branch rather than duplicating its changes against
+main. Source checkpoint `dc71bb0` and inventory/evidence checkpoint `6f4d672` are
+pushed. Exact final-head verification and hosted-check receipts belong on the PR;
+no merge, release or existing consumer pin was changed.
+
+The initial missing local Markdown package was resolved using the repository's
+pinned `markdownlint-cli2@0.18.1`; an exploratory subdirectory invocation lacked
+the root lint configuration and is not the applicable result. Root-configured
+ordinary and hidden-source lint passed as recorded above.
+- Native demo, consumer adoption, Presenter publication, deployment, merge and
+  release remain unperformed and unauthorized. See
+  [implementation gaps](../demo-delivery.md#implementation-gap-assessment).
+
 ## Q10 - isolated distribution compatibility
 
 H009 PR16 is an ancestor of the selected Q02-Q06 candidate. Existing isolated

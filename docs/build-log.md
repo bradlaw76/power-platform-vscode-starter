@@ -4,6 +4,19 @@ Record each build run here. One row per execution.
 
 Use this to document what was planned, built, validated, and promoted.
 
+## H011 - dedicated demo delivery source candidate
+
+New paired managed methodology, presentation/connected-demo routing and focused
+fictional regression. See the [single evidence handoff](audits/ai-neutral-instruction-handoff.md#h011---dedicated-demonstration-delivery-2026-12-15)
+for actual checks and unresolved acceptance. App/sitemap/inventory/sync/publish/
+export: not performed; no live build or consumer upgrade is included.
+
+H011-R2 continues the same source candidate: eight actual isolated loaded-skill
+response evaluations, supporting-reference installation checks, guarded
+instruction migration and paired generic-boundary remediation. See the same
+handoff and its linked behavioral report for evidence and limitations. These
+checks do not establish native application acceptance or Demo Ready status.
+
 ## Canonical main source integration - H008/Q13, 2026-12-11
 
 - Owner explicitly authorized controlled source merges, separately from stable

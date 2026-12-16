@@ -1502,6 +1502,12 @@ if ($Mode -eq 'framework-acceptance') {
 # required platform checks, grant authority or dispatch background automation.
 $answers['DeliveryGoal'] = $deliveryGoalResolved
 $answers['DeliveryTimeframe'] = $deliveryTimeframeResolved
+$demoDeliveryGuidance = ''
+if ($deliveryGoalResolved -in @('presentation-demo', 'connected-demo')) {
+    $demoDeliverySkill = 'power-platform-demo-delivery'
+    $demoDeliveryGuidance = "- Demonstration methodology: /$demoDeliverySkill; reuse accepted planning and complete the critical journey with explicit fidelity, native evidence, rehearsal and reset."
+    Write-Host "Demonstration methodology: /$demoDeliverySkill (guidance only; verification profile and authorization unchanged)." -ForegroundColor Cyan
+}
 $answers['AutomationMode'] = 'guided (no unattended automation activated)'
 $answers['AutomationPolicy'] = 'optional only after an evidence-based setup-time versus expected-time-saved comparison and owner opt-in'
 $toolPresence = @()
@@ -1748,6 +1754,7 @@ $answersContent = @"
 ## Delivery Context
 - Goal: $($answers['DeliveryGoal'])
 - User-specified timeframe: $($answers['DeliveryTimeframe'])
+$demoDeliveryGuidance
 - Validation strategy: $($answers['ValidationStrategy'])
 - Automation: $($answers['AutomationMode'])
 - Automation condition: $($answers['AutomationPolicy'])
@@ -1880,6 +1887,7 @@ $($answers["ScenarioName"]) is a $($answers["AppType"]) for $($answers["Platform
 ## Delivery and Acceptance Intent
 - Delivery goal: $($answers['DeliveryGoal'])
 - Delivery timeframe: $($answers['DeliveryTimeframe'])
+$demoDeliveryGuidance
 - Selected validation planning: $($answers['ValidationStrategy'])
 - Automation: opt-in only after time-saving justification; not enabled by intake
 - Unconfirmed scripted delivery intent must be resolved before release.
@@ -2011,6 +2019,7 @@ $planContent = @"
 ## Delivery Pace and Execution Options
 - Goal: $($answers['DeliveryGoal'])
 - Deadline/timeframe: $($answers['DeliveryTimeframe'])
+$demoDeliveryGuidance
 - Risk-based validation: $($answers['ValidationStrategy'])
 - Execution: $($answers['AutomationMode'])
 - Automation decision: $($answers['AutomationPolicy'])
@@ -2165,6 +2174,7 @@ $tasksContent = @"
 
 - [ ] Review 'answers.md' with stakeholder
 - [ ] Confirm delivery goal '$($answers['DeliveryGoal'])' and timeframe '$($answers['DeliveryTimeframe'])'; resolve any unconfirmed scripted values
+$demoDeliveryGuidance
 - [ ] Classify the actual change under 'docs/scenario-change-impact-gate.md'; minor maintenance retains accepted planning and focused checks, while scenario deltas update affected contracts
 - [ ] Follow the single canonical 'docs/policies/authorization-and-execution.md' policy; do not duplicate its authority, backup, writer/recovery or native safety rules
 - [ ] Load local AGENTS.md and the actual local policy; preserve stricter project security and reuse accepted requirements for routine corrections without regenerating complete planning packages

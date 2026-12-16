@@ -486,6 +486,22 @@ try {
     Assert-True -Condition ($productionPlan.Contains('Full applicable CI, security')) -Message 'Production validation cannot silently downgrade to demo checks.'
     Assert-True -Condition ($productionPlan.Contains('Execution: guided')) -Message 'Production delivery must not activate automation implicitly.'
     Assert-True -Condition ($productionOutput -match 'Delivery profile: production') -Message 'Explicit delivery parameters were not applied.'
+    Assert-True -Condition (-not $productionPlan.Contains('/power-platform-demo-delivery')) -Message 'Production must not route to demo methodology.'
+
+    foreach ($goal in @('presentation-demo', 'connected-demo', 'pilot')) {
+        $deliveryWorkspace = New-WizardTestWorkspace -Name "delivery-$goal"
+        $deliveryOutput = Invoke-WizardFixture -Workspace $deliveryWorkspace -Mode '' -Answers $scriptedDemoAnswers -DeliveryGoal $goal -DeliveryTimeframe 'tomorrow'
+        Assert-ArtifactContract -Workspace $deliveryWorkspace -ScenarioSlug $demoSlug -Mode 'demo-builder'
+        foreach ($artifact in @('answers.md', 'spec.md', 'plan.md', 'tasks.md')) {
+            $content = Get-Content -LiteralPath (Join-Path $deliveryWorkspace "specs/$demoSlug/$artifact") -Raw
+            Assert-True -Condition ($content.Contains('/power-platform-demo-delivery') -eq ($goal -ne 'pilot')) -Message "Incorrect $goal methodology routing in $artifact."
+        }
+        Assert-True -Condition (($deliveryOutput -match 'Demonstration methodology:') -eq ($goal -ne 'pilot')) -Message "Incorrect $goal terminal routing."
+        if ($goal -eq 'pilot') {
+            $pilotPlan = Get-Content -LiteralPath (Join-Path $deliveryWorkspace "specs/$demoSlug/plan.md") -Raw
+            Assert-True -Condition ($pilotPlan.Contains('permission and negative-path checks')) -Message 'Pilot verification requirements were reduced.'
+        }
+    }
 
     $multilineWorkspace = New-WizardTestWorkspace -Name 'multiline-delivery'
     $multilineAnswersPath = Join-Path $multilineWorkspace 'scripted-answers.json'

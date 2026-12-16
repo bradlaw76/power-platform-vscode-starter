@@ -212,6 +212,7 @@ reuses Starter authentication, Dataverse runtime, solutions, publishing and CI.
 | --- | --- |
 | Accepted-outcome reliability | [Existing handoff](docs/framework-handoff.md#accepted-outcome-reliability); `requirements-coverage.json` links original confirmed excerpts/hash, implementation tasks and proportional functional criteria. `12-check-wizard-capabilities.ps1` consolidates source/installed API checks, including conditional Windows owned-Job availability, without credentials or installation; validator source alone is not native build readiness. `ReconcileOnly` bypasses historical handoff caches and forwards explicit existing `TaskIds` without releasing protected holds. No extra discovery question, stage or approval workflow. |
 | Delivery context | [Delivery pacing](docs/delivery-pacing-and-tooling.md); shared intake records goal/timeframe, with guided execution and optional WSL/automation |
+| H011 dedicated demo delivery | [Demo delivery skill and gaps](docs/demo-delivery.md); `/power-platform-demo-delivery`, automatic presentation/connected-demo guidance, complete journey and fidelity, synthetic hero records, native evidence, rehearsal/recovery/reset and optional presenter handoff. [R2 behavioral review in PR #28](https://github.com/bradlaw76/power-platform-vscode-starter/pull/28) distinguishes response evidence from native readiness. Existing demos retain approved planning; no new mode, profile, executor or publication authority. |
 | Proportional scenario impact | [Impact gate](docs/scenario-change-impact-gate.md); affected-scope planning guidance, not a new build stage or impact compiler |
 | Authorization and execution | [Canonical policy](docs/policies/authorization-and-execution.md); standing scoped nonproduction authority, accepted-requirements reuse, proportional checks, recoverable administration/repair documentation, evidence-based writer recovery and native browser/principal/publication/record/form safety; byte-identical policy copies through the Claude installer. [Temporary registration proposal](docs/audits/development-execution-simplification-registration-proposal.md), no H allocation or new executor |
 | Development-first instruction refactoring | Existing canonical policy, concise referencing entry points and generated tasks; routine corrections implement/validate before affected-note reconciliation. [Migration](docs/skill-distribution.md#versioning-and-updates) preserves verified framework pins and custom text; no updater, merge, tenant or protected-functionality authority |
@@ -236,6 +237,13 @@ reuses Starter authentication, Dataverse runtime, solutions, publishing and CI.
 | Retrofit entry correction | Existing `-Retrofit` selects Advanced Builder when mode is omitted; explicitly combining Demo Builder and retrofit fails before writes. Existing solution/publisher and current-state intake are preserved; normal greenfield defaults and explicit acceptance selection are unchanged. See the [consumer quick start](docs/coworker-quickstart.md). |
 
 For changes to these enhancements, keep the profile, prompt, both shipped skill families, authoritative guides, generated planning surfaces and applicable CI tests aligned. Preserve required approvals and verification; do not add an intake question, runtime stage or absent integration feature by implication.
+
+For demo-delivery changes, keep the paired portable references, goal routing,
+installer, instruction-migration allowlist, ownership catalog and fictional
+regressions aligned. Preserve pilot/production exclusion, accepted live fidelity
+and distinct implementation/deployment/native/rehearsal evidence. Refresh the
+exact-source candidate inventory after committed shipped-byte changes; do not
+equate instruction tests with an actual rehearsed demonstration.
 
 For coverage/preflight changes, also align the one coverage schema, task/criterion
 links, installed runtime API/version/origin probe, packaging ownership policy and

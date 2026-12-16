@@ -1,6 +1,12 @@
 {
   "profileVersion": "1.6",
   "contractVersion": "1.10.0",
+  "demoDelivery": {
+    "skill": "power-platform-demo-delivery",
+    "deliveryGoals": ["presentation-demo", "connected-demo"],
+    "changesVerificationProfile": false,
+    "requiresReinitialization": false
+  },
   "requirementsCoverage": {
     "schemaVersion": "1.0",
     "artifact": "requirements-coverage.json",

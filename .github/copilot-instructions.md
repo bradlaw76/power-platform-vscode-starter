@@ -23,6 +23,12 @@ duplicating them here. Instructions do not install an executor.
 
 ## Functional planning and beginner guidance
 
+For confirmed `presentation-demo` or `connected-demo` goals, automatically load
+[demo delivery](skills/power-platform-demo-delivery/SKILL.md), also available as
+`/power-platform-demo-delivery`. This includes existing and previously deployed
+demos: reuse accepted planning and update only affected scope. Do not change
+discovery modes, verification profiles or pilot/production workflows.
+
 Determine whether the target is this reusable Power Platform/Dynamics runtime
 or a consumer application. Consumer artifacts belong in the confirmed consumer
 repository, never the framework source tree.

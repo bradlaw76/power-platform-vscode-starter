@@ -6,6 +6,8 @@ The repository ships two aligned skill families:
 - Claude Code skill: `.claude/skills/power-platform-vscode-wizard/`
 - GitHub Copilot reporting skill: `.github/skills/dataverse-report-wizard/`
 - Claude Code reporting skill: `.claude/skills/dataverse-report-wizard/`
+- GitHub Copilot demo delivery skill: `.github/skills/power-platform-demo-delivery/`
+- Claude Code demo delivery skill: `.claude/skills/power-platform-demo-delivery/`
 
 A Markdown skill is instructions, not the wizard runtime. Copying `SKILL.md` alone does not install the PowerShell scripts, helpers, schemas, profile, or scenario contract it invokes.
 
@@ -15,7 +17,12 @@ Every shipped skill follows [authorization and execution](policies/authorization
 
 `01-install-skills.ps1` bundles the canonical policy byte-for-byte into each installed Claude skill's `references/authorization-and-execution.md`. Reruns refresh the copy; a missing canonical policy blocks skill copying. Skills prefer project-local policy, then the bundled copy; if both are absent, mutating work is blocked. This installs no runtime, credentials, scheduler or project authorization.
 
-This baseline ships two skill families (wizard and reporting), four instruction files total, not the formatter family from the older integration branch. Do not import absent families merely to satisfy an obsolete count. Run `AuthorizationExecution.Tests.ps1` for policy decisions and real temporary-home install/rerun/missing-policy checks; no operator home or consumer project is used.
+This baseline ships three skill families (wizard, reporting and demo delivery),
+six skill entry files total, not the formatter family from the older integration
+branch. Do not import absent families merely to satisfy an obsolete count.
+Run `AuthorizationExecution.Tests.ps1` for policy decisions and real
+temporary-home install/rerun/missing-policy checks; no operator home or consumer
+project is used.
 
 Entry points reference the canonical policy rather than copying procedures.
 Its native safety and development-first rules remain in the portable policy.
@@ -45,6 +52,20 @@ The reporting skill additionally requires compatible versions of:
 - `scripts/bootstrap/helpers/reporting-wizard.ps1`
 - `schemas/payloads/reporting.schema.json`
 - `scripts/ci/test-report-wizard.ps1`
+
+The [demo-delivery skill](demo-delivery.md) is a portable methodology with five
+references in each family. Copy the complete folder, not just its entry file.
+It resolves the project-local canonical policy first; Claude installation bundles
+the current policy through the unchanged installer mechanism. Copilot consumers
+must have the reviewed local policy. Scripts 06/07, Automation and Demo Presenter
+are optional: their absence does not require reinitializing an established app.
+Actual Wizard execution still requires the affected compatible runtime.
+
+Managed ownership includes all twelve demo-delivery skill/reference files.
+New-project initialization and existing explicit instruction migration use the
+same reviewed allowlists; preserve unknown/customized files, compare exact
+previous bodies, and require the existing preview/hash/transaction gates.
+No automatic installed-skill refresh, consumer upgrade or pin adoption occurs.
 
 Missing optional wizard runtime blocks only the affected wizard execution path; it does not block independent work using an established project's supported local workflow. For routine authorized corrections in an existing application, use its current policy, scripts, Spec Kit and verified evidence; do not bootstrap or migrate the wizard merely to complete them. If actual wizard execution is required and its runtime is absent, stop that path and offer a reviewed bootstrap plan. Mandatory authority, safety, ownership and build prerequisites remain binding. Never overwrite existing instructions, skills, scripts, specs, or payloads automatically.
 

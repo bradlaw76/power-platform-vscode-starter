@@ -5,6 +5,12 @@ description: Use when building Power Platform model-driven apps, Dynamics 365 de
 
 # Power Platform VS Code Wizard
 
+For confirmed `presentation-demo` or `connected-demo` goals, load
+`../power-platform-demo-delivery/SKILL.md` automatically (explicit invocation:
+`/power-platform-demo-delivery`). Reuse accepted existing-demo planning; do not
+reinitialize it. This methodology changes no discovery mode, verification
+profile or authorization policy and does not apply to pilot/production delivery.
+
 Preserve original confirmed outcomes, excerpts/hash, real tasks and applicable
 functional criteria in scenario `requirements-coverage.json`, using existing
 confirmation rather than extra discovery. Accepted mutations cannot become

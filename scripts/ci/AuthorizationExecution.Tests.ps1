@@ -31,8 +31,10 @@ BeforeAll {
         '.github\prompts\power-platform-demo-wizard.prompt.md'
         '.github\skills\power-platform-wizard-init\SKILL.md'
         '.github\skills\dataverse-report-wizard\SKILL.md'
+        '.github\skills\power-platform-demo-delivery\SKILL.md'
         '.claude\skills\power-platform-vscode-wizard\SKILL.md'
         '.claude\skills\dataverse-report-wizard\SKILL.md'
+        '.claude\skills\power-platform-demo-delivery\SKILL.md'
         'docs\onboarding.md'
         'docs\wizard-contract-v1.md'
         'docs\skill-distribution.md'
@@ -83,6 +85,24 @@ Describe 'New project local instruction inheritance' {
                 Should -Be (Get-FileHash -LiteralPath (Join-Path $repoRoot $name)).Hash
         }
         [IO.File]::ReadAllText($requirements) | Should -Be 'Accepted fictional lifecycle.'
+        foreach ($family in @('.github', '.claude')) {
+            $skill = "$family\skills\power-platform-demo-delivery"
+            foreach ($source in Get-ChildItem (Join-Path $repoRoot $skill) -File -Recurse) {
+                $relative = [IO.Path]::GetRelativePath($repoRoot, $source.FullName)
+                (Get-FileHash -LiteralPath (Join-Path $project $relative)).Hash |
+                    Should -Be (Get-FileHash -LiteralPath $source.FullName).Hash
+            }
+            $installedSkill = Join-Path $project $skill
+            $entry = Get-Content (Join-Path $installedSkill 'SKILL.md') -Raw
+            foreach ($link in [regex]::Matches($entry, '\]\((references/[^)]+)\)')) {
+                $target = $link.Groups[1].Value
+                if ($target -eq 'references/authorization-and-execution.md') {
+                    Test-Path (Join-Path $project $policyRelativePath) | Should -BeTrue
+                } else {
+                    Test-Path (Join-Path $installedSkill $target) | Should -BeTrue
+                }
+            }
+        }
         Initialize-WizardProjectInstructions -ProjectRoot $project -SourceRoot $repoRoot
         [IO.File]::ReadAllText($requirements) | Should -Be 'Accepted fictional lifecycle.'
     }
@@ -294,11 +314,21 @@ Describe 'Portable skill policy installation' {
         $HOME | Should -Be $originalHome
         $sourceHash = (Get-FileHash -LiteralPath $fixturePolicy -Algorithm SHA256).Hash
         $skills = @(Get-ChildItem -LiteralPath $skillSource -Directory)
-        $skills.Count | Should -Be 2
+        $skills.Count | Should -Be 3
         foreach ($skill in $skills) {
+            foreach ($source in Get-ChildItem -LiteralPath $skill.FullName -Recurse -File) {
+                $relative = [IO.Path]::GetRelativePath($skillSource, $source.FullName)
+                $installed = Join-Path $fixtureHome ".claude\skills\$relative"
+                (Get-FileHash -LiteralPath $installed).Hash | Should -Be (Get-FileHash -LiteralPath $source.FullName).Hash
+            }
             $installedPolicy = Join-Path $fixtureHome ".claude\skills\$($skill.Name)\references\authorization-and-execution.md"
             (Get-FileHash -LiteralPath $installedPolicy -Algorithm SHA256).Hash | Should -Be $sourceHash
             Set-Content -LiteralPath $installedPolicy -Value 'stale policy'
+        }
+        $demoSkill = Join-Path $fixtureHome '.claude\skills\power-platform-demo-delivery'
+        $entry = Get-Content (Join-Path $demoSkill 'SKILL.md') -Raw
+        foreach ($link in [regex]::Matches($entry, '\]\((references/[^)]+)\)')) {
+            Test-Path (Join-Path $demoSkill $link.Groups[1].Value) | Should -BeTrue
         }
         $sentinel = Join-Path $fixtureHome '.claude\skills\operator-owned.txt'
         Set-Content -LiteralPath $sentinel -Value 'preserve concurrent work'

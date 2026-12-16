@@ -1,0 +1,2 @@
+# Preserve the exact response bytes recorded in execution-manifest.json.
+*.txt -text
