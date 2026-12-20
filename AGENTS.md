@@ -24,3 +24,12 @@ Use scenario-level Spec Kit artifacts and the applicable
 [existing queued delivery](docs/QUEUED_AUTONOMOUS_DELIVERY.md).
 Instruction adoption is not runtime installation, release verification,
 deployment permission or native acceptance.
+
+## VS Code assignment handoff
+
+Default to repository-first handoffs under the current owner's authorization.
+Follow [queued delivery](docs/QUEUED_AUTONOMOUS_DELIVERY.md#repository-first-vs-code-assignments).
+Publish and verify the full brief in the target project's docs/assignments/
+folder and return a short start or resume prompt with the repository, ref,
+commit and path. Read that revision without switching the work branch.
+Reuse the active task, writer and checkpoints. Do not require attachments.

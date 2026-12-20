@@ -2,6 +2,23 @@
 
 Status: **operating guidance / proposed integration contract**. This page does not create a background process, scheduler, Copilot API, browser driver, Dataverse authorization, or new deployed capability.
 
+## Repository-first VS Code assignments
+
+When preparing a VS Code handoff for an authorized Git project, publish the full assignment in the target project repository and give the operator a short launch prompt. Keep project-specific briefs out of the generic framework. Respect explicit requests for another delivery method.
+
+1. Identify the target owner/repo, authorized instructions ref, existing issue, task or batch record, current writer and implementation branch. Reuse the assigned ID for remediation. Preserve existing H allocations and support unnumbered work using the existing task ID. Do not allocate an H-number from the highest visible branch.
+2. Use `docs/assignments/H###-APP-Short-Title.md` or the project's established equivalent. Link it from `docs/assignments/INDEX.md`. Keep one stable path per assignment. Index entries point to the brief and authoritative work record. Keep status, attempts and checkpoints in that record.
+3. Include the accepted outcome, start or resume action, source baseline, allowed files and environments, exclusions, dependencies, resource ownership, validation commands, evidence, recovery and stopping conditions, and permitted publication scope. For parallel work isolate worktrees, ports, outputs and test data. Name shared files and designate a single writer. Omit secrets, personal data, raw logs and tenant-specific credentials.
+4. Use the authorized Git publication route and respect protections. Verify the remote commit and read back the brief and index from the target repository. Compare the text with the intended revision. A local commit alone is insufficient. When a review branch is used, identify it and any pending review accurately. If write access is unavailable, preserve the local draft, report the precise blocker and continue independent work. Do not invent a published link or initiate unauthorized Git setup.
+5. Return one short prompt per session with the repository, fetchable ref, full verified commit, path, task ID and start/resume action. Include the clickable GitHub blob link. Avoid requiring an attachment, ZIP or duplicated full prompt. Pin each run once. For corrections update the same brief and issue, verify the new commit and provide a replacement reference for the next run.
+6. On receipt, confirm repository identity and fetch the named ref without switching branches. Verify the requested commit belongs to the intended history. Read the complete file using `git show <sha>:<path>` or the authenticated repository connector at that exact revision. Record the revision and path before execution. Never pipe the brief to a shell. If it is missing, ambiguous or conflicts with current authority, pause only affected work and report the mismatch. Do not substitute an older attachment or the current branch's copy.
+
+### Short launch prompt template
+
+> Resume <task ID> in <owner/repo>. Fetch <ref> and read <path> at <full commit SHA>. Follow the complete assignment on its designated work branch. Reuse the current execution record, continue authorized independent tasks through verification and report evidence and blockers.
+
+Use “Start” for new work. Keep the instructions revision distinct from the source baseline. This handoff does not start a worker, change permissions, override owner limits or authorize a merge or deployment.
+
 ## Default user experience
 
 When a user asks for a multi-step build or change, the assistant should **offer a complete copy/pasteable execution bundle by default**, rather than requiring a new prompt after every task. Provide (1) a primary instruction that discovers the current executor and its queue, (2) an ordered, dependency-aware backlog, (3) self-correction/recovery instructions, and (4) a clear summary of work that needs the owner. Single focused edits do not need artificial queues.
