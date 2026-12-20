@@ -18,6 +18,8 @@ lifecycle, chronology, metrics, cancellation and concurrency. Read-only/no-repor
 designs require only their accepted surfaces. A narrowed read-only task cannot
 satisfy accepted mutations; mapping and source existence are not functional proof.
 Fictional confirmation uses `kind: simulation`, never native approval.
+Owner-approved fictional scenario inputs may be prepared or corrected within actual scoped nonproduction permission without external customer or real constituent confirmation. See [fictional demonstration data versus operational authority](policies/authorization-and-execution.md#fictional-demonstration-data-versus-operational-authority). Do not convert fictional confirmation into actual transaction approval or native acceptance.
+
 
 Terminal intake accepts `-RequirementsCoveragePath` from that same confirmation.
 For existing accepted artifacts, generate/validate without rediscovery:
@@ -486,3 +488,9 @@ Native wizard tests cover custom mappings, standard reuse, accepted identities
 and relationship rejection before writes. Installed integration checks cover
 new/existing/no-Git projects, opt-out, disabled replay, conflict preservation,
 interruption, ownership locks and separate stale-evidence stages.
+
+## Conditional completion and independent work
+
+Missing optional wizard runtime blocks only the affected wizard execution path; it does not block independent work using an established project's supported local workflow. For routine authorized corrections in an existing application, use its current policy, scripts, Spec Kit and verified evidence; do not bootstrap or migrate the wizard merely to complete them. If actual wizard execution is required and its runtime is absent, stop that path and offer a reviewed bootstrap plan. Mandatory authority, safety, ownership and build prerequisites remain binding.
+
+Apply the local canonical execution policy for queued defects, bounded recovery, proportional verification and stale Spec Kit reconciliation. The optional runtime handoff must demonstrate its actual selected capabilities; do not claim automatic defect enqueueing, live acceptance, instruction migration or self-healing from this guidance alone. No mandatory second test cycle or documentation rewrite when accepted evidence and records are current. Preserve pins, ownership, mandatory actual approvals and truthful demo/production distinctions.

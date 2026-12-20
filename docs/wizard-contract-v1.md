@@ -78,6 +78,10 @@ reconcile affected notes. Do not replay intake or regenerate an unchanged packag
 10. Optional execution modules
 11. Validation, push verification, pull request preparation, and handoff
 
+Missing optional wizard runtime blocks only the affected wizard execution path; it does not block independent work using an established project's supported local workflow. For routine authorized corrections in an existing application, use its current policy, scripts, Spec Kit and verified evidence; do not bootstrap or migrate the wizard merely to complete them. If actual wizard execution is required and its runtime is absent, stop that path and offer a reviewed bootstrap plan. Mandatory authority, safety, ownership and build prerequisites remain binding.
+
+At the existing completion checkpoint, use the local canonical policy to reconcile stale Spec Kit and handoff sections, reuse valid evidence and execute only outstanding or defect/risk-affected acceptance. Required gates for an actual selected wizard build remain unchanged.
+
 ## Wizard Mode Contract
 
 Every entry point supports exactly three modes. Mode selection changes discovery depth, not planning artifacts or execution modules.

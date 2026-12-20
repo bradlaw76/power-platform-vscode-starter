@@ -174,4 +174,24 @@ foreach ($contentCheck in @($onboarding, $prompt, $contract)) {
   }
 }
 
+# Regression for a broad missing-runtime stop in an established consumer.
+# This checks instruction consistency, not actual tenant or worker behavior.
+$claudeWizard = Get-Content (Join-Path $repoRoot '.claude/skills/power-platform-vscode-wizard/SKILL.md') -Raw
+$distributionGuide = Get-Content (Join-Path $repoRoot 'docs/skill-distribution.md') -Raw
+$executionPolicy = Get-Content (Join-Path $repoRoot 'docs/policies/authorization-and-execution.md') -Raw
+$handoffGuide = Get-Content (Join-Path $repoRoot 'docs/framework-handoff.md') -Raw
+foreach ($contentCheck in @($initSkill, $claudeWizard, $distributionGuide, $prompt, $contract, $executionPolicy, $handoffGuide)) {
+  foreach ($requiredBoundary in @('Missing optional wizard runtime blocks only the affected wizard execution path', 'do not bootstrap or migrate the wizard merely to complete them', 'Mandatory authority, safety, ownership and build prerequisites remain binding.')) {
+    if ($contentCheck -notmatch [regex]::Escape($requiredBoundary)) {
+      throw "Wizard guidance is missing the scoped runtime boundary: $requiredBoundary"
+    }
+  }
+  if ($contentCheck -match 'If runtime files are missing, stop and (offer|present) a reviewed bootstrap plan') {
+    throw 'Wizard guidance reintroduced an unconditional missing-runtime stop.'
+  }
+}
+if ($executionPolicy -notmatch [regex]::Escape('no mandatory full second pass or blanket reruns')) {
+  throw 'Execution policy must preserve conditional closeout and proportional verification.'
+}
+
 Write-Host 'Docs consistency checks passed.' -ForegroundColor Green
